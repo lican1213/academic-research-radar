@@ -1809,7 +1809,7 @@
     "title_norm": "patientcapitalandcorporategreentransformationfromaresourceorchestrationperspective",
     "version": "",
     "doi": "10.3390/su182312043",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "emitted": true,
     "author_keys": [
       "cunkuanbao",
@@ -1821,7 +1821,7 @@
     "title_norm": "patientcapitalandcorporategreentransformationfromaresourceorchestrationperspective",
     "version": "",
     "doi": "10.3390/su182312043",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "emitted": true,
     "author_keys": [
       "cunkuanbao",
@@ -1833,7 +1833,7 @@
     "title_norm": "foreigndirectinvestmentandregionaldevelopmentinthecontextofreindustrializationandgreentransition",
     "version": "",
     "doi": "10.7251/zrefis2633021r",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "emitted": true,
     "author_keys": [
       "matjažrihtaršič",
@@ -1845,7 +1845,7 @@
     "title_norm": "foreigndirectinvestmentandregionaldevelopmentinthecontextofreindustrializationandgreentransition",
     "version": "",
     "doi": "10.7251/zrefis2633021r",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "emitted": true,
     "author_keys": [
       "matjažrihtaršič",
@@ -1857,7 +1857,7 @@
     "title_norm": "hierarchicalproductionplanningforsupplychainresilienceasimulationbasedapproach",
     "version": "",
     "doi": "10.7148/2026-0488",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "emitted": true,
     "author_keys": [
       "chenghaodai",
@@ -1871,7 +1871,7 @@
     "title_norm": "hierarchicalproductionplanningforsupplychainresilienceasimulationbasedapproach",
     "version": "",
     "doi": "10.7148/2026-0488",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "emitted": true,
     "author_keys": [
       "chenghaodai",
@@ -1885,7 +1885,7 @@
     "title_norm": "francesforeigndirectinvestmentscreeningmechanismregulationspolicyandpracticeinachanginggeopoliticallandscape",
     "version": "",
     "doi": "10.1007/978-3-032-42351-1_7",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "emitted": true,
     "author_keys": [
       "rubenkoslar"
@@ -1896,7 +1896,7 @@
     "title_norm": "francesforeigndirectinvestmentscreeningmechanismregulationspolicyandpracticeinachanginggeopoliticallandscape",
     "version": "",
     "doi": "10.1007/978-3-032-42351-1_7",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "emitted": true,
     "author_keys": [
       "rubenkoslar"
@@ -1907,7 +1907,7 @@
     "title_norm": "dynamiclinksbetweenrenewableenergyeconomicdevelopmentforeigndirectinvestmentgeopoliticalriskandcarbonintensityinvietnamquantileardlevidence",
     "version": "",
     "doi": "10.1007/s43621-026-05528-0",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "emitted": true,
     "author_keys": [
       "quynhhoale",
@@ -1920,12 +1920,66 @@
     "title_norm": "dynamiclinksbetweenrenewableenergyeconomicdevelopmentforeigndirectinvestmentgeopoliticalriskandcarbonintensityinvietnamquantileardlevidence",
     "version": "",
     "doi": "10.1007/s43621-026-05528-0",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "emitted": true,
     "author_keys": [
       "quynhhoale",
       "thanhphucnguyen",
       "trangthithuyduong"
+    ]
+  },
+  "doi:10.4018/979-8-2600-2090-6.ch006": {
+    "fingerprint": "523c9b4224b63388b8aa",
+    "title_norm": "aidrivensupplychainresilienceandriskmanagementinaneraofgeopoliticaldisruptions",
+    "version": "",
+    "doi": "10.4018/979-8-2600-2090-6.ch006",
+    "last_seen": "2026-11-29",
+    "emitted": true,
+    "author_keys": [
+      "rahuldattugangurde",
+      "sanjanabharadwaj",
+      "sonianagarale"
+    ]
+  },
+  "title:aidrivensupplychainresilienceandriskmanagementinaneraofgeopoliticaldisruptions": {
+    "fingerprint": "523c9b4224b63388b8aa",
+    "title_norm": "aidrivensupplychainresilienceandriskmanagementinaneraofgeopoliticaldisruptions",
+    "version": "",
+    "doi": "10.4018/979-8-2600-2090-6.ch006",
+    "last_seen": "2026-11-29",
+    "emitted": true,
+    "author_keys": [
+      "rahuldattugangurde",
+      "sanjanabharadwaj",
+      "sonianagarale"
+    ]
+  },
+  "doi:10.70917/ijcisim-2026-6088": {
+    "fingerprint": "b5d48bdaf3ade0b258e2",
+    "title_norm": "intelligentcybersecurityanalyticsforsupplychainresilienceintegratingaimachinelearningandbigdataforproactivethreathunting",
+    "version": "",
+    "doi": "10.70917/ijcisim-2026-6088",
+    "last_seen": "2026-11-29",
+    "emitted": true,
+    "author_keys": [
+      "afrasiyabali",
+      "asmajavaid",
+      "muhammadakram",
+      "muhammadnomanamjad"
+    ]
+  },
+  "title:intelligentcybersecurityanalyticsforsupplychainresilienceintegratingaimachinelearningandbigdataforproactivethreathunting": {
+    "fingerprint": "b5d48bdaf3ade0b258e2",
+    "title_norm": "intelligentcybersecurityanalyticsforsupplychainresilienceintegratingaimachinelearningandbigdataforproactivethreathunting",
+    "version": "",
+    "doi": "10.70917/ijcisim-2026-6088",
+    "last_seen": "2026-11-29",
+    "emitted": true,
+    "author_keys": [
+      "afrasiyabali",
+      "asmajavaid",
+      "muhammadakram",
+      "muhammadnomanamjad"
     ]
   }
 }

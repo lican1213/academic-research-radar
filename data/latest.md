@@ -1,13 +1,12 @@
-# Academic Research Radar — 2026-11-29T18:41:46.590119+00:00
+# Academic Research Radar — 2026-11-30T03:25:39.313491+00:00
 
-**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 8
+**Status:** ok; **New or changed candidates:** 1; **Metadata prefilter passes:** 5
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 476 records
+- crossref: ok; 16/16 queries; 477 records
 - arxiv: ok; 4/4 queries; 0 records
-- chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 96 metadata rows
-  - Error: 财经研究: failed (TimeoutError: The read operation timed out); RSS=failed
+- chinese_journals: ok; article-level TOC 9/9 journals; nonempty sources 9/9; optional RSS=degraded; 107 metadata rows
 - NCPSSD topic index: ok; 8/8 queries; 18 records
 
 ## 中文重点期刊逐刊监测（公开目录和RSS，非文章审读）
@@ -17,7 +16,7 @@ This is metadata triage, not a verified reading or recommendation.
 - [管理世界](https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1): ok; 来源=catalog; 期次=2026-11; 可解析记录=30; 直接文章链接=30; 期次归属有证据=30; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
 - [世界经济](https://sjjj.magtech.com.cn/CN/home): ok; 来源=publisher; 期次=2026-11; 可解析记录=7; 直接文章链接=7; 期次归属有证据=7; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
 - [数量经济技术经济研究](https://www.jqte.net/sljjjsjjyj/ch/index.aspx): ok; 来源=publisher; 期次=2026-11; 可解析记录=9; 直接文章链接=9; 期次归属有证据=9; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
-- [财经研究](https://qks.sufe.edu.cn/J/CJYJ/Article/CurrentIssue/CN): failed; 来源=publisher; 期次=未核验; 可解析记录=0; 直接文章链接=未核验; 期次归属有证据=未核验; 覆盖类型=未核验; TimeoutError: The read operation timed out; RSS=failed, RSS文章=0, RSS最新事件=未核验
+- [财经研究](https://qks.sufe.edu.cn/J/CJYJ/Article/CurrentIssue/CN): ok; 来源=publisher; 期次=2026-09; 可解析记录=11; 直接文章链接=11; 期次归属有证据=11; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
 - [金融研究](http://www.jryj.org.cn/CN/1002-7246/current.shtml): ok; 来源=publisher; 期次=2026-10; 可解析记录=11; 直接文章链接=11; 期次归属有证据=11; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
 - [国际贸易问题](https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi): ok; 来源=publisher; 期次=2026-10; 可解析记录=10; 直接文章链接=10; 期次归属有证据=10; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
 - [世界经济研究](https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi): ok; 来源=publisher; 期次=2026-11; 可解析记录=9; 直接文章链接=9; 期次归属有证据=9; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
@@ -28,4 +27,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Strategic Food Marketing as a Catalyst for Food Security and Supply Chain Resilience During Geopolitical Disruptions: A Review](https://doi.org/10.6007/ijarbss/v16-i11/29520) — P1, prefilter 50, crossref_registration 2026-11-29, new
+- [The Resilience Premium in Strategic Procurement: A Structured Literature Review and Research Agenda for Geopolitical Supply Chain Resilience in Africa](https://doi.org/10.58425/jpscm.v5i6.656) — P1, prefilter 50, crossref_registration 2026-11-30, new

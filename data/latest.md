@@ -1,19 +1,20 @@
-# Academic Research Radar — 2026-11-30T03:25:39.313491+00:00
+# Academic Research Radar — 2026-11-30T23:23:22.602212+00:00
 
-**Status:** ok; **New or changed candidates:** 1; **Metadata prefilter passes:** 5
+**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 6
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 477 records
-- arxiv: ok; 4/4 queries; 0 records
-- chinese_journals: ok; article-level TOC 9/9 journals; nonempty sources 9/9; optional RSS=degraded; 107 metadata rows
+- crossref: ok; 16/16 queries; 474 records
+- arxiv: ok; 4/4 queries; 15 records
+- chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 77 metadata rows
+  - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=failed
 - NCPSSD topic index: ok; 8/8 queries; 18 records
 
 ## 中文重点期刊逐刊监测（公开目录和RSS，非文章审读）
 
 - [经济研究](https://ncpssd.org/journal/details.aspx?gch=95645X): ok; 来源=catalog; 期次=2026-10; 可解析记录=11; 直接文章链接=11; 期次归属有证据=11; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
 - [中国工业经济](https://ncpssd.org/journal/details.aspx?gch=93800A): ok; 来源=catalog; 期次=2026-09; 可解析记录=9; 直接文章链接=9; 期次归属有证据=9; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
-- [管理世界](https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1): ok; 来源=catalog; 期次=2026-11; 可解析记录=30; 直接文章链接=30; 期次归属有证据=30; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
+- [管理世界](https://www.cqvip.com/journal/95499X/95499X): catalog_only; 来源=catalog; 期次=2026-11; 可解析记录=0; 直接文章链接=0; 期次归属有证据=0; 覆盖类型=issue_only; issue_visible_but_articles_not_verified; RSS=failed, RSS文章=0, RSS最新事件=未核验
 - [世界经济](https://sjjj.magtech.com.cn/CN/home): ok; 来源=publisher; 期次=2026-11; 可解析记录=7; 直接文章链接=7; 期次归属有证据=7; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
 - [数量经济技术经济研究](https://www.jqte.net/sljjjsjjyj/ch/index.aspx): ok; 来源=publisher; 期次=2026-11; 可解析记录=9; 直接文章链接=9; 期次归属有证据=9; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
 - [财经研究](https://qks.sufe.edu.cn/J/CJYJ/Article/CurrentIssue/CN): ok; 来源=publisher; 期次=2026-09; 可解析记录=11; 直接文章链接=11; 期次归属有证据=11; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
@@ -27,4 +28,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [The Resilience Premium in Strategic Procurement: A Structured Literature Review and Research Agenda for Geopolitical Supply Chain Resilience in Africa](https://doi.org/10.58425/jpscm.v5i6.656) — P1, prefilter 50, crossref_registration 2026-11-30, new
+- [An Analysis of Supply Chain Resilience Strategies in Responding to Geopolitical Disruptions in the Food and Beverage Sector: A Systematic Literature Review](https://doi.org/10.1109/eecsi71504.2026.11801687) — P1, prefilter 50, crossref_registration 2026-11-30, new

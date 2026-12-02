@@ -1987,7 +1987,7 @@
     "title_norm": "strategicfoodmarketingasacatalystforfoodsecurityandsupplychainresilienceduringgeopoliticaldisruptionsareview",
     "version": "",
     "doi": "10.6007/ijarbss/v16-i11/29520",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-02",
     "emitted": true,
     "author_keys": [
       "nailinahar",
@@ -2000,7 +2000,7 @@
     "title_norm": "strategicfoodmarketingasacatalystforfoodsecurityandsupplychainresilienceduringgeopoliticaldisruptionsareview",
     "version": "",
     "doi": "10.6007/ijarbss/v16-i11/29520",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-02",
     "emitted": true,
     "author_keys": [
       "nailinahar",
@@ -2013,7 +2013,7 @@
     "title_norm": "theresiliencepremiuminstrategicprocurementastructuredliteraturereviewandresearchagendaforgeopoliticalsupplychainresilienceinafrica",
     "version": "",
     "doi": "10.58425/jpscm.v5i6.656",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-02",
     "emitted": true,
     "author_keys": [
       "valentinemokua"
@@ -2024,7 +2024,7 @@
     "title_norm": "theresiliencepremiuminstrategicprocurementastructuredliteraturereviewandresearchagendaforgeopoliticalsupplychainresilienceinafrica",
     "version": "",
     "doi": "10.58425/jpscm.v5i6.656",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-02",
     "emitted": true,
     "author_keys": [
       "valentinemokua"
@@ -2035,7 +2035,7 @@
     "title_norm": "ananalysisofsupplychainresiliencestrategiesinrespondingtogeopoliticaldisruptionsinthefoodandbeveragesectorasystematicliteraturereview",
     "version": "",
     "doi": "10.1109/eecsi71504.2026.11801687",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-02",
     "emitted": true,
     "author_keys": [
       "sulistyoheripracoyo",
@@ -2047,11 +2047,61 @@
     "title_norm": "ananalysisofsupplychainresiliencestrategiesinrespondingtogeopoliticaldisruptionsinthefoodandbeveragesectorasystematicliteraturereview",
     "version": "",
     "doi": "10.1109/eecsi71504.2026.11801687",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-02",
     "emitted": true,
     "author_keys": [
       "sulistyoheripracoyo",
       "wandaoctaviabrsitepu"
+    ]
+  },
+  "doi:10.3389/fsufs.2026.1960280": {
+    "fingerprint": "49b0f53470c6f65cb407",
+    "title_norm": "digitalintelligenceempowermentthemechanismandimplementationpathofaidrivensupplychainresilienceinlivestockenterprises",
+    "version": "",
+    "doi": "10.3389/fsufs.2026.1960280",
+    "last_seen": "2026-12-02",
+    "emitted": true,
+    "author_keys": [
+      "jinguoliu",
+      "longxue",
+      "weichengzheng",
+      "yunfeijia"
+    ]
+  },
+  "title:digitalintelligenceempowermentthemechanismandimplementationpathofaidrivensupplychainresilienceinlivestockenterprises": {
+    "fingerprint": "49b0f53470c6f65cb407",
+    "title_norm": "digitalintelligenceempowermentthemechanismandimplementationpathofaidrivensupplychainresilienceinlivestockenterprises",
+    "version": "",
+    "doi": "10.3389/fsufs.2026.1960280",
+    "last_seen": "2026-12-02",
+    "emitted": true,
+    "author_keys": [
+      "jinguoliu",
+      "longxue",
+      "weichengzheng",
+      "yunfeijia"
+    ]
+  },
+  "doi:10.54254/2754-1169/2026.ab39534": {
+    "fingerprint": "ae7e2c9db7e7b444d701",
+    "title_norm": "commoninstitutionalownershipandcorporatecollaborativeinnovationpromotionorinhibition",
+    "version": "",
+    "doi": "10.54254/2754-1169/2026.ab39534",
+    "last_seen": "2026-12-02",
+    "emitted": true,
+    "author_keys": [
+      "zhuoertian"
+    ]
+  },
+  "title:commoninstitutionalownershipandcorporatecollaborativeinnovationpromotionorinhibition": {
+    "fingerprint": "ae7e2c9db7e7b444d701",
+    "title_norm": "commoninstitutionalownershipandcorporatecollaborativeinnovationpromotionorinhibition",
+    "version": "",
+    "doi": "10.54254/2754-1169/2026.ab39534",
+    "last_seen": "2026-12-02",
+    "emitted": true,
+    "author_keys": [
+      "zhuoertian"
     ]
   }
 }

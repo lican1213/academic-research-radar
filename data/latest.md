@@ -1,24 +1,15 @@
-# Academic Research Radar — 2026-12-02T07:58:48.078428+00:00
+# Academic Research Radar — 2026-12-03T12:35:18.691594+00:00
 
-**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 5
+**Status:** degraded; **New or changed candidates:** 7; **Metadata prefilter passes:** 11
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 472 records
-- arxiv: failed; 0/4 queries; 0 records
-  - Error: all:patent AND (all:embedding OR all:semantic): HTTPError: HTTP Error 403: Forbidden
-  - Error: all:innovation AND all:patent: HTTPError: HTTP Error 403: Forbidden
-  - Error: all:"supply chain" AND (all:resilience OR all:geopolitical): HTTPError: HTTP Error 403: Forbidden
-  - Error: all:"artificial intelligence" AND (all:wages OR all:productivity): HTTPError: HTTP Error 403: Forbidden
+- crossref: ok; 16/16 queries; 474 records
+- arxiv: ok; 4/4 queries; 32 records
 - chinese_journals: degraded; article-level TOC 7/9 journals; nonempty sources 8/9; optional RSS=degraded; 86 metadata rows
   - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=failed
   - Error: 财经研究: mixed_links (primary_source_unavailable; catalog_fallback; mixed_or_unbound_links); RSS=failed
-  - Error: NCPSSD topic index: degraded (4/8)
-- NCPSSD topic index: degraded; 4/8 queries; 7 records
-  - Error: 供应链关系: TimeoutError: The read operation timed out
-  - Error: 对外直接投资: TimeoutError: The read operation timed out
-  - Error: 专利文本: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout
-  - Error: 人工智能: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout
+- NCPSSD topic index: ok; 8/8 queries; 20 records
 
 ## 中文重点期刊逐刊监测（公开目录和RSS，非文章审读）
 
@@ -34,19 +25,14 @@ This is metadata triage, not a verified reading or recommendation.
 
 ### 本次首次观察到的中文文献（不等于今日发表）
 
-- [投资者保护、债务违约与公债市场*——基于1932年公债整理的研究](https://qks.sufe.edu.cn/J/j00001/Article/Details/uxXah8S5-3j1S-hLuu-M0eR-y3kCzN9kkGEE) — 财经研究 2026-10; 首次观察 2026-12-02; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [机器人真的能促进企业创新吗？——基于“受困要素理论”的分析](https://qks.sufe.edu.cn/J/j00001/Article/Details/dYIS2Lku-7Orz-sduW-ESeN-BOS4SrZ5h7tQ) — 财经研究 2026-10; 首次观察 2026-12-02; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [政府补贴何以影响市场竞争——基于混合所有制改革和二元边际的新视角](https://qks.sufe.edu.cn/J/j00001/Article/Details/mCgZ4ohN-b50n-Ky8O-J1u3-TLUojh72A8Cj) — 财经研究 2026-10; 首次观察 2026-12-02; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [出口退税央地分担与资本要素流动——基于企业异地投资的视角](https://qks.sufe.edu.cn/J/j00001/Article/Details/jY3QvCtL-99zs-CBnI-JLsp-QOgz9VBZT0E1) — 财经研究 2026-10; 首次观察 2026-12-02; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [新型科技金融政策工具与商业信用融资——基于“创新积分制”的证据](https://qks.sufe.edu.cn/J/j00001/Article/Details/cDaidO4H-e192-ht3A-jIsH-yTdgDXkxFsyu) — 财经研究 2026-10; 首次观察 2026-12-02; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [普惠金融视角下的资本市场扶贫——来自证券公司“一司一县”结对帮扶的证据](https://qks.sufe.edu.cn/J/j00001/Article/Details/dm09HTeX-ucmi-kSE2-z85r-ppaeco64MVXr) — 财经研究 2026-10; 首次观察 2026-12-02; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [深耕国内市场如何影响企业跨境资源整合——基于企业国内并购的视角](https://qks.sufe.edu.cn/J/j00001/Article/Details/xcDUa5Gn-r8Kg-8HEI-TEKs-uugdoPdRWgEi) — 财经研究 2026-10; 首次观察 2026-12-02; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [政府官员调研与企业供应链韧性](https://qks.sufe.edu.cn/J/j00001/Article/Details/ti0qsYVw-RPuF-Kcde-qMdh-kU0FNOXER0pH) — 财经研究 2026-10; 首次观察 2026-12-02; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [产业政策的链上传导效果：上下游支持与企业长鞭效应](https://qks.sufe.edu.cn/J/j00001/Article/Details/tttBch5r-e3WJ-g6FU-edsL-3AbNPFjSF5cW) — 财经研究 2026-10; 首次观察 2026-12-02; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [全国一体化算力网建设与企业跨区域数字创新——基于智算中心异地部署的经验证据](https://qks.sufe.edu.cn/J/j00001/Article/Details/poNGon4s-g0eh-DpGQ-7Wsy-VK2NRf4sxGM5) — 财经研究 2026-10; 首次观察 2026-12-02; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [地区间跨行业技术互补与区域发展不平衡——基于行业结构差异的新视角](https://qks.sufe.edu.cn/J/j00001/Article/Details/rZQcie5q-dju5-NQ4O-AUVU-BLVFdvCtfTfY) — 财经研究 2026-10; 首次观察 2026-12-02; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
+本次无新增中文候选；不等于无新论文。目录、混合期次、索引倒退或网络失败均需独立补查。
 
 ## New or revised candidates
 
-- [Digital-intelligence empowerment: the mechanism and implementation path of AI-driven supply chain resilience in livestock enterprises](https://doi.org/10.3389/fsufs.2026.1960280) — P1, prefilter 50, crossref_registration 2026-12-01, new
-- [Common Institutional Ownership and Corporate Collaborative Innovation: Promotion or Inhibition?](https://doi.org/10.54254/2754-1169/2026.ab39534) — P3, prefilter 42, crossref_registration 2026-12-01, new
+- [Corporate ESG Performance, Patient Capital, and Green Innovation Bubbles](https://doi.org/10.3390/su182312318) — P0, prefilter 47, crossref_registration 2026-12-02, new
+- [How Patient Capital “Accompanies” Corporate Growth—The Case of Shanxi Jinbo Bio](https://doi.org/10.70267/fer.v3n8.4551) — P0, prefilter 45, crossref_registration 2026-12-03, new
+- [Geopolitical risk, global value chains, and protectionism](https://doi.org/10.1017/bap.2026.10033) — P1, prefilter 61, crossref_registration 2026-12-03, new
+- [A survey on AI for supply chain resilience](https://doi.org/10.1007/s10696-026-09694-1) — P1, prefilter 50, crossref_registration 2026-12-02, new
+- [Engineering Management Integration for Supply Chain Resilience: Leveraging Technology, Quality Systems, and Artificial Intelligence for Strategic Agility](https://doi.org/10.52710/nrfhh.5217) — P1, prefilter 50, crossref_registration 2026-12-03, new
+- [Impact of Artificial Intelligence on Supply Chain Performance: Mediation Role of Supply Chain Resilience](https://doi.org/10.35484/pssr.2024(8-iv)32) — P1, prefilter 50, crossref_registration 2026-12-02, new
+- [Pricing climate geopolitical risk](https://doi.org/10.52843/cassyni.zrz29n) — P1, prefilter 45, crossref_registration 2026-12-02, new

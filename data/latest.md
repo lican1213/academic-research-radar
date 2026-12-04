@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-03T12:35:18.691594+00:00
+# Academic Research Radar — 2026-12-04T11:02:39.785259+00:00
 
-**Status:** degraded; **New or changed candidates:** 7; **Metadata prefilter passes:** 11
+**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 9
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 474 records
-- arxiv: ok; 4/4 queries; 32 records
+- crossref: ok; 16/16 queries; 471 records
+- arxiv: ok; 4/4 queries; 33 records
 - chinese_journals: degraded; article-level TOC 7/9 journals; nonempty sources 8/9; optional RSS=degraded; 86 metadata rows
   - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=failed
   - Error: 财经研究: mixed_links (primary_source_unavailable; catalog_fallback; mixed_or_unbound_links); RSS=failed
@@ -29,10 +29,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Corporate ESG Performance, Patient Capital, and Green Innovation Bubbles](https://doi.org/10.3390/su182312318) — P0, prefilter 47, crossref_registration 2026-12-02, new
-- [How Patient Capital “Accompanies” Corporate Growth—The Case of Shanxi Jinbo Bio](https://doi.org/10.70267/fer.v3n8.4551) — P0, prefilter 45, crossref_registration 2026-12-03, new
-- [Geopolitical risk, global value chains, and protectionism](https://doi.org/10.1017/bap.2026.10033) — P1, prefilter 61, crossref_registration 2026-12-03, new
-- [A survey on AI for supply chain resilience](https://doi.org/10.1007/s10696-026-09694-1) — P1, prefilter 50, crossref_registration 2026-12-02, new
-- [Engineering Management Integration for Supply Chain Resilience: Leveraging Technology, Quality Systems, and Artificial Intelligence for Strategic Agility](https://doi.org/10.52710/nrfhh.5217) — P1, prefilter 50, crossref_registration 2026-12-03, new
-- [Impact of Artificial Intelligence on Supply Chain Performance: Mediation Role of Supply Chain Resilience](https://doi.org/10.35484/pssr.2024(8-iv)32) — P1, prefilter 50, crossref_registration 2026-12-02, new
-- [Pricing climate geopolitical risk](https://doi.org/10.52843/cassyni.zrz29n) — P1, prefilter 45, crossref_registration 2026-12-02, new
+No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.

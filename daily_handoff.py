@@ -23,7 +23,10 @@ def git(*args):
 
 
 def timestamp(value):
-    return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(timezone.utc)
+    when = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    if when.utcoffset() is None:
+        raise ValueError("timestamp requires timezone")
+    return when.astimezone(timezone.utc)
 
 
 def pick(row, fields):
@@ -78,12 +81,16 @@ def journal_summary(report):
     return result
 
 
-def build(report, now, history, *, repository, run_id, head_sha, outcome, previous_generated_at=None, gaps=()):
+def build(report, now, history, *, repository, run_id, head_sha, outcome,
+          previous_generated_at=None, gaps=(), scan_started_at=None, latest_blob_sha=None):
     """Preserve events separately; don't silently merge similar titles or mutate ledgers."""
     cutoff = now - timedelta(hours=48)
     errors = list(gaps)
     prior = []
     for commit, old in history:
+        if not isinstance(old, dict):
+            errors.append({"commit": commit, "reason": "historical report is not an object"})
+            continue
         if revision(old) != revision(report):
             continue
         try:
@@ -96,7 +103,10 @@ def build(report, now, history, *, repository, run_id, head_sha, outcome, previo
     generated = report.get("generated_at")
     fresh = False
     try:
-        fresh = cutoff <= timestamp(generated) <= now and generated != previous_generated_at
+        when = timestamp(generated)
+        start = timestamp(scan_started_at) if scan_started_at else now - timedelta(hours=36)
+        fresh = (max(start, now - timedelta(hours=36)) <= when <= now
+                 and generated != previous_generated_at)
     except (ValueError, AttributeError, TypeError):
         pass
     return {
@@ -104,6 +114,8 @@ def build(report, now, history, *, repository, run_id, head_sha, outcome, previo
         "built_at": now.isoformat(), "window_start": cutoff.isoformat(),
         "run_id": run_id, "head_sha": head_sha, "scan_outcome": outcome,
         "current_is_new_output": fresh,
+        "current_usable": fresh and outcome == "success" and report.get("status") in ("ok", "degraded"),
+        "scan_started_at": scan_started_at, "latest_blob_sha": latest_blob_sha,
         "current": snapshot(report),
         "source_status": source_summary(report), "journals": journal_summary(report),
         "prefilter_diagnostics": [pick(row, ("title", "project", "score", "source", "event_at", "url"))
@@ -134,7 +146,11 @@ def read_history(now, repository):
                 marker = json.loads(git("show", commit + ":data/fork_initialized.json"))
                 if marker.get("repository") != repository:
                     continue
-            except (subprocess.CalledProcessError, ValueError, OSError):
+            except subprocess.CalledProcessError:
+                # Missing marker is expected in pre-bootstrap inherited commits.
+                continue
+            except (ValueError, OSError, AttributeError):
+                gaps.append({"commit": commit, "reason": "fork marker unreadable"})
                 continue
         try:
             history.append((commit, json.loads(git("show", commit + ":" + LATEST))))
@@ -155,14 +171,15 @@ def main():
     packet = build(report, now, history, repository=repository,
                    run_id=os.environ["GITHUB_RUN_ID"], head_sha=os.environ["GITHUB_SHA"],
                    outcome=os.environ["SCAN_OUTCOME"], previous_generated_at=previous,
-                   gaps=gaps)
+                   gaps=gaps, scan_started_at=os.environ["SCAN_STARTED_AT"],
+                   latest_blob_sha=git("hash-object", LATEST))
     output = Path("data/daily_handoff.json")
     tmp = output.with_suffix(".tmp")
     tmp.write_text(json.dumps(packet, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     tmp.replace(output)
     print(f"handoff: {len(history)} snapshots, {output.stat().st_size} bytes, "
           f"history={packet['history_status']}, fresh={packet['current_is_new_output']}")
-    return 0 if packet["current_is_new_output"] else 2
+    return 0 if packet["current_usable"] else 2
 
 
 if __name__ == "__main__":

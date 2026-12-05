@@ -29,6 +29,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Remove inherited or stale handoff from this runner
+        run: rm -f data/daily_handoff.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -36,12 +38,14 @@ jobs:
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: python fork_bootstrap.py --repository "$GITHUB_REPOSITORY" --data data
+      - name: Record scan start
+        run: echo "SCAN_STARTED_AT=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
       - name: Scan public metadata
         id: collect
         continue-on-error: true
         run: python radar.py --out data
       - name: Build compact daily evidence handoff
-        if: always() && steps.collect.outcome != 'skipped'
+        if: always() && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure')
         env:
           SCAN_OUTCOME: ${{ steps.collect.outcome }}
         run: python daily_handoff.py
@@ -51,8 +55,8 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/latest.json data/latest.md data/seen.json data/chinese_seen.json
-          if [ -f data/daily_handoff.json ]; then
-            git add data/daily_handoff.json
+          if [ -f data/daily_handoff.json ] || git ls-files --error-unmatch data/daily_handoff.json >/dev/null 2>&1; then
+            git add -A -- data/daily_handoff.json
           fi
           if [ -f data/fork_initialized.json ]; then
             git add data/fork_initialized.json

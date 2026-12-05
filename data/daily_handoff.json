@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "repository": "lican1213/academic-research-radar",
+  "built_at": "2026-12-05T02:23:55.977675+00:00",
+  "window_start": "2026-12-03T02:23:55.977675+00:00",
+  "run_id": "47467036376",
+  "head_sha": "052f3a41d593d1d088042f1ab35beb62e37f90f1",
+  "scan_outcome": "success",
+  "current_is_new_output": true,
+  "current": {
+    "generated_at": "2026-12-05T02:21:31.301645+00:00",
+    "status": "degraded",
+    "since": "2026-12-02",
+    "scanned_candidates": 405,
+    "prefilter_pass_count": 8,
+    "data_commit": null,
+    "new_candidates": [
+      {
+        "id": "doi:10.70610/jcpa.2291",
+        "title": "Digital Twins for Supply Chain Resilience: A Systematic Literature Review of Capabilities and Boundary Conditions",
+        "authors": [
+          "Vivi Sumanti Tuuk",
+          "Sweetly Gebby Warouw",
+          "Benny Lule"
+        ],
+        "url": "https://doi.org/10.70610/jcpa.2291",
+        "doi": "10.70610/jcpa.2291",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Journal of  Creative Power and Ambition (JCPA)",
+        "type": "journal-article",
+        "published_at": "2026-11-22",
+        "metadata_created_at": "2026-12-04",
+        "event_at": "2026-12-04",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.70610/jcpa.2291"
+        ]
+      }
+    ],
+    "chinese_new_candidates": [],
+    "chinese_historical_backfill_leads": []
+  },
+  "source_status": {
+    "crossref": {
+      "status": "ok",
+      "queries_ok": 16,
+      "queries_total": 16,
+      "records": 469,
+      "errors": []
+    },
+    "arxiv": {
+      "status": "ok",
+      "queries_ok": 4,
+      "queries_total": 4,
+      "records": 32,
+      "errors": []
+    },
+    "chinese_journals": {
+      "status": "degraded",
+      "queries_ok": 8,
+      "queries_total": 9,
+      "records": 86,
+      "errors": [
+        "管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=failed",
+        "财经研究: mixed_links (primary_source_unavailable; catalog_fallback; mixed_or_unbound_links); RSS=failed",
+        "国际贸易问题: toc_metadata (primary_source_unavailable; catalog_fallback); RSS=failed",
+        "世界经济研究: toc_metadata (primary_source_unavailable; catalog_fallback); RSS=failed"
+      ],
+      "article_level_ok": 5,
+      "article_level_total": 9,
+      "rss_health": "degraded",
+      "ncpssd_topic_index": {
+        "status": "ok",
+        "queries_ok": 8,
+        "queries_total": 8,
+        "records": 20,
+        "errors": []
+      }
+    }
+  },
+  "journals": [
+    {
+      "journal": "经济研究",
+      "issue": "2026-10",
+      "last_known_issue": "2026-10",
+      "status": "ok",
+      "coverage_kind": "issue_bound_links",
+      "source_kind": "catalog",
+      "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
+      "article_link_count": 11,
+      "issue_metadata_count": 11,
+      "snapshot_counts": {
+        "total": 11,
+        "current_issue": 11,
+        "historical_or_unbound": 0,
+        "verified_links": 0,
+        "verified_dates": 0
+      },
+      "rss": {
+        "status": "failed",
+        "article_count": 0,
+        "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
+      }
+    },
+    {
+      "journal": "中国工业经济",
+      "issue": "2026-09",
+      "last_known_issue": "2026-09",
+      "status": "ok",
+      "coverage_kind": "issue_bound_links",
+      "source_kind": "catalog",
+      "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
+      "article_link_count": 9,
+      "issue_metadata_count": 9,
+      "snapshot_counts": {
+        "total": 9,
+        "current_issue": 9,
+        "historical_or_unbound": 0,
+        "verified_links": 0,
+        "verified_dates": 0
+      },
+      "rss": {
+        "status": "failed",
+        "article_count": 0,
+        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+      }
+    },
+    {
+      "journal": "管理世界",
+      "issue": "2026-11",
+      "last_known_issue": "2026-11",
+      "status": "catalog_only",
+      "coverage_kind": "issue_only",
+      "source_kind": "catalog",
+      "url": "https://www.cqvip.com/journal/95499X/95499X",
+      "article_link_count": 0,
+      "issue_metadata_count": 0,
+      "reason": "issue_visible_but_articles_not_verified",
+      "source_attempts": [
+        {
+          "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
+          "status": "stale_index",
+          "issue": "2026-10"
+        },
+        {
+          "url": "https://www.cqvip.com/journal/95499X/95499X",
+          "status": "verified_issue_only",
+          "issue": "2026-11",
+          "row_count": 0
+        },
+        {
+          "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
+          "status": "stale_index",
+          "issue": "2026-10"
+        }
+      ],
+      "snapshot_counts": {
+        "total": 0,
+        "current_issue": 0,
+        "historical_or_unbound": 0,
+        "verified_links": 0,
+        "verified_dates": 0
+      },
+      "rss": {
+        "status": "failed",
+        "article_count": 0,
+        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+      }
+    },
+    {
+      "journal": "世界经济",
+      "issue": "2026-11",
+      "last_known_issue": "2026-11",
+      "status": "ok",
+      "coverage_kind": "issue_bound_links",
+      "source_kind": "publisher",
+      "url": "https://sjjj.magtech.com.cn/CN/home",
+      "article_link_count": 7,
+      "issue_metadata_count": 7,
+      "snapshot_counts": {
+        "total": 7,
+        "current_issue": 7,
+        "historical_or_unbound": 0,
+        "verified_links": 0,
+        "verified_dates": 0
+      },
+      "rss": {
+        "status": "failed",
+        "article_count": 0,
+        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+      }
+    },
+    {
+      "journal": "数量经济技术经济研究",
+      "issue": "2026-11",
+      "last_known_issue": "2026-11",
+      "status": "ok",
+      "coverage_kind": "issue_bound_links",
+      "source_kind": "publisher",
+      "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
+      "article_link_count": 9,
+      "issue_metadata_count": 9,
+      "snapshot_counts": {
+        "total": 9,
+        "current_issue": 9,
+        "historical_or_unbound": 0,
+        "verified_links": 0,
+        "verified_dates": 0
+      },
+      "rss": {
+        "status": "failed",
+        "article_count": 0,
+        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+      }
+    },
+    {
+      "journal": "财经研究",
+      "issue": "2026-10",
+      "last_known_issue": "2026-10",
+      "status": "mixed_links",
+      "coverage_kind": "mixed_or_unbound_links",
+      "source_kind": "publisher",
+      "url": "https://qks.sufe.edu.cn/J/CJYJ/Article/Latest",
+      "article_link_count": 20,
+      "issue_metadata_count": 11,
+      "reason": "primary_source_unavailable; catalog_fallback; mixed_or_unbound_links",
+      "snapshot_counts": {
+        "total": 20,
+        "current_issue": 11,
+        "historical_or_unbound": 9,
+        "verified_links": 0,
+        "verified_dates": 0
+      },
+      "rss": {
+        "status": "failed",
+        "article_count": 0,
+        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+      }
+    },
+    {
+      "journal": "金融研究",
+      "issue": "2026-10",
+      "last_known_issue": "2026-10",
+      "status": "ok",
+      "coverage_kind": "issue_bound_links",
+      "source_kind": "publisher",
+      "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
+      "article_link_count": 11,
+      "issue_metadata_count": 11,
+      "source_attempts": [
+        {
+          "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
+          "status": "parsed_rows",
+          "issue": "2026-10",
+          "row_count": 11
+        }
+      ],
+      "snapshot_counts": {
+        "total": 11,
+        "current_issue": 11,
+        "historical_or_unbound": 0,
+        "verified_links": 0,
+        "verified_dates": 0
+      },
+      "rss": {
+        "status": "failed",
+        "article_count": 0,
+        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+      }
+    },
+    {
+      "journal": "国际贸易问题",
+      "issue": "2026-10",
+      "last_known_issue": "2026-10",
+      "status": "toc_metadata",
+      "coverage_kind": "issue_metadata",
+      "source_kind": "catalog",
+      "url": "https://ncpssd.org/journal/details?gch=96001X",
+      "article_link_count": 0,
+      "issue_metadata_count": 10,
+      "reason": "primary_source_unavailable; catalog_fallback",
+      "snapshot_counts": {
+        "total": 10,
+        "current_issue": 10,
+        "historical_or_unbound": 0,
+        "verified_links": 0,
+        "verified_dates": 0
+      },
+      "rss": {
+        "status": "failed",
+        "article_count": 0,
+        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+      }
+    },
+    {
+      "journal": "世界经济研究",
+      "issue": "2026-11",
+      "last_known_issue": "2026-11",
+      "status": "toc_metadata",
+      "coverage_kind": "issue_metadata",
+      "source_kind": "catalog",
+      "url": "https://ncpssd.org/journal/details?gch=91453X",
+      "article_link_count": 0,
+      "issue_metadata_count": 9,
+      "reason": "primary_source_unavailable; catalog_fallback",
+      "snapshot_counts": {
+        "total": 9,
+        "current_issue": 9,
+        "historical_or_unbound": 0,
+        "verified_links": 0,
+        "verified_dates": 0
+      },
+      "rss": {
+        "status": "failed",
+        "article_count": 0,
+        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+      }
+    }
+  ],
+  "prefilter_diagnostics": [
+    {
+      "title": "Corporate ESG Performance, Patient Capital, and Green Innovation Bubbles",
+      "project": "P0",
+      "score": 47,
+      "source": "crossref",
+      "event_at": "2026-12-02",
+      "url": "https://doi.org/10.3390/su182312318"
+    },
+    {
+      "title": "How Patient Capital “Accompanies” Corporate Growth—The Case of Shanxi Jinbo Bio",
+      "project": "P0",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-03",
+      "url": "https://doi.org/10.70267/fer.v3n8.4551"
+    },
+    {
+      "title": "Geopolitical risk, global value chains, and protectionism",
+      "project": "P1",
+      "score": 61,
+      "source": "crossref",
+      "event_at": "2026-12-03",
+      "url": "https://doi.org/10.1017/bap.2026.10033"
+    },
+    {
+      "title": "A survey on AI for supply chain resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-02",
+      "url": "https://doi.org/10.1007/s10696-026-09694-1"
+    },
+    {
+      "title": "Digital Twins for Supply Chain Resilience: A Systematic Literature Review of Capabilities and Boundary Conditions",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-04",
+      "url": "https://doi.org/10.70610/jcpa.2291"
+    },
+    {
+      "title": "Engineering Management Integration for Supply Chain Resilience: Leveraging Technology, Quality Systems, and Artificial Intelligence for Strategic Agility",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-03",
+      "url": "https://doi.org/10.52710/nrfhh.5217"
+    },
+    {
+      "title": "Impact of Artificial Intelligence on Supply Chain Performance: Mediation Role of Supply Chain Resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-02",
+      "url": "https://doi.org/10.35484/pssr.2024(8-iv)32"
+    },
+    {
+      "title": "Pricing climate geopolitical risk",
+      "project": "P1",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-02",
+      "url": "https://doi.org/10.52843/cassyni.zrz29n"
+    }
+  ],
+  "history_status": "complete_for_visible_commit_history",
+  "history_gaps": [],
+  "history": [
+    {
+      "generated_at": "2026-12-04T11:02:39.785259+00:00",
+      "status": "degraded",
+      "since": "2026-12-01",
+      "scanned_candidates": 413,
+      "prefilter_pass_count": 9,
+      "data_commit": "b9219dd2bce3c944046798e8fd786c4422f87f48",
+      "new_candidates": [],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
+    {
+      "generated_at": "2026-12-03T12:35:18.691594+00:00",
+      "status": "degraded",
+      "since": "2026-11-30",
+      "scanned_candidates": 415,
+      "prefilter_pass_count": 11,
+      "data_commit": "b8c430363af23cb2433372d4172197aefbece182",
+      "new_candidates": [
+        {
+          "id": "doi:10.3390/su182312318",
+          "title": "Corporate ESG Performance, Patient Capital, and Green Innovation Bubbles",
+          "authors": [
+            "Xiaomeng Liu",
+            "Yifan Yao"
+          ],
+          "url": "https://doi.org/10.3390/su182312318",
+          "doi": "10.3390/su182312318",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Sustainability",
+          "type": "journal-article",
+          "published_at": "2026-12-02",
+          "metadata_created_at": "2026-12-02",
+          "event_at": "2026-12-02",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P0",
+          "prefilter_score": 47,
+          "change": "new"
+        },
+        {
+          "id": "doi:10.70267/fer.v3n8.4551",
+          "title": "How Patient Capital “Accompanies” Corporate Growth—The Case of Shanxi Jinbo Bio",
+          "authors": [
+            "Yifei Wang"
+          ],
+          "url": "https://doi.org/10.70267/fer.v3n8.4551",
+          "doi": "10.70267/fer.v3n8.4551",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Financial Economics Research",
+          "type": "journal-article",
+          "published_at": "2026-12-03",
+          "metadata_created_at": "2026-12-03",
+          "event_at": "2026-12-03",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P0",
+          "prefilter_score": 45,
+          "change": "new"
+        },
+        {
+          "id": "doi:10.1017/bap.2026.10033",
+          "title": "Geopolitical risk, global value chains, and protectionism",
+          "authors": [
+            "Young Jun Choi",
+            "Andreas Dür"
+          ],
+          "url": "https://doi.org/10.1017/bap.2026.10033",
+          "doi": "10.1017/bap.2026.10033",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Business and Politics",
+          "type": "journal-article",
+          "published_at": "2026-12-03",
+          "metadata_created_at": "2026-12-03",
+          "event_at": "2026-12-03",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 61,
+          "change": "new"
+        },
+        {
+          "id": "doi:10.1007/s10696-026-09694-1",
+          "title": "A survey on AI for supply chain resilience",
+          "authors": [
+            "Dmitry Ivanov"
+          ],
+          "url": "https://doi.org/10.1007/s10696-026-09694-1",
+          "doi": "10.1007/s10696-026-09694-1",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Flexible Services and Manufacturing Journal",
+          "type": "journal-article",
+          "published_at": "2026-12-02",
+          "metadata_created_at": "2026-12-02",
+          "event_at": "2026-12-02",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.1007/s10696-026-09694-1"
+          ]
+        },
+        {
+          "id": "doi:10.52710/nrfhh.5217",
+          "title": "Engineering Management Integration for Supply Chain Resilience: Leveraging Technology, Quality Systems, and Artificial Intelligence for Strategic Agility",
+          "authors": [
+            "Mazin Nawwaf Assi"
+          ],
+          "url": "https://doi.org/10.52710/nrfhh.5217",
+          "doi": "10.52710/nrfhh.5217",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Natural Resources for Human Health",
+          "type": "journal-article",
+          "published_at": "2025-03-05",
+          "metadata_created_at": "2026-12-03",
+          "event_at": "2026-12-03",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.52710/nrfhh.5217"
+          ]
+        },
+        {
+          "id": "doi:10.35484/pssr.2024(8-iv)32",
+          "title": "Impact of Artificial Intelligence on Supply Chain Performance: Mediation Role of Supply Chain Resilience",
+          "authors": [
+            "Akram Rashid",
+            "Abdul Kabeer Kazi",
+            "Muhammad Sufyan Ramish"
+          ],
+          "url": "https://doi.org/10.35484/pssr.2024(8-iv)32",
+          "doi": "10.35484/pssr.2024(8-iv)32",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Pakistan Social Sciences Review",
+          "type": "journal-article",
+          "published_at": "2024-11-27",
+          "metadata_created_at": "2026-12-02",
+          "event_at": "2026-12-02",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.35484/pssr.2024(8-iv)32"
+          ]
+        },
+        {
+          "id": "doi:10.52843/cassyni.zrz29n",
+          "title": "Pricing climate geopolitical risk",
+          "authors": [
+            "Papa Orgen"
+          ],
+          "url": "https://doi.org/10.52843/cassyni.zrz29n",
+          "doi": "10.52843/cassyni.zrz29n",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "",
+          "type": "posted-content",
+          "published_at": "2026-09-02",
+          "metadata_created_at": "2026-12-02",
+          "event_at": "2026-12-02",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 45,
+          "change": "new"
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    }
+  ],
+  "note": "Metadata only; candidate events are not publication dates or delivered recommendations. History coverage is relative to build time, not report delivery time. Confirm run conclusion and data commit independently; supplement official sources."
+}

@@ -1,5 +1,12 @@
 # Academic Radar MOC
 
+## 2026-12-05 / 日报交付链修复：紧凑证据包（验收进行中）
+
+- 实际故障：12月4日生产 run 47321522101 已成功、数据提交 b9219dd2，12月5日晨仍有有效数据，但 ChatGPT 日报反复仅识别接口就结束。12月5日任务约10秒完成，latest_result 无可读结果；缺少平台内部日志，不把大文件/提示词复杂度假定为唯一根因。最新原始 latest.json 约105KB，含重复期刊元数据；中文目录7/9纯期次绑定、管理世界 issue_only、财经研究 mixed_links，RSS九刊失败。GitHub 原时段最近存在遗漏/延迟；保持调度不变。
+- Ponytail：复用现有 Git 历史、原工作流和 artifact；参考 Prefect 的中间结果持久化/失败隔离及 actions/upload-artifact 的独立快照；不用新服务/API/数据库。新增 data/daily_handoff.json，由真实 scan 生成，含运行ID、head SHA、当次状态和各刊独立覆盖、预筛及候选事件、48小时历史提交快照及缺口。仅公开元数据，不修改原 latest 或去重算法/账本；不合并相似题名，不把事件日期当发表日。历史使用实际 git 提交，排除异 profile/其他 fork 的历史；失败/旧产物不冒充新扫描。保留原始 latest.json、latest.md、MOC、原文核验和官方独立补检要求。
+- 验收门：匹配 HEAD CI、合并后真实扫描、读取 handoff 中实际 run_id/head_sha 和同次原产物、历史候选无漏、失败状态显式、ChatGPT 正常交付至少一次。CI/新文件不等于日报已恢复。不得改变频率、通知规则、研究评分或 PDF 门。
+
+
 ## 2026-11-22 / 科研信息质量对抗式审查与文献身份修复（PR #36）
 
 **研究目标与边界**：本轮审查 main、README、AGENTS、历史 PR/Issues、Actions、latest.json/latest.md、中文目录/NCPSSD/CNKI适配、PDF 证据及既有 MOC。按照 Karpathy + Ponytail Skill 的「复用—stdlib—最小改动—可重复证伪」原则执行，不引入新爬虫框架、数据库或模型依赖；不触碰每日 09:30 ChatGPT 日报、原双时段 scan cron、通知策略、既有去重账本、PDF 交付权限及未发表稿件。参考 OpenAI Codex 迭代修复、Skills Evals、Structured Outputs 与 VeriRefer/traceable-research-mcp 的文献身份验证及证据分级思路，仅采用本次有实证支持的窄修复。

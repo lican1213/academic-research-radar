@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - 'radar.py'
+      - 'daily_handoff.py'
       - 'chinese_journals.py'
       - 'fork_bootstrap.py'
       - 'radar_profile.json'
@@ -26,6 +27,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -37,12 +40,20 @@ jobs:
         id: collect
         continue-on-error: true
         run: python radar.py --out data
+      - name: Build compact daily evidence handoff
+        if: always() && steps.collect.outcome != 'skipped'
+        env:
+          SCAN_OUTCOME: ${{ steps.collect.outcome }}
+        run: python daily_handoff.py
       - name: Preserve latest status and seen ledger
         if: always()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/latest.json data/latest.md data/seen.json data/chinese_seen.json
+          if [ -f data/daily_handoff.json ]; then
+            git add data/daily_handoff.json
+          fi
           if [ -f data/fork_initialized.json ]; then
             git add data/fork_initialized.json
           fi
@@ -69,6 +80,7 @@ jobs:
           path: |
             data/latest.json
             data/latest.md
+            data/daily_handoff.json
             data/chinese_seen.json
           if-no-files-found: error
           retention-days: 30

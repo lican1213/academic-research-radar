@@ -1,23 +1,51 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-05T03:39:45.804094+00:00",
-  "window_start": "2026-12-03T03:39:45.804094+00:00",
-  "run_id": "47474319634",
-  "head_sha": "358b5ae0890ea1abca410f1c568408d40188d60d",
+  "built_at": "2026-12-05T18:47:37.830660+00:00",
+  "window_start": "2026-12-03T18:47:37.830660+00:00",
+  "run_id": "47555658740",
+  "head_sha": "0c2bce9523fc941b831967673af09a8435ddf142",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-05T03:37:59Z",
-  "latest_blob_sha": "294074aac9740c3c2f9313040eb1417dd8ac6b97",
+  "scan_started_at": "2026-12-05T18:46:24Z",
+  "latest_blob_sha": "ae5b58c23fd35e4f9ff58cb6c7a45c0b0e500646",
   "current": {
-    "generated_at": "2026-12-05T03:37:59.829813+00:00",
+    "generated_at": "2026-12-05T18:46:25.058244+00:00",
     "status": "degraded",
     "since": "2026-12-02",
-    "scanned_candidates": 405,
-    "prefilter_pass_count": 8,
+    "scanned_candidates": 407,
+    "prefilter_pass_count": 9,
     "data_commit": null,
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "doi:10.1016/j.chieco.2026.102795",
+        "title": "Sanctions spillovers and disruptive innovation in AI supply chains: Evidence from U.S. export controls on China",
+        "authors": [
+          "Yifang Liu",
+          "Bowen Shi",
+          "Chaoping Xie",
+          "Jinchen Yan",
+          "Jiahui Yuan"
+        ],
+        "url": "https://doi.org/10.1016/j.chieco.2026.102795",
+        "doi": "10.1016/j.chieco.2026.102795",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "China Economic Review",
+        "type": "journal-article",
+        "published_at": "2026-12-01",
+        "metadata_created_at": "2026-12-05",
+        "event_at": "2026-12-05",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 46,
+        "change": "new"
+      }
+    ],
     "chinese_new_candidates": [],
     "chinese_historical_backfill_leads": []
   },
@@ -26,7 +54,7 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 469,
+      "records": 471,
       "errors": []
     },
     "arxiv": {
@@ -352,6 +380,14 @@
       "url": "https://doi.org/10.35484/pssr.2024(8-iv)32"
     },
     {
+      "title": "Sanctions spillovers and disruptive innovation in AI supply chains: Evidence from U.S. export controls on China",
+      "project": "P1",
+      "score": 46,
+      "source": "crossref",
+      "event_at": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.chieco.2026.102795"
+    },
+    {
       "title": "Pricing climate geopolitical risk",
       "project": "P1",
       "score": 45,
@@ -363,6 +399,17 @@
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-05T03:37:59.829813+00:00",
+      "status": "degraded",
+      "since": "2026-12-02",
+      "scanned_candidates": 405,
+      "prefilter_pass_count": 8,
+      "data_commit": "0c2bce9523fc941b831967673af09a8435ddf142",
+      "new_candidates": [],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-05T02:28:19.465867+00:00",
       "status": "degraded",
@@ -422,192 +469,6 @@
       "prefilter_pass_count": 9,
       "data_commit": "b9219dd2bce3c944046798e8fd786c4422f87f48",
       "new_candidates": [],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-03T12:35:18.691594+00:00",
-      "status": "degraded",
-      "since": "2026-11-30",
-      "scanned_candidates": 415,
-      "prefilter_pass_count": 11,
-      "data_commit": "b8c430363af23cb2433372d4172197aefbece182",
-      "new_candidates": [
-        {
-          "id": "doi:10.3390/su182312318",
-          "title": "Corporate ESG Performance, Patient Capital, and Green Innovation Bubbles",
-          "authors": [
-            "Xiaomeng Liu",
-            "Yifan Yao"
-          ],
-          "url": "https://doi.org/10.3390/su182312318",
-          "doi": "10.3390/su182312318",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Sustainability",
-          "type": "journal-article",
-          "published_at": "2026-12-02",
-          "metadata_created_at": "2026-12-02",
-          "event_at": "2026-12-02",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P0",
-          "prefilter_score": 47,
-          "change": "new"
-        },
-        {
-          "id": "doi:10.70267/fer.v3n8.4551",
-          "title": "How Patient Capital “Accompanies” Corporate Growth—The Case of Shanxi Jinbo Bio",
-          "authors": [
-            "Yifei Wang"
-          ],
-          "url": "https://doi.org/10.70267/fer.v3n8.4551",
-          "doi": "10.70267/fer.v3n8.4551",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Financial Economics Research",
-          "type": "journal-article",
-          "published_at": "2026-12-03",
-          "metadata_created_at": "2026-12-03",
-          "event_at": "2026-12-03",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P0",
-          "prefilter_score": 45,
-          "change": "new"
-        },
-        {
-          "id": "doi:10.1017/bap.2026.10033",
-          "title": "Geopolitical risk, global value chains, and protectionism",
-          "authors": [
-            "Young Jun Choi",
-            "Andreas Dür"
-          ],
-          "url": "https://doi.org/10.1017/bap.2026.10033",
-          "doi": "10.1017/bap.2026.10033",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Business and Politics",
-          "type": "journal-article",
-          "published_at": "2026-12-03",
-          "metadata_created_at": "2026-12-03",
-          "event_at": "2026-12-03",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 61,
-          "change": "new"
-        },
-        {
-          "id": "doi:10.1007/s10696-026-09694-1",
-          "title": "A survey on AI for supply chain resilience",
-          "authors": [
-            "Dmitry Ivanov"
-          ],
-          "url": "https://doi.org/10.1007/s10696-026-09694-1",
-          "doi": "10.1007/s10696-026-09694-1",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Flexible Services and Manufacturing Journal",
-          "type": "journal-article",
-          "published_at": "2026-12-02",
-          "metadata_created_at": "2026-12-02",
-          "event_at": "2026-12-02",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.1007/s10696-026-09694-1"
-          ]
-        },
-        {
-          "id": "doi:10.52710/nrfhh.5217",
-          "title": "Engineering Management Integration for Supply Chain Resilience: Leveraging Technology, Quality Systems, and Artificial Intelligence for Strategic Agility",
-          "authors": [
-            "Mazin Nawwaf Assi"
-          ],
-          "url": "https://doi.org/10.52710/nrfhh.5217",
-          "doi": "10.52710/nrfhh.5217",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Natural Resources for Human Health",
-          "type": "journal-article",
-          "published_at": "2025-03-05",
-          "metadata_created_at": "2026-12-03",
-          "event_at": "2026-12-03",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.52710/nrfhh.5217"
-          ]
-        },
-        {
-          "id": "doi:10.35484/pssr.2024(8-iv)32",
-          "title": "Impact of Artificial Intelligence on Supply Chain Performance: Mediation Role of Supply Chain Resilience",
-          "authors": [
-            "Akram Rashid",
-            "Abdul Kabeer Kazi",
-            "Muhammad Sufyan Ramish"
-          ],
-          "url": "https://doi.org/10.35484/pssr.2024(8-iv)32",
-          "doi": "10.35484/pssr.2024(8-iv)32",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Pakistan Social Sciences Review",
-          "type": "journal-article",
-          "published_at": "2024-11-27",
-          "metadata_created_at": "2026-12-02",
-          "event_at": "2026-12-02",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.35484/pssr.2024(8-iv)32"
-          ]
-        },
-        {
-          "id": "doi:10.52843/cassyni.zrz29n",
-          "title": "Pricing climate geopolitical risk",
-          "authors": [
-            "Papa Orgen"
-          ],
-          "url": "https://doi.org/10.52843/cassyni.zrz29n",
-          "doi": "10.52843/cassyni.zrz29n",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "",
-          "type": "posted-content",
-          "published_at": "2026-09-02",
-          "metadata_created_at": "2026-12-02",
-          "event_at": "2026-12-02",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 45,
-          "change": "new"
-        }
-      ],
       "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }

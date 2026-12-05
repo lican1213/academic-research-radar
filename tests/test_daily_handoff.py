@@ -1,6 +1,12 @@
 import unittest
 from datetime import datetime, timedelta, timezone
-from daily_handoff import build
+from daily_handoff import build, read_history
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+import json
+import os
+import subprocess
 
 NOW = datetime(2026, 12, 5, 2, tzinfo=timezone.utc)
 
@@ -12,7 +18,7 @@ def report(hours=0, **extra):
 
 def packet(current, history=(), **extra):
     return build(current, NOW, history, repository="lican1213/academic-research-radar",
-                 run_id="123", head_sha="abc", outcome="success", **extra)
+                 run_id="123", head_sha="abc", outcome=extra.pop("outcome", "success"), **extra)
 
 
 class HandoffTests(unittest.TestCase):
@@ -57,3 +63,67 @@ class HandoffTests(unittest.TestCase):
         result = packet(report(), [("bad", old)])
         self.assertEqual(result["history_status"], "partial")
         self.assertEqual(result["history_gaps"][0]["commit"], "bad")
+
+    def test_36h_freshness_not_48h_history(self):
+        self.assertFalse(packet(report(37))["current_usable"])
+        self.assertEqual(len(packet(report(), [("recent", report(37))])["history"]), 1)
+
+    def test_replayed_old_output_with_different_timestamp(self):
+        result = packet(report(1), scan_started_at=(NOW-timedelta(minutes=2)).isoformat())
+        self.assertFalse(result["current_is_new_output"])
+        self.assertFalse(result["current_usable"])
+
+    def test_failed_scan_cannot_be_usable_even_if_fresh(self):
+        result = packet(report(), outcome="failure")
+        self.assertTrue(result["current_is_new_output"])
+        self.assertFalse(result["current_usable"])
+        failed = report()
+        failed["status"] = "failed"
+        self.assertFalse(packet(failed)["current_usable"])
+        degraded = report()
+        degraded["status"] = "degraded"
+        self.assertTrue(packet(degraded)["current_usable"])
+
+    def test_naive_timestamp_and_non_object_history(self):
+        current = report()
+        current["generated_at"] = "2026-12-05T01:59:00"
+        result = packet(current, [("bad", [])])
+        self.assertFalse(result["current_is_new_output"])
+        self.assertEqual(result["history_status"], "partial")
+
+    def test_raw_blob_identity_retained(self):
+        self.assertEqual(packet(report(), latest_blob_sha="blob")["latest_blob_sha"], "blob")
+
+    def test_real_git_history_including_corrupt_snapshot(self):
+        with TemporaryDirectory() as tmp:
+            def run(*args, at=NOW):
+                env = dict(os.environ, GIT_AUTHOR_DATE=at.isoformat(),
+                           GIT_COMMITTER_DATE=at.isoformat())
+                return subprocess.check_output(["git", *args], cwd=tmp, env=env,
+                                               text=True, stderr=subprocess.PIPE).strip()
+            run("init", "-q")
+            run("config", "user.name", "Test")
+            run("config", "user.email", "test@example.invalid")
+            data = Path(tmp) / "data"
+            data.mkdir()
+            path = data / "latest.json"
+            old = report(50)
+            path.write_text(json.dumps(old))
+            run("add", ".")
+            run("commit", "-qm", "outside", at=NOW-timedelta(hours=50))
+            recent = report(12)
+            recent["new_candidates"] = [{"id": "doi:10.1234/a", "title": "old candidate"}]
+            path.write_text(json.dumps(recent))
+            run("commit", "-qam", "candidate", at=NOW-timedelta(hours=12))
+            sha = run("rev-parse", "HEAD")
+            path.write_text("broken")
+            run("commit", "-qam", "corrupt", at=NOW-timedelta(hours=11))
+            path.write_text(json.dumps(report(1)))
+            run("commit", "-qam", "empty", at=NOW-timedelta(hours=1))
+            with patch("daily_handoff.git", side_effect=run):
+                history, gaps = read_history(NOW, "lican1213/academic-research-radar")
+            result = packet(report(), history, gaps=gaps)
+            self.assertEqual(result["history_status"], "partial")
+            self.assertEqual(len(result["history"]), 2)
+            self.assertEqual(next(x for x in result["history"] if x["data_commit"] == sha)
+                             ["new_candidates"][0]["id"], "doi:10.1234/a")

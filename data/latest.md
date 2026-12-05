@@ -1,4 +1,4 @@
-# Academic Research Radar — 2026-12-05T02:28:19.465867+00:00
+# Academic Research Radar — 2026-12-05T03:37:59.829813+00:00
 
 **Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 8
 

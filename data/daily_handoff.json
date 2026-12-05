@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-05T02:30:04.404632+00:00",
-  "window_start": "2026-12-03T02:30:04.404632+00:00",
-  "run_id": "47467710530",
-  "head_sha": "026cc230d99dbeb523b37182fec1eb9ff55aab89",
+  "built_at": "2026-12-05T03:39:45.804094+00:00",
+  "window_start": "2026-12-03T03:39:45.804094+00:00",
+  "run_id": "47474319634",
+  "head_sha": "358b5ae0890ea1abca410f1c568408d40188d60d",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-05T02:28:19Z",
-  "latest_blob_sha": "7fbe4ef7d192621aa670cceeb07db3ba78b50f63",
+  "scan_started_at": "2026-12-05T03:37:59Z",
+  "latest_blob_sha": "294074aac9740c3c2f9313040eb1417dd8ac6b97",
   "current": {
-    "generated_at": "2026-12-05T02:28:19.465867+00:00",
+    "generated_at": "2026-12-05T03:37:59.829813+00:00",
     "status": "degraded",
     "since": "2026-12-02",
     "scanned_candidates": 405,
@@ -363,6 +363,17 @@
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-05T02:28:19.465867+00:00",
+      "status": "degraded",
+      "since": "2026-12-02",
+      "scanned_candidates": 405,
+      "prefilter_pass_count": 8,
+      "data_commit": "358b5ae0890ea1abca410f1c568408d40188d60d",
+      "new_candidates": [],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-05T02:21:31.301645+00:00",
       "status": "degraded",

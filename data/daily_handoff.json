@@ -1,48 +1,45 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-05T18:47:37.830660+00:00",
-  "window_start": "2026-12-03T18:47:37.830660+00:00",
-  "run_id": "47555658740",
-  "head_sha": "0c2bce9523fc941b831967673af09a8435ddf142",
+  "built_at": "2026-12-06T03:15:26.819755+00:00",
+  "window_start": "2026-12-04T03:15:26.819755+00:00",
+  "run_id": "47602166524",
+  "head_sha": "bb1d45b602ca645305c47c713fc85f065e5cf632",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-05T18:46:24Z",
-  "latest_blob_sha": "ae5b58c23fd35e4f9ff58cb6c7a45c0b0e500646",
+  "scan_started_at": "2026-12-06T03:13:52Z",
+  "latest_blob_sha": "16adbfd61e618b89c1a5e3095fd0cc4e32977406",
   "current": {
-    "generated_at": "2026-12-05T18:46:25.058244+00:00",
+    "generated_at": "2026-12-06T03:13:53.196623+00:00",
     "status": "degraded",
-    "since": "2026-12-02",
-    "scanned_candidates": 407,
-    "prefilter_pass_count": 9,
+    "since": "2026-12-03",
+    "scanned_candidates": 388,
+    "prefilter_pass_count": 6,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.1016/j.chieco.2026.102795",
-        "title": "Sanctions spillovers and disruptive innovation in AI supply chains: Evidence from U.S. export controls on China",
+        "id": "doi:10.1080/13675567.2026.2771822",
+        "title": "Building geopolitical risk resilience through AI adoption in the GCC oil & gas sector: the interplay of digital ambidexterity, supply chain risk management, and strategic flexibility",
         "authors": [
-          "Yifang Liu",
-          "Bowen Shi",
-          "Chaoping Xie",
-          "Jinchen Yan",
-          "Jiahui Yuan"
+          "Ahmed Sultan Alhassani",
+          "Matloub Hussain"
         ],
-        "url": "https://doi.org/10.1016/j.chieco.2026.102795",
-        "doi": "10.1016/j.chieco.2026.102795",
+        "url": "https://doi.org/10.1080/13675567.2026.2771822",
+        "doi": "10.1080/13675567.2026.2771822",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "China Economic Review",
+        "venue": "International Journal of Logistics Research and Applications",
         "type": "journal-article",
-        "published_at": "2026-12-01",
+        "published_at": "2026-12-04",
         "metadata_created_at": "2026-12-05",
         "event_at": "2026-12-05",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
-        "prefilter_score": 46,
+        "prefilter_score": 45,
         "change": "new"
       }
     ],
@@ -54,14 +51,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 471,
+      "records": 467,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 32,
+      "records": 17,
       "errors": []
     },
     "chinese_journals": {
@@ -324,14 +321,6 @@
   ],
   "prefilter_diagnostics": [
     {
-      "title": "Corporate ESG Performance, Patient Capital, and Green Innovation Bubbles",
-      "project": "P0",
-      "score": 47,
-      "source": "crossref",
-      "event_at": "2026-12-02",
-      "url": "https://doi.org/10.3390/su182312318"
-    },
-    {
       "title": "How Patient Capital “Accompanies” Corporate Growth—The Case of Shanxi Jinbo Bio",
       "project": "P0",
       "score": 45,
@@ -346,14 +335,6 @@
       "source": "crossref",
       "event_at": "2026-12-03",
       "url": "https://doi.org/10.1017/bap.2026.10033"
-    },
-    {
-      "title": "A survey on AI for supply chain resilience",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-02",
-      "url": "https://doi.org/10.1007/s10696-026-09694-1"
     },
     {
       "title": "Digital Twins for Supply Chain Resilience: A Systematic Literature Review of Capabilities and Boundary Conditions",
@@ -372,14 +353,6 @@
       "url": "https://doi.org/10.52710/nrfhh.5217"
     },
     {
-      "title": "Impact of Artificial Intelligence on Supply Chain Performance: Mediation Role of Supply Chain Resilience",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-02",
-      "url": "https://doi.org/10.35484/pssr.2024(8-iv)32"
-    },
-    {
       "title": "Sanctions spillovers and disruptive innovation in AI supply chains: Evidence from U.S. export controls on China",
       "project": "P1",
       "score": 46,
@@ -388,17 +361,56 @@
       "url": "https://doi.org/10.1016/j.chieco.2026.102795"
     },
     {
-      "title": "Pricing climate geopolitical risk",
+      "title": "Building geopolitical risk resilience through AI adoption in the GCC oil & gas sector: the interplay of digital ambidexterity, supply chain risk management, and strategic flexibility",
       "project": "P1",
       "score": 45,
       "source": "crossref",
-      "event_at": "2026-12-02",
-      "url": "https://doi.org/10.52843/cassyni.zrz29n"
+      "event_at": "2026-12-05",
+      "url": "https://doi.org/10.1080/13675567.2026.2771822"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-05T18:46:25.058244+00:00",
+      "status": "degraded",
+      "since": "2026-12-02",
+      "scanned_candidates": 407,
+      "prefilter_pass_count": 9,
+      "data_commit": "bb1d45b602ca645305c47c713fc85f065e5cf632",
+      "new_candidates": [
+        {
+          "id": "doi:10.1016/j.chieco.2026.102795",
+          "title": "Sanctions spillovers and disruptive innovation in AI supply chains: Evidence from U.S. export controls on China",
+          "authors": [
+            "Yifang Liu",
+            "Bowen Shi",
+            "Chaoping Xie",
+            "Jinchen Yan",
+            "Jiahui Yuan"
+          ],
+          "url": "https://doi.org/10.1016/j.chieco.2026.102795",
+          "doi": "10.1016/j.chieco.2026.102795",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "China Economic Review",
+          "type": "journal-article",
+          "published_at": "2026-12-01",
+          "metadata_created_at": "2026-12-05",
+          "event_at": "2026-12-05",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 46,
+          "change": "new"
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-05T03:37:59.829813+00:00",
       "status": "degraded",

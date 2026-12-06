@@ -2133,7 +2133,7 @@
     "title_norm": "howpatientcapitalaccompaniescorporategrowththecaseofshanxijinbobio",
     "version": "",
     "doi": "10.70267/fer.v3n8.4551",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "emitted": true,
     "author_keys": [
       "yifeiwang"
@@ -2144,7 +2144,7 @@
     "title_norm": "howpatientcapitalaccompaniescorporategrowththecaseofshanxijinbobio",
     "version": "",
     "doi": "10.70267/fer.v3n8.4551",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "emitted": true,
     "author_keys": [
       "yifeiwang"
@@ -2155,7 +2155,7 @@
     "title_norm": "geopoliticalriskglobalvaluechainsandprotectionism",
     "version": "",
     "doi": "10.1017/bap.2026.10033",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "emitted": true,
     "author_keys": [
       "andreasdür",
@@ -2167,7 +2167,7 @@
     "title_norm": "geopoliticalriskglobalvaluechainsandprotectionism",
     "version": "",
     "doi": "10.1017/bap.2026.10033",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "emitted": true,
     "author_keys": [
       "andreasdür",
@@ -2201,7 +2201,7 @@
     "title_norm": "engineeringmanagementintegrationforsupplychainresilienceleveragingtechnologyqualitysystemsandartificialintelligenceforstrategicagility",
     "version": "",
     "doi": "10.52710/nrfhh.5217",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "emitted": true,
     "author_keys": [
       "mazinnawwafassi"
@@ -2212,7 +2212,7 @@
     "title_norm": "engineeringmanagementintegrationforsupplychainresilienceleveragingtechnologyqualitysystemsandartificialintelligenceforstrategicagility",
     "version": "",
     "doi": "10.52710/nrfhh.5217",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "emitted": true,
     "author_keys": [
       "mazinnawwafassi"
@@ -2271,7 +2271,7 @@
     "title_norm": "digitaltwinsforsupplychainresilienceasystematicliteraturereviewofcapabilitiesandboundaryconditions",
     "version": "",
     "doi": "10.70610/jcpa.2291",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "emitted": true,
     "author_keys": [
       "bennylule",
@@ -2284,7 +2284,7 @@
     "title_norm": "digitaltwinsforsupplychainresilienceasystematicliteraturereviewofcapabilitiesandboundaryconditions",
     "version": "",
     "doi": "10.70610/jcpa.2291",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "emitted": true,
     "author_keys": [
       "bennylule",
@@ -2297,7 +2297,7 @@
     "title_norm": "sanctionsspilloversanddisruptiveinnovationinaisupplychainsevidencefromusexportcontrolsonchina",
     "version": "",
     "doi": "10.1016/j.chieco.2026.102795",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "emitted": true,
     "author_keys": [
       "bowenshi",
@@ -2312,7 +2312,7 @@
     "title_norm": "sanctionsspilloversanddisruptiveinnovationinaisupplychainsevidencefromusexportcontrolsonchina",
     "version": "",
     "doi": "10.1016/j.chieco.2026.102795",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "emitted": true,
     "author_keys": [
       "bowenshi",
@@ -2320,6 +2320,30 @@
       "jiahuiyuan",
       "jinchenyan",
       "yifangliu"
+    ]
+  },
+  "doi:10.1080/13675567.2026.2771822": {
+    "fingerprint": "cbe7ce1862e94a13a8ff",
+    "title_norm": "buildinggeopoliticalriskresiliencethroughaiadoptioninthegccoilgassectortheinterplayofdigitalambidexteritysupplychainriskmanagementandstrategicflexibility",
+    "version": "",
+    "doi": "10.1080/13675567.2026.2771822",
+    "last_seen": "2026-12-06",
+    "emitted": true,
+    "author_keys": [
+      "ahmedsultanalhassani",
+      "matloubhussain"
+    ]
+  },
+  "title:buildinggeopoliticalriskresiliencethroughaiadoptioninthegccoilgassectortheinterplayofdigitalambidexteritysupplychainriskmanagementandstrategicflexibility": {
+    "fingerprint": "cbe7ce1862e94a13a8ff",
+    "title_norm": "buildinggeopoliticalriskresiliencethroughaiadoptioninthegccoilgassectortheinterplayofdigitalambidexteritysupplychainriskmanagementandstrategicflexibility",
+    "version": "",
+    "doi": "10.1080/13675567.2026.2771822",
+    "last_seen": "2026-12-06",
+    "emitted": true,
+    "author_keys": [
+      "ahmedsultanalhassani",
+      "matloubhussain"
     ]
   }
 }

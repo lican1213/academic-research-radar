@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-05T18:46:25.058244+00:00
+# Academic Research Radar — 2026-12-06T03:13:53.196623+00:00
 
-**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 9
+**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 6
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 471 records
-- arxiv: ok; 4/4 queries; 32 records
+- crossref: ok; 16/16 queries; 467 records
+- arxiv: ok; 4/4 queries; 17 records
 - chinese_journals: degraded; article-level TOC 7/9 journals; nonempty sources 8/9; optional RSS=degraded; 86 metadata rows
   - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=failed
   - Error: 财经研究: mixed_links (primary_source_unavailable; catalog_fallback; mixed_or_unbound_links); RSS=failed
@@ -29,4 +29,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Sanctions spillovers and disruptive innovation in AI supply chains: Evidence from U.S. export controls on China](https://doi.org/10.1016/j.chieco.2026.102795) — P1, prefilter 46, crossref_registration 2026-12-05, new
+- [Building geopolitical risk resilience through AI adoption in the GCC oil & gas sector: the interplay of digital ambidexterity, supply chain risk management, and strategic flexibility](https://doi.org/10.1080/13675567.2026.2771822) — P1, prefilter 45, crossref_registration 2026-12-05, new

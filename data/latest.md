@@ -1,6 +1,6 @@
-# Academic Research Radar — 2026-12-06T03:13:53.196623+00:00
+# Academic Research Radar — 2026-12-06T18:43:02.694111+00:00
 
-**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 6
+**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 6
 
 This is metadata triage, not a verified reading or recommendation.
 
@@ -29,4 +29,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Building geopolitical risk resilience through AI adoption in the GCC oil & gas sector: the interplay of digital ambidexterity, supply chain risk management, and strategic flexibility](https://doi.org/10.1080/13675567.2026.2771822) — P1, prefilter 45, crossref_registration 2026-12-05, new
+No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.

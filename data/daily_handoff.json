@@ -1,48 +1,23 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-06T03:15:26.819755+00:00",
-  "window_start": "2026-12-04T03:15:26.819755+00:00",
-  "run_id": "47602166524",
-  "head_sha": "bb1d45b602ca645305c47c713fc85f065e5cf632",
+  "built_at": "2026-12-06T18:44:26.155154+00:00",
+  "window_start": "2026-12-04T18:44:26.155154+00:00",
+  "run_id": "47686951950",
+  "head_sha": "3d7eaaab0bd25238161ad007c7f46de3abcd04a7",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-06T03:13:52Z",
-  "latest_blob_sha": "16adbfd61e618b89c1a5e3095fd0cc4e32977406",
+  "scan_started_at": "2026-12-06T18:43:02Z",
+  "latest_blob_sha": "b1bb92dc49ad0612349d4a113aef7a51bbc12eeb",
   "current": {
-    "generated_at": "2026-12-06T03:13:53.196623+00:00",
+    "generated_at": "2026-12-06T18:43:02.694111+00:00",
     "status": "degraded",
     "since": "2026-12-03",
-    "scanned_candidates": 388,
+    "scanned_candidates": 387,
     "prefilter_pass_count": 6,
     "data_commit": null,
-    "new_candidates": [
-      {
-        "id": "doi:10.1080/13675567.2026.2771822",
-        "title": "Building geopolitical risk resilience through AI adoption in the GCC oil & gas sector: the interplay of digital ambidexterity, supply chain risk management, and strategic flexibility",
-        "authors": [
-          "Ahmed Sultan Alhassani",
-          "Matloub Hussain"
-        ],
-        "url": "https://doi.org/10.1080/13675567.2026.2771822",
-        "doi": "10.1080/13675567.2026.2771822",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "International Journal of Logistics Research and Applications",
-        "type": "journal-article",
-        "published_at": "2026-12-04",
-        "metadata_created_at": "2026-12-05",
-        "event_at": "2026-12-05",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 45,
-        "change": "new"
-      }
-    ],
+    "new_candidates": [],
     "chinese_new_candidates": [],
     "chinese_historical_backfill_leads": []
   },
@@ -373,6 +348,42 @@
   "history_gaps": [],
   "history": [
     {
+      "generated_at": "2026-12-06T03:13:53.196623+00:00",
+      "status": "degraded",
+      "since": "2026-12-03",
+      "scanned_candidates": 388,
+      "prefilter_pass_count": 6,
+      "data_commit": "3d7eaaab0bd25238161ad007c7f46de3abcd04a7",
+      "new_candidates": [
+        {
+          "id": "doi:10.1080/13675567.2026.2771822",
+          "title": "Building geopolitical risk resilience through AI adoption in the GCC oil & gas sector: the interplay of digital ambidexterity, supply chain risk management, and strategic flexibility",
+          "authors": [
+            "Ahmed Sultan Alhassani",
+            "Matloub Hussain"
+          ],
+          "url": "https://doi.org/10.1080/13675567.2026.2771822",
+          "doi": "10.1080/13675567.2026.2771822",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "International Journal of Logistics Research and Applications",
+          "type": "journal-article",
+          "published_at": "2026-12-04",
+          "metadata_created_at": "2026-12-05",
+          "event_at": "2026-12-05",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 45,
+          "change": "new"
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
+    {
       "generated_at": "2026-12-05T18:46:25.058244+00:00",
       "status": "degraded",
       "since": "2026-12-02",
@@ -470,17 +481,6 @@
           ]
         }
       ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-04T11:02:39.785259+00:00",
-      "status": "degraded",
-      "since": "2026-12-01",
-      "scanned_candidates": 413,
-      "prefilter_pass_count": 9,
-      "data_commit": "b9219dd2bce3c944046798e8fd786c4422f87f48",
-      "new_candidates": [],
       "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }

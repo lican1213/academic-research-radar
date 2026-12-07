@@ -1,0 +1,70 @@
+name: Independent RSS endpoint probe (no production writes)
+on:
+  push:
+    branches: [probe/rss-independent-20261207]
+    paths: ['.github/workflows/rss-probe.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect public RSS endpoints and actual item links
+        run: |
+          python3 -u - <<'PY'
+          import json, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+          import socket
+          from concurrent.futures import ThreadPoolExecutor
+          from chinese_journals import RSS_CODES, JOURNALS, parse_rss
+          names = {x[0]: x[1] for x in JOURNALS}
+          def inspect(label, journal, url):
+              out = dict(label=label,journal=journal,url=url)
+              try:
+                  req=urllib.request.Request(url, headers={"User-Agent":"AcademicResearchRadar/0.3 (public RSS probe)","Accept":"application/rss+xml, application/xml, text/xml"})
+                  with urllib.request.urlopen(req,timeout=8) as resp:
+                      payload=resp.read(2000001)
+                      out.update(http=resp.status, final=resp.geturl(), content_type=resp.headers.get("Content-Type"),size=len(payload))
+                  if len(payload)>2000000: raise ValueError("payload too large")
+                  root=ET.fromstring(payload)
+                  channel=root.find("channel")
+                  out["root"]=root.tag
+                  if channel is not None:
+                      out["channel"]=channel.findtext("title")
+                      items=channel.findall("item")
+                      out["count"]=len(items)
+                      out["sample"]=[dict(title=i.findtext("title"),url=i.findtext("link"),date=i.findtext("pubDate")) for i in items[:2]]
+                  else:
+                      out["count"]=0
+                  if label.startswith("cnki"):
+                      out["validated"]=len(parse_rss(payload,journal))
+              except Exception as exc:
+                  out["error"]=type(exc).__name__+": "+str(exc)[:300]
+              print("RSS_PROBE "+json.dumps(out,ensure_ascii=False),flush=True)
+              return out
+          def cnki():
+              # Probe the old and documented alternate DNS once each. No repeated calls to a dead host.
+              for host in ("navi.cnki.net","rss.cnki.net"):
+                  try:
+                      socket.getaddrinfo(host,443)
+                      print("RSS_DNS "+host+" resolved",flush=True)
+                  except OSError as e:
+                      print("RSS_DNS "+host+" "+str(e),flush=True)
+                      continue
+                  slugs=list(RSS_CODES) if host=="rss.cnki.net" else ["economic_research"]
+                  for slug in slugs:
+                      code=RSS_CODES[slug]
+                      result=inspect("cnki-"+host,names[slug],"https://"+host+"/knavi/rss/"+code+"?pcode=CJFD,CCJD")
+                      if result.get("http") in (401,403,429) or "HTTP Error 429" in result.get("error",""): break
+          def publisher():
+              for kind in ("first","zxly","dqml"):
+                  inspect("publisher-"+kind,"世界经济","https://sjjj.magtech.com.cn/CN/rss_"+kind+"_1002-9621.xml")
+              for host in ("qks.sufe.edu.cn","cjyj.sufe.edu.cn"):
+                  inspect("publisher-finance","财经研究","https://"+host+"/J/CJYJ/rss.xml")
+          def wanfang():
+              # One exploratory documented route using an unverified code, identity must be checked.
+              inspect("wanfang-code-probe","经济研究","https://apps.wanfangdata.com.cn/perios/rss/jjyj")
+          with ThreadPoolExecutor(max_workers=3) as pool:
+              list(pool.map(lambda f:f(),[cnki,publisher,wanfang]))
+          PY

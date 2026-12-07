@@ -1,23 +1,78 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-07T03:29:15.922668+00:00",
-  "window_start": "2026-12-05T03:29:15.922668+00:00",
-  "run_id": "47742511188",
-  "head_sha": "80a4172cd05e711454bb7364d9ede04ab4210707",
+  "built_at": "2026-12-07T23:50:30.478838+00:00",
+  "window_start": "2026-12-05T23:50:30.478838+00:00",
+  "run_id": "47947980624",
+  "head_sha": "d2b8266174f15c13303a1c80b8da4cc7e1b41f9c",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-07T03:27:34Z",
-  "latest_blob_sha": "773b63571d39527626665599e61505e7e778583b",
+  "scan_started_at": "2026-12-07T23:49:17Z",
+  "latest_blob_sha": "2b17733d01f604e741087dff383979b9532e6332",
   "current": {
-    "generated_at": "2026-12-07T03:27:34.857645+00:00",
+    "generated_at": "2026-12-07T23:49:18.761271+00:00",
     "status": "degraded",
     "since": "2026-12-04",
-    "scanned_candidates": 362,
-    "prefilter_pass_count": 5,
+    "scanned_candidates": 374,
+    "prefilter_pass_count": 6,
     "data_commit": null,
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "doi:10.1080/1540496x.2026.2763763",
+        "title": "FinTech and Enterprise Breakthrough Innovation: The Contributory Role of Patient Capital",
+        "authors": [
+          "Chunyan Wang",
+          "Feiyan Nan",
+          "Lei Zhu",
+          "Tong Li",
+          "Junhao Huang"
+        ],
+        "url": "https://doi.org/10.1080/1540496x.2026.2763763",
+        "doi": "10.1080/1540496x.2026.2763763",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Emerging Markets Finance and Trade",
+        "type": "journal-article",
+        "published_at": "2026-12-06",
+        "metadata_created_at": "2026-12-07",
+        "event_at": "2026-12-07",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P0",
+        "prefilter_score": 45,
+        "change": "new"
+      },
+      {
+        "id": "doi:10.65579/31075037.0193",
+        "title": "Enhancing Supply Chain Resilience in the United Arab Emirates: Strategies for Managing Risks and Ensuring Business Continuity",
+        "authors": [
+          "Muhammad Haroon",
+          "Dr. Farhat ul ain Sonia"
+        ],
+        "url": "https://doi.org/10.65579/31075037.0193",
+        "doi": "10.65579/31075037.0193",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "International Journal of Integrated Research and Practice",
+        "type": "journal-article",
+        "published_at": "2026-11-25",
+        "metadata_created_at": "2026-12-07",
+        "event_at": "2026-12-07",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.65579/31075037.0193"
+        ]
+      }
+    ],
     "chinese_new_candidates": [],
     "chinese_historical_backfill_leads": []
   },
@@ -26,14 +81,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 471,
+      "records": 476,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 9,
+      "records": 15,
       "errors": []
     },
     "chinese_journals": {
@@ -441,6 +496,14 @@
   ],
   "prefilter_diagnostics": [
     {
+      "title": "FinTech and Enterprise Breakthrough Innovation: The Contributory Role of Patient Capital",
+      "project": "P0",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-07",
+      "url": "https://doi.org/10.1080/1540496x.2026.2763763"
+    },
+    {
       "title": "An Evaluation Framework for Supply Chain Resilience Enabled by Industrial Metaverse Affordances",
       "project": "P1",
       "score": 50,
@@ -449,20 +512,20 @@
       "url": "https://doi.org/10.24135/33ztst90"
     },
     {
-      "title": "Artificial Intelligence and Human Decision-Making in Logistics Management: A Conceptual Framework for Operational Efficiency and Supply Chain Resilience",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-05",
-      "url": "https://doi.org/10.6007/ijarbss/v16-i12/29392"
-    },
-    {
       "title": "Digital Twins for Supply Chain Resilience: A Systematic Literature Review of Capabilities and Boundary Conditions",
       "project": "P1",
       "score": 50,
       "source": "crossref",
       "event_at": "2026-12-04",
       "url": "https://doi.org/10.70610/jcpa.2291"
+    },
+    {
+      "title": "Enhancing Supply Chain Resilience in the United Arab Emirates: Strategies for Managing Risks and Ensuring Business Continuity",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-07",
+      "url": "https://doi.org/10.65579/31075037.0193"
     },
     {
       "title": "Sanctions spillovers and disruptive innovation in AI supply chains: Evidence from U.S. export controls on China",
@@ -484,6 +547,17 @@
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-07T03:27:34.857645+00:00",
+      "status": "degraded",
+      "since": "2026-12-04",
+      "scanned_candidates": 362,
+      "prefilter_pass_count": 5,
+      "data_commit": "d2b8266174f15c13303a1c80b8da4cc7e1b41f9c",
+      "new_candidates": [],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-07T01:57:12.271910+00:00",
       "status": "degraded",
@@ -597,56 +671,6 @@
           "change": "new"
         }
       ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-05T18:46:25.058244+00:00",
-      "status": "degraded",
-      "since": "2026-12-02",
-      "scanned_candidates": 407,
-      "prefilter_pass_count": 9,
-      "data_commit": "bb1d45b602ca645305c47c713fc85f065e5cf632",
-      "new_candidates": [
-        {
-          "id": "doi:10.1016/j.chieco.2026.102795",
-          "title": "Sanctions spillovers and disruptive innovation in AI supply chains: Evidence from U.S. export controls on China",
-          "authors": [
-            "Yifang Liu",
-            "Bowen Shi",
-            "Chaoping Xie",
-            "Jinchen Yan",
-            "Jiahui Yuan"
-          ],
-          "url": "https://doi.org/10.1016/j.chieco.2026.102795",
-          "doi": "10.1016/j.chieco.2026.102795",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "China Economic Review",
-          "type": "journal-article",
-          "published_at": "2026-12-01",
-          "metadata_created_at": "2026-12-05",
-          "event_at": "2026-12-05",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 46,
-          "change": "new"
-        }
-      ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-05T03:37:59.829813+00:00",
-      "status": "degraded",
-      "since": "2026-12-02",
-      "scanned_candidates": 405,
-      "prefilter_pass_count": 8,
-      "data_commit": "0c2bce9523fc941b831967673af09a8435ddf142",
-      "new_candidates": [],
       "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }

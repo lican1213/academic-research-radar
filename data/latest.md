@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-07T03:27:34.857645+00:00
+# Academic Research Radar — 2026-12-07T23:49:18.761271+00:00
 
-**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 5
+**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 6
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 471 records
-- arxiv: ok; 4/4 queries; 9 records
+- crossref: ok; 16/16 queries; 476 records
+- arxiv: ok; 4/4 queries; 15 records
 - chinese_journals: degraded; article-level TOC 7/9 journals; nonempty sources 9/9; optional RSS=degraded; 92 metadata rows
   - Error: 管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok
   - Error: 财经研究: mixed_links (primary_source_unavailable; catalog_fallback; mixed_or_unbound_links); RSS=ok
@@ -29,4 +29,5 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.
+- [FinTech and Enterprise Breakthrough Innovation: The Contributory Role of Patient Capital](https://doi.org/10.1080/1540496x.2026.2763763) — P0, prefilter 45, crossref_registration 2026-12-07, new
+- [Enhancing Supply Chain Resilience in the United Arab Emirates: Strategies for Managing Risks and Ensuring Business Continuity](https://doi.org/10.65579/31075037.0193) — P1, prefilter 50, crossref_registration 2026-12-07, new

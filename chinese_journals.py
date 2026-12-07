@@ -405,10 +405,34 @@ def fetch_rss(code: str) -> bytes:
     return payload
 
 
-def parse_rss(payload: bytes, journal: str) -> list[dict]:
+# Actual XML + journal identity observed in independent Runner probes.
+# Old feeds remain explicit stale diagnostics, never successful coverage.
+WANFANG_RSS_CODES = {
+    "economic_research": "jjyj", "china_industrial": "zggyjj",
+    "management_world": "glsj", "world_economy": "sjjj",
+    "quant_economics": "sljjjsjjyj", "finance_economics": "cjyj",
+}
+PUBLISHER_RSS = {"finance_economics": "https://qks.sufe.edu.cn/J/CJYJ/rss.xml"}
+RSS_MAX_AGE_DAYS = 45
+
+
+def fetch_rss_url(url: str) -> bytes:
+    request = urllib.request.Request(url, headers={
+        "User-Agent": "AcademicResearchRadar/0.3 (public RSS reader)",
+        "Accept": "application/rss+xml,application/xml,text/xml",
+    })
+    with urllib.request.urlopen(request, timeout=8) as response:
+        payload = response.read(2_000_001)
+    if len(payload) > 2_000_000:
+        raise ValueError("RSS payload too large")
+    return payload
+
+
+def parse_rss(payload: bytes, journal: str, *, source="cnki_rss", code=None) -> list[dict]:
     root = ET.fromstring(payload)
     channel = root.find("channel")
-    if channel is None or journal not in (channel.findtext("title") or ""):
+    channel_title = (channel.findtext("title") or "").strip() if channel is not None else ""
+    if channel_title not in (journal, f"《{journal}》", f"《{journal}》最新文章"):
         raise ValueError("RSS journal identity not verified")
     result = []
     for entry in channel.findall("item"):
@@ -418,11 +442,22 @@ def parse_rss(payload: bytes, journal: str) -> list[dict]:
         path = urllib.parse.urlparse(url).path.lower()
         if not (8 <= len(title) <= 150 and re.search(r"[\u3400-\u9fff]", title)):
             continue
-        if any(word in title for word in ("征稿启事", "订阅启事", "本刊启事", "封面", "编辑部公告", "目次")):
+        if any(word in title for word in ("征稿启事", "订阅启事", "本刊启事", "封面", "编辑部公告", "目次", "——评《", "——读《", "期刊简介", f"《{journal}》简介")):
             continue
-        if urllib.parse.urlparse(url).scheme != "https" or not (host == "cnki.net" or host.endswith(".cnki.net")):
+        parsed = urllib.parse.urlparse(url)
+        if parsed.scheme != "https" or parsed.username or parsed.password:
             continue
-        if not any(part in path for part in ("detail", "article", "abstract")):
+        if source == "publisher_rss":
+            valid = (journal == "财经研究" and host in ("qks.sufe.edu.cn", "cjyj.sufe.edu.cn")
+                     and re.fullmatch(r"/j/cjyj/article/details/[a-z0-9_-]+(?:/cn)?/?", path))
+        elif source == "wanfang_rss":
+            # Require the journal-bound issue/article ID, not opaque qk_ rows.
+            valid = (host == "d.wanfangdata.com.cn" and code
+                     and re.fullmatch(r"/periodical/" + re.escape(code) + r"20\d{2}(?:0[1-9]|1[0-2])\d{3}", path))
+        else:
+            valid = ((host == "cnki.net" or host.endswith(".cnki.net"))
+                     and any(part in path for part in ("detail", "article", "abstract")))
+        if not valid:
             continue
         feed_date = None
         raw = entry.findtext("pubDate") or ""
@@ -435,6 +470,49 @@ def parse_rss(payload: bytes, journal: str) -> list[dict]:
     if not result:
         raise ValueError("RSS returned no verifiable article entries")
     return result
+
+
+def read_rss_sources(slug, journal, now, issue, budget, get_url=fetch_rss_url, get_cnki=fetch_rss):
+    """Try proven independent sources. Stale/failed feeds cannot update ledgers."""
+    entries = []
+    if slug in PUBLISHER_RSS:
+        url = PUBLISHER_RSS[slug]
+        entries.append(("publisher_rss", url, get_url, url, None))
+    if slug in WANFANG_RSS_CODES:
+        wf_code = WANFANG_RSS_CODES[slug]
+        url = "https://apps.wanfangdata.com.cn/perios/rss/" + wf_code
+        entries.append(("wanfang_rss", url, get_url, url, wf_code))
+    code = RSS_CODES[slug]
+    entries.append(("cnki_rss", f"https://navi.cnki.net/knavi/rss/{code}", get_cnki, code, None))
+    attempts = []
+    stale = None
+    today = now.date().isoformat()
+    floor = (now.date() - timedelta(days=RSS_MAX_AGE_DAYS)).isoformat()
+    for source, url, getter, argument, wf_code in entries:
+        info = {"source": source, "url": url, "status": "failed", "article_count": 0}
+        try:
+            rows = parse_rss(budget.fetch(url, getter, argument), journal, source=source, code=wf_code)
+            dated = [row for row in rows if row["rss_event_at"] and row["rss_event_at"] <= today]
+            newest = max((row["rss_event_at"] for row in dated), default=None)
+            info.update(article_count=len(rows), latest_event=newest)
+            newest_issue = None
+            if wf_code:
+                issues = [re.search(r"(20\d{2})(0[1-9]|1[0-2])\d{3}$", row["url"]) for row in dated]
+                newest_issue = max((x.group(1) + "-" + x.group(2) for x in issues if x), default=None)
+                info["latest_issue"] = newest_issue
+            if not newest or newest < floor or (issue and newest_issue and newest_issue < issue):
+                info.update(status="stale", reason="feed events missing/old or issue behind known TOC")
+                if stale is None:
+                    stale = info.copy()
+                attempts.append(info)
+                continue
+            info["status"] = "ok"
+            attempts.append(info.copy())
+            return dated, {**info, "attempts": attempts}
+        except (OSError, ValueError, ET.ParseError) as error:
+            info["reason"] = f"{type(error).__name__}: {str(error)[:160]}"
+            attempts.append(info)
+    return [], {**(stale or attempts[-1]), "attempts": attempts}
 
 
 # Public structured search, adapted from the documented anonymous NCPSSD
@@ -667,10 +745,7 @@ def scan_chinese_journals(out: Path, now: datetime, get=fetch_html, rss_get=None
         budget = ScanHostBudget()
         real_get = get
         get = lambda url: budget.fetch(url, real_get, url)
-        if rss_get is fetch_rss:
-            real_rss_get = rss_get
-            rss_get = lambda code: budget.fetch(
-                f"https://navi.cnki.net/knavi/rss/{code}", real_rss_get, code)
+        # Live RSS shares the per-scan host circuit; injected adapters stay unchanged.
         if ncpssd_get is fetch_ncpssd:
             real_ncpssd_get = ncpssd_get
             ncpssd_get = lambda query: budget.fetch(
@@ -846,7 +921,15 @@ def scan_chinese_journals(out: Path, now: datetime, get=fetch_html, rss_get=None
             code = RSS_CODES[slug]
             info["rss"] = {"url": f"https://navi.cnki.net/knavi/rss/{code}", "status": "failed", "article_count": 0}
             try:
-                rss_articles = parse_rss(rss_get(code), journal)
+                if live_mode and rss_get is fetch_rss:
+                    rss_articles, rss_info = read_rss_sources(
+                        slug, journal, now, max(filter(None, (info.get("issue"), previous.get("issue"))), default=None), budget)
+                    info["rss"] = rss_info
+                    if not rss_articles:
+                        raise ValueError(rss_info.get("reason", "no usable feed"))
+                else:
+                    rss_articles = parse_rss(rss_get(code), journal)
+                rss_source = info["rss"].get("source", "cnki_rss")
                 prior = updated.get(slug, previous)
                 current = set(prior.get("articles", []))
                 rss_baselined = previous.get("rss_baselined", False)
@@ -858,10 +941,11 @@ def scan_chinese_journals(out: Path, now: datetime, get=fetch_html, rss_get=None
                     current.add(key)
                     event = article["rss_event_at"]
                     recent = bool(event and (now.date() - timedelta(days=14)).isoformat() <= event <= checked)
-                    if rss_baselined or recent:
+                    if recent or (rss_baselined and rss_source == "cnki_rss"):
                         ident = hashlib.sha256((slug + ":" + key).encode()).hexdigest()[:16]
                         new_items.append({"id": "journal:" + slug + ":" + ident, **article,
-                            "journal": journal, "source": "cnki_rss", "source_kind": "index_feed",
+                            "journal": journal, "source": rss_source,
+                            "source_kind": "publisher_feed" if rss_source == "publisher_rss" else "index_feed",
                             "issue": None, "issue_date": None, "published_at": None, "toc_online_at": None,
                             "first_observed_at": checked, "event_type": "rss_listing", "date_verified": False,
                             "note": "RSS event date is not verified first publication date."})
@@ -873,7 +957,7 @@ def scan_chinese_journals(out: Path, now: datetime, get=fetch_html, rss_get=None
                     full_ok += 1
                     records += len(rss_articles)
             except (OSError, ValueError, ET.ParseError) as error:
-                info["rss"].update(reason=f"{type(error).__name__}: {str(error)[:120]}")
+                info["rss"].setdefault("reason", f"{type(error).__name__}: {str(error)[:120]}")
                 if updated.get(slug) and previous.get("rss_baselined"):
                     updated[slug]["rss_baselined"] = True
         if info["status"] != "ok":
@@ -918,6 +1002,8 @@ def scan_chinese_journals(out: Path, now: datetime, get=fetch_html, rss_get=None
     article_level_ok = sum(j["status"] == "ok" for j in journals.values())
     rss_failed = [j["journal"] for j in journals.values()
                   if j.get("rss", {}).get("status") == "failed"]
+    rss_stale = [j["journal"] for j in journals.values()
+                 if j.get("rss", {}).get("status") == "stale"]
     # A broken *optional* CNKI RSS must not erase independently verified
     # publisher article links; its health stays visible as a separate field.
     source_status = {"status": "ok" if article_level_ok == len(JOURNALS) and not failures else "degraded" if any(
@@ -925,8 +1011,8 @@ def scan_chinese_journals(out: Path, now: datetime, get=fetch_html, rss_get=None
         "queries_ok": full_ok, "queries_total": len(JOURNALS),
         "article_level_ok": article_level_ok,
         "article_level_total": len(JOURNALS),
-        "rss_health": "degraded" if rss_failed else "ok" if rss_get is not None else "not_run",
-        "rss_failed_journals": rss_failed,
+        "rss_health": "degraded" if rss_failed or rss_stale else "ok" if rss_get is not None else "not_run",
+        "rss_failed_journals": rss_failed, "rss_stale_journals": rss_stale,
         "records": records, "errors": failures, "journals": journals, "ncpssd_topic_index": index_status}
     out.mkdir(parents=True, exist_ok=True)
     seen_path.write_text(json.dumps(updated, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

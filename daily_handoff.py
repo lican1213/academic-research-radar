@@ -76,7 +76,7 @@ def journal_summary(report):
             }
         else:
             row["snapshot_counts"] = None
-        row["rss"] = pick(journal.get("rss", {}), ("status", "article_count", "reason"))
+        row["rss"] = pick(journal.get("rss", {}), ("status", "article_count", "reason", "url", "source", "latest_event", "latest_issue", "attempts"))
         result.append(row)
     return result
 

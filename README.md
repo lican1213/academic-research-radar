@@ -32,6 +32,8 @@ Crossref + arXiv (英文/开放元数据) + 中文九刊 (出版方目录/权威
 
 ### 中文九刊逐刊状态
 
+2026-12-07：财经研究优先官方RSS、六刊万方实测地址作为独立通道、旧CNKI兜底；每刊 `rss.attempts` 记录来源，`stale` 表示事件/期次滞后，不算增量覆盖。45天门仅用于RSS时效，不是论文发表日期。详见MOC。
+
 2026-11-15：新增知网官方公开RSS（普通匿名会话，不登录或绕过访问控制），以及《国际贸易问题》《世界经济研究》。`status=rss_only` 表示RSS返回可核验文章线索但目录仍不完整；`rss.status`、`rss.article_count`、`rss.latest_event` 独立报告。RSS事件日期不是首发日期，`published_at` 仍为 null。参考 [Chinese-Literature-Skill](https://github.com/MartyYao/Chinese-Literature-Skill) 的订阅方式；若新通道访问失败，日报须逐刊独立检索官网、网络首发及权威索引。
 
 

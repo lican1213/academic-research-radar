@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-07T01:57:12.271910+00:00
+# Academic Research Radar — 2026-12-07T03:27:34.857645+00:00
 
-**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 5
+**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 5
 
 This is metadata triage, not a verified reading or recommendation.
 
 - crossref: ok; 16/16 queries; 471 records
-- arxiv: ok; 4/4 queries; 0 records
+- arxiv: ok; 4/4 queries; 9 records
 - chinese_journals: degraded; article-level TOC 7/9 journals; nonempty sources 9/9; optional RSS=degraded; 92 metadata rows
   - Error: 管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok
   - Error: 财经研究: mixed_links (primary_source_unavailable; catalog_fallback; mixed_or_unbound_links); RSS=ok
@@ -29,5 +29,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [An Evaluation Framework for Supply Chain Resilience Enabled by Industrial Metaverse Affordances](https://doi.org/10.24135/33ztst90) — P1, prefilter 50, crossref_registration 2026-12-06, new
-- [Artificial Intelligence and Human Decision-Making in Logistics Management: A Conceptual Framework for Operational Efficiency and Supply Chain Resilience](https://doi.org/10.6007/ijarbss/v16-i12/29392) — P1, prefilter 50, crossref_registration 2026-12-05, new
+No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.

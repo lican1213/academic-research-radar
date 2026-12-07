@@ -2271,7 +2271,7 @@
     "title_norm": "digitaltwinsforsupplychainresilienceasystematicliteraturereviewofcapabilitiesandboundaryconditions",
     "version": "",
     "doi": "10.70610/jcpa.2291",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "emitted": true,
     "author_keys": [
       "bennylule",
@@ -2284,7 +2284,7 @@
     "title_norm": "digitaltwinsforsupplychainresilienceasystematicliteraturereviewofcapabilitiesandboundaryconditions",
     "version": "",
     "doi": "10.70610/jcpa.2291",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "emitted": true,
     "author_keys": [
       "bennylule",
@@ -2297,7 +2297,7 @@
     "title_norm": "sanctionsspilloversanddisruptiveinnovationinaisupplychainsevidencefromusexportcontrolsonchina",
     "version": "",
     "doi": "10.1016/j.chieco.2026.102795",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "emitted": true,
     "author_keys": [
       "bowenshi",
@@ -2312,7 +2312,7 @@
     "title_norm": "sanctionsspilloversanddisruptiveinnovationinaisupplychainsevidencefromusexportcontrolsonchina",
     "version": "",
     "doi": "10.1016/j.chieco.2026.102795",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "emitted": true,
     "author_keys": [
       "bowenshi",
@@ -2327,7 +2327,7 @@
     "title_norm": "buildinggeopoliticalriskresiliencethroughaiadoptioninthegccoilgassectortheinterplayofdigitalambidexteritysupplychainriskmanagementandstrategicflexibility",
     "version": "",
     "doi": "10.1080/13675567.2026.2771822",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "emitted": true,
     "author_keys": [
       "ahmedsultanalhassani",
@@ -2339,11 +2339,65 @@
     "title_norm": "buildinggeopoliticalriskresiliencethroughaiadoptioninthegccoilgassectortheinterplayofdigitalambidexteritysupplychainriskmanagementandstrategicflexibility",
     "version": "",
     "doi": "10.1080/13675567.2026.2771822",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "emitted": true,
     "author_keys": [
       "ahmedsultanalhassani",
       "matloubhussain"
+    ]
+  },
+  "doi:10.24135/33ztst90": {
+    "fingerprint": "f5ee3de1efe09f363c6b",
+    "title_norm": "anevaluationframeworkforsupplychainresilienceenabledbyindustrialmetaverseaffordances",
+    "version": "",
+    "doi": "10.24135/33ztst90",
+    "last_seen": "2026-12-07",
+    "emitted": true,
+    "author_keys": [
+      "xianghuang"
+    ]
+  },
+  "title:anevaluationframeworkforsupplychainresilienceenabledbyindustrialmetaverseaffordances": {
+    "fingerprint": "f5ee3de1efe09f363c6b",
+    "title_norm": "anevaluationframeworkforsupplychainresilienceenabledbyindustrialmetaverseaffordances",
+    "version": "",
+    "doi": "10.24135/33ztst90",
+    "last_seen": "2026-12-07",
+    "emitted": true,
+    "author_keys": [
+      "xianghuang"
+    ]
+  },
+  "doi:10.6007/ijarbss/v16-i12/29392": {
+    "fingerprint": "d5fce02937c2c3ad397d",
+    "title_norm": "artificialintelligenceandhumandecisionmakinginlogisticsmanagementaconceptualframeworkforoperationalefficiencyandsupplychainresilience",
+    "version": "",
+    "doi": "10.6007/ijarbss/v16-i12/29392",
+    "last_seen": "2026-12-07",
+    "emitted": true,
+    "author_keys": [
+      "ainamirafaliyanabintirosli",
+      "irbianahanimbintitahir",
+      "miorsaifulazwanbinmiorsafian",
+      "muhamadharifharun",
+      "nurelyashafikamohdsam",
+      "nurmunirahazami"
+    ]
+  },
+  "title:artificialintelligenceandhumandecisionmakinginlogisticsmanagementaconceptualframeworkforoperationalefficiencyandsupplychainresilience": {
+    "fingerprint": "d5fce02937c2c3ad397d",
+    "title_norm": "artificialintelligenceandhumandecisionmakinginlogisticsmanagementaconceptualframeworkforoperationalefficiencyandsupplychainresilience",
+    "version": "",
+    "doi": "10.6007/ijarbss/v16-i12/29392",
+    "last_seen": "2026-12-07",
+    "emitted": true,
+    "author_keys": [
+      "ainamirafaliyanabintirosli",
+      "irbianahanimbintitahir",
+      "miorsaifulazwanbinmiorsafian",
+      "muhamadharifharun",
+      "nurelyashafikamohdsam",
+      "nurmunirahazami"
     ]
   }
 }

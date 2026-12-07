@@ -1,23 +1,81 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-06T18:44:26.155154+00:00",
-  "window_start": "2026-12-04T18:44:26.155154+00:00",
-  "run_id": "47686951950",
-  "head_sha": "3d7eaaab0bd25238161ad007c7f46de3abcd04a7",
+  "built_at": "2026-12-07T01:59:16.899321+00:00",
+  "window_start": "2026-12-05T01:59:16.899321+00:00",
+  "run_id": "47732305553",
+  "head_sha": "33b8b4ae9d72f2137a97edd08de05ab11ab3d43a",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-06T18:43:02Z",
-  "latest_blob_sha": "b1bb92dc49ad0612349d4a113aef7a51bbc12eeb",
+  "scan_started_at": "2026-12-07T01:57:12Z",
+  "latest_blob_sha": "7c4b86523b6c59610b73fc1b9404b3c2af4631db",
   "current": {
-    "generated_at": "2026-12-06T18:43:02.694111+00:00",
+    "generated_at": "2026-12-07T01:57:12.271910+00:00",
     "status": "degraded",
-    "since": "2026-12-03",
-    "scanned_candidates": 387,
-    "prefilter_pass_count": 6,
+    "since": "2026-12-04",
+    "scanned_candidates": 352,
+    "prefilter_pass_count": 5,
     "data_commit": null,
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "doi:10.24135/33ztst90",
+        "title": "An Evaluation Framework for Supply Chain Resilience Enabled by Industrial Metaverse Affordances",
+        "authors": [
+          "Xiang Huang"
+        ],
+        "url": "https://doi.org/10.24135/33ztst90",
+        "doi": "10.24135/33ztst90",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Rangahau Aranga: AUT Graduate Review",
+        "type": "journal-article",
+        "published_at": "2026-12-07",
+        "metadata_created_at": "2026-12-06",
+        "event_at": "2026-12-06",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.24135/33ztst90"
+        ]
+      },
+      {
+        "id": "doi:10.6007/ijarbss/v16-i12/29392",
+        "title": "Artificial Intelligence and Human Decision-Making in Logistics Management: A Conceptual Framework for Operational Efficiency and Supply Chain Resilience",
+        "authors": [
+          "Nurmunirah Azami",
+          "Muhamad Harif Harun",
+          "Mior Saiful Azwan bin Mior Safian",
+          "Ain Amira Faliyana Binti Rosli",
+          "Nurelya Shafika Mohd Sam",
+          "Irbiana Hanim Binti Tahir"
+        ],
+        "url": "https://doi.org/10.6007/ijarbss/v16-i12/29392",
+        "doi": "10.6007/ijarbss/v16-i12/29392",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "International Journal of Academic Research in Business and Social Sciences",
+        "type": "journal-article",
+        "published_at": "2026-12-03",
+        "metadata_created_at": "2026-12-05",
+        "event_at": "2026-12-05",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.6007/ijarbss/v16-i12/29392"
+        ]
+      }
+    ],
     "chinese_new_candidates": [],
     "chinese_historical_backfill_leads": []
   },
@@ -26,24 +84,24 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 467,
+      "records": 471,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 17,
+      "records": 0,
       "errors": []
     },
     "chinese_journals": {
       "status": "degraded",
-      "queries_ok": 8,
+      "queries_ok": 9,
       "queries_total": 9,
-      "records": 86,
+      "records": 92,
       "errors": [
-        "管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=failed",
-        "财经研究: mixed_links (primary_source_unavailable; catalog_fallback; mixed_or_unbound_links); RSS=failed"
+        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok",
+        "财经研究: mixed_links (primary_source_unavailable; catalog_fallback; mixed_or_unbound_links); RSS=ok"
       ],
       "article_level_ok": 7,
       "article_level_total": 9,
@@ -76,9 +134,31 @@
         "verified_dates": 0
       },
       "rss": {
-        "status": "failed",
-        "article_count": 0,
-        "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
+        "status": "stale",
+        "article_count": 18,
+        "reason": "feed events missing/old or issue behind known TOC",
+        "url": "https://apps.wanfangdata.com.cn/perios/rss/jjyj",
+        "source": "wanfang_rss",
+        "latest_event": "2026-05-19",
+        "latest_issue": "2026-05",
+        "attempts": [
+          {
+            "source": "wanfang_rss",
+            "url": "https://apps.wanfangdata.com.cn/perios/rss/jjyj",
+            "status": "stale",
+            "article_count": 18,
+            "latest_event": "2026-05-19",
+            "latest_issue": "2026-05",
+            "reason": "feed events missing/old or issue behind known TOC"
+          },
+          {
+            "source": "cnki_rss",
+            "url": "https://navi.cnki.net/knavi/rss/JJYJ",
+            "status": "failed",
+            "article_count": 0,
+            "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
+          }
+        ]
       }
     },
     {
@@ -99,16 +179,38 @@
         "verified_dates": 0
       },
       "rss": {
-        "status": "failed",
-        "article_count": 0,
-        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+        "status": "stale",
+        "article_count": 18,
+        "reason": "feed events missing/old or issue behind known TOC",
+        "url": "https://apps.wanfangdata.com.cn/perios/rss/zggyjj",
+        "source": "wanfang_rss",
+        "latest_event": "2026-05-29",
+        "latest_issue": "2026-05",
+        "attempts": [
+          {
+            "source": "wanfang_rss",
+            "url": "https://apps.wanfangdata.com.cn/perios/rss/zggyjj",
+            "status": "stale",
+            "article_count": 18,
+            "latest_event": "2026-05-29",
+            "latest_issue": "2026-05",
+            "reason": "feed events missing/old or issue behind known TOC"
+          },
+          {
+            "source": "cnki_rss",
+            "url": "https://navi.cnki.net/knavi/rss/GGYY",
+            "status": "failed",
+            "article_count": 0,
+            "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+          }
+        ]
       }
     },
     {
       "journal": "管理世界",
       "issue": "2026-11",
       "last_known_issue": "2026-11",
-      "status": "catalog_only",
+      "status": "rss_only",
       "coverage_kind": "issue_only",
       "source_kind": "catalog",
       "url": "https://www.cqvip.com/journal/95499X/95499X",
@@ -141,9 +243,22 @@
         "verified_dates": 0
       },
       "rss": {
-        "status": "failed",
-        "article_count": 0,
-        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+        "status": "ok",
+        "article_count": 6,
+        "url": "https://apps.wanfangdata.com.cn/perios/rss/glsj",
+        "source": "wanfang_rss",
+        "latest_event": "2026-11-04",
+        "latest_issue": "2026-11",
+        "attempts": [
+          {
+            "source": "wanfang_rss",
+            "url": "https://apps.wanfangdata.com.cn/perios/rss/glsj",
+            "status": "ok",
+            "article_count": 6,
+            "latest_event": "2026-11-04",
+            "latest_issue": "2026-11"
+          }
+        ]
       }
     },
     {
@@ -164,9 +279,31 @@
         "verified_dates": 0
       },
       "rss": {
-        "status": "failed",
-        "article_count": 0,
-        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+        "status": "stale",
+        "article_count": 17,
+        "reason": "feed events missing/old or issue behind known TOC",
+        "url": "https://apps.wanfangdata.com.cn/perios/rss/sjjj",
+        "source": "wanfang_rss",
+        "latest_event": "2025-05-09",
+        "latest_issue": "2025-05",
+        "attempts": [
+          {
+            "source": "wanfang_rss",
+            "url": "https://apps.wanfangdata.com.cn/perios/rss/sjjj",
+            "status": "stale",
+            "article_count": 17,
+            "latest_event": "2025-05-09",
+            "latest_issue": "2025-05",
+            "reason": "feed events missing/old or issue behind known TOC"
+          },
+          {
+            "source": "cnki_rss",
+            "url": "https://navi.cnki.net/knavi/rss/SJJJ",
+            "status": "failed",
+            "article_count": 0,
+            "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+          }
+        ]
       }
     },
     {
@@ -187,9 +324,31 @@
         "verified_dates": 0
       },
       "rss": {
-        "status": "failed",
-        "article_count": 0,
-        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+        "status": "stale",
+        "article_count": 18,
+        "reason": "feed events missing/old or issue behind known TOC",
+        "url": "https://apps.wanfangdata.com.cn/perios/rss/sljjjsjjyj",
+        "source": "wanfang_rss",
+        "latest_event": "2026-06-14",
+        "latest_issue": "2026-06",
+        "attempts": [
+          {
+            "source": "wanfang_rss",
+            "url": "https://apps.wanfangdata.com.cn/perios/rss/sljjjsjjyj",
+            "status": "stale",
+            "article_count": 18,
+            "latest_event": "2026-06-14",
+            "latest_issue": "2026-06",
+            "reason": "feed events missing/old or issue behind known TOC"
+          },
+          {
+            "source": "cnki_rss",
+            "url": "https://navi.cnki.net/knavi/rss/SLJY",
+            "status": "failed",
+            "article_count": 0,
+            "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+          }
+        ]
       }
     },
     {
@@ -211,9 +370,20 @@
         "verified_dates": 0
       },
       "rss": {
-        "status": "failed",
-        "article_count": 0,
-        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+        "status": "ok",
+        "article_count": 50,
+        "url": "https://qks.sufe.edu.cn/J/CJYJ/rss.xml",
+        "source": "publisher_rss",
+        "latest_event": "2026-12-02",
+        "attempts": [
+          {
+            "source": "publisher_rss",
+            "url": "https://qks.sufe.edu.cn/J/CJYJ/rss.xml",
+            "status": "ok",
+            "article_count": 50,
+            "latest_event": "2026-12-02"
+          }
+        ]
       }
     },
     {
@@ -244,7 +414,18 @@
       "rss": {
         "status": "failed",
         "article_count": 0,
-        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed",
+        "url": "https://navi.cnki.net/knavi/rss/JRYJ",
+        "source": "cnki_rss",
+        "attempts": [
+          {
+            "source": "cnki_rss",
+            "url": "https://navi.cnki.net/knavi/rss/JRYJ",
+            "status": "failed",
+            "article_count": 0,
+            "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+          }
+        ]
       }
     },
     {
@@ -267,7 +448,18 @@
       "rss": {
         "status": "failed",
         "article_count": 0,
-        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed",
+        "url": "https://navi.cnki.net/knavi/rss/GJMW",
+        "source": "cnki_rss",
+        "attempts": [
+          {
+            "source": "cnki_rss",
+            "url": "https://navi.cnki.net/knavi/rss/GJMW",
+            "status": "failed",
+            "article_count": 0,
+            "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+          }
+        ]
       }
     },
     {
@@ -290,26 +482,37 @@
       "rss": {
         "status": "failed",
         "article_count": 0,
-        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+        "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed",
+        "url": "https://navi.cnki.net/knavi/rss/JING",
+        "source": "cnki_rss",
+        "attempts": [
+          {
+            "source": "cnki_rss",
+            "url": "https://navi.cnki.net/knavi/rss/JING",
+            "status": "failed",
+            "article_count": 0,
+            "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
+          }
+        ]
       }
     }
   ],
   "prefilter_diagnostics": [
     {
-      "title": "How Patient Capital “Accompanies” Corporate Growth—The Case of Shanxi Jinbo Bio",
-      "project": "P0",
-      "score": 45,
+      "title": "An Evaluation Framework for Supply Chain Resilience Enabled by Industrial Metaverse Affordances",
+      "project": "P1",
+      "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-03",
-      "url": "https://doi.org/10.70267/fer.v3n8.4551"
+      "event_at": "2026-12-06",
+      "url": "https://doi.org/10.24135/33ztst90"
     },
     {
-      "title": "Geopolitical risk, global value chains, and protectionism",
+      "title": "Artificial Intelligence and Human Decision-Making in Logistics Management: A Conceptual Framework for Operational Efficiency and Supply Chain Resilience",
       "project": "P1",
-      "score": 61,
+      "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-03",
-      "url": "https://doi.org/10.1017/bap.2026.10033"
+      "event_at": "2026-12-05",
+      "url": "https://doi.org/10.6007/ijarbss/v16-i12/29392"
     },
     {
       "title": "Digital Twins for Supply Chain Resilience: A Systematic Literature Review of Capabilities and Boundary Conditions",
@@ -318,14 +521,6 @@
       "source": "crossref",
       "event_at": "2026-12-04",
       "url": "https://doi.org/10.70610/jcpa.2291"
-    },
-    {
-      "title": "Engineering Management Integration for Supply Chain Resilience: Leveraging Technology, Quality Systems, and Artificial Intelligence for Strategic Agility",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-03",
-      "url": "https://doi.org/10.52710/nrfhh.5217"
     },
     {
       "title": "Sanctions spillovers and disruptive innovation in AI supply chains: Evidence from U.S. export controls on China",
@@ -347,6 +542,17 @@
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-06T18:43:02.694111+00:00",
+      "status": "degraded",
+      "since": "2026-12-03",
+      "scanned_candidates": 387,
+      "prefilter_pass_count": 6,
+      "data_commit": "79e3da6488176f23ff9813567858bc1b1395f037",
+      "new_candidates": [],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-06T03:13:53.196623+00:00",
       "status": "degraded",

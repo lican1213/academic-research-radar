@@ -1,14 +1,13 @@
-# Academic Research Radar — 2026-12-07T23:49:18.761271+00:00
+# Academic Research Radar — 2026-12-08T03:24:31.949755+00:00
 
-**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 6
+**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 6
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 476 records
-- arxiv: ok; 4/4 queries; 15 records
-- chinese_journals: degraded; article-level TOC 7/9 journals; nonempty sources 9/9; optional RSS=degraded; 92 metadata rows
+- crossref: ok; 16/16 queries; 473 records
+- arxiv: ok; 4/4 queries; 11 records
+- chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 9/9; optional RSS=degraded; 83 metadata rows
   - Error: 管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok
-  - Error: 财经研究: mixed_links (primary_source_unavailable; catalog_fallback; mixed_or_unbound_links); RSS=ok
 - NCPSSD topic index: ok; 8/8 queries; 20 records
 
 ## 中文重点期刊逐刊监测（公开目录和RSS，非文章审读）
@@ -18,7 +17,7 @@ This is metadata triage, not a verified reading or recommendation.
 - [管理世界](https://www.cqvip.com/journal/95499X/95499X): rss_only; 来源=catalog; 期次=2026-11; 可解析记录=0; 直接文章链接=0; 期次归属有证据=0; 覆盖类型=issue_only; issue_visible_but_articles_not_verified; RSS=ok, RSS文章=6, RSS最新事件=2026-11-04
 - [世界经济](https://sjjj.magtech.com.cn/CN/home): ok; 来源=publisher; 期次=2026-11; 可解析记录=7; 直接文章链接=7; 期次归属有证据=7; 覆盖类型=issue_bound_links; ; RSS=stale, RSS文章=17, RSS最新事件=2025-05-09
 - [数量经济技术经济研究](https://www.jqte.net/sljjjsjjyj/ch/index.aspx): ok; 来源=publisher; 期次=2026-11; 可解析记录=9; 直接文章链接=9; 期次归属有证据=9; 覆盖类型=issue_bound_links; ; RSS=stale, RSS文章=18, RSS最新事件=2026-06-14
-- [财经研究](https://qks.sufe.edu.cn/J/CJYJ/Article/Latest): mixed_links; 来源=publisher; 期次=2026-10; 可解析记录=20; 直接文章链接=20; 期次归属有证据=11; 覆盖类型=mixed_or_unbound_links; primary_source_unavailable; catalog_fallback; mixed_or_unbound_links; RSS=ok, RSS文章=50, RSS最新事件=2026-12-02
+- [财经研究](https://qks.sufe.edu.cn/J/CJYJ.html/CN): ok; 来源=publisher; 期次=2026-10; 可解析记录=11; 直接文章链接=11; 期次归属有证据=11; 覆盖类型=issue_bound_links; ; RSS=ok, RSS文章=50, RSS最新事件=2026-12-02
 - [金融研究](http://www.jryj.org.cn/CN/1002-7246/current.shtml): ok; 来源=publisher; 期次=2026-10; 可解析记录=11; 直接文章链接=11; 期次归属有证据=11; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
 - [国际贸易问题](https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi): ok; 来源=publisher; 期次=2026-10; 可解析记录=10; 直接文章链接=10; 期次归属有证据=10; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
 - [世界经济研究](https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi): ok; 来源=publisher; 期次=2026-11; 可解析记录=9; 直接文章链接=9; 期次归属有证据=9; 覆盖类型=issue_bound_links; ; RSS=failed, RSS文章=0, RSS最新事件=未核验
@@ -29,5 +28,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [FinTech and Enterprise Breakthrough Innovation: The Contributory Role of Patient Capital](https://doi.org/10.1080/1540496x.2026.2763763) — P0, prefilter 45, crossref_registration 2026-12-07, new
-- [Enhancing Supply Chain Resilience in the United Arab Emirates: Strategies for Managing Risks and Ensuring Business Continuity](https://doi.org/10.65579/31075037.0193) — P1, prefilter 50, crossref_registration 2026-12-07, new
+No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.

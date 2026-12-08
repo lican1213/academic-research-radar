@@ -1,23 +1,76 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-08T03:26:51.176561+00:00",
-  "window_start": "2026-12-06T03:26:51.176561+00:00",
-  "run_id": "47978545787",
-  "head_sha": "fa5bb43ce6fc0357239113c0caf2684318871c04",
+  "built_at": "2026-12-08T21:57:37.730457+00:00",
+  "window_start": "2026-12-06T21:57:37.730457+00:00",
+  "run_id": "48170699954",
+  "head_sha": "5eee480471d70f7d6cff50ad4f461fbcd6140230",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-08T03:24:31Z",
-  "latest_blob_sha": "8b2ba5f94cca3c3c4d3966a42f960a1f8ebb731a",
+  "scan_started_at": "2026-12-08T21:56:00Z",
+  "latest_blob_sha": "fbfe6b2c88e00460cfbac49996ac6f4cd8e73eb8",
   "current": {
-    "generated_at": "2026-12-08T03:24:31.949755+00:00",
+    "generated_at": "2026-12-08T21:56:00.882263+00:00",
     "status": "degraded",
     "since": "2026-12-05",
-    "scanned_candidates": 359,
+    "scanned_candidates": 380,
     "prefilter_pass_count": 6,
     "data_commit": null,
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "doi:10.54254/2754-1169/2026.39773",
+        "title": "Reconstructing Semiconductor Supply Chain Resilience under Geopolitical Risks: Shock Scenarios, Strategy Choices, and Comparative Effectiveness",
+        "authors": [
+          "Wenbo Liu"
+        ],
+        "url": "https://doi.org/10.54254/2754-1169/2026.39773",
+        "doi": "10.54254/2754-1169/2026.39773",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Advances in Economics, Management and Political Sciences",
+        "type": "journal-article",
+        "published_at": "2026-12-08",
+        "metadata_created_at": "2026-12-08",
+        "event_at": "2026-12-08",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 87,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.54254/2754-1169/2026.39773"
+        ]
+      },
+      {
+        "id": "doi:10.5038/2640-6489.11.2.1367",
+        "title": "Market orientation and strategic performance in global firms: A sequential mediation model of innovation and supply chain resilience",
+        "authors": [
+          "Meisam Karami"
+        ],
+        "url": "https://doi.org/10.5038/2640-6489.11.2.1367",
+        "doi": "10.5038/2640-6489.11.2.1367",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Journal of Global Business Insights",
+        "type": "journal-article",
+        "published_at": "2026-09-01",
+        "metadata_created_at": "2026-12-08",
+        "event_at": "2026-12-08",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.5038/2640-6489.11.2.1367"
+        ]
+      }
+    ],
     "chinese_new_candidates": [],
     "chinese_historical_backfill_leads": []
   },
@@ -26,14 +79,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 473,
+      "records": 474,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 11,
+      "records": 31,
       "errors": []
     },
     "chinese_journals": {
@@ -461,20 +514,20 @@
       "url": "https://doi.org/10.1080/1540496x.2026.2763763"
     },
     {
+      "title": "Reconstructing Semiconductor Supply Chain Resilience under Geopolitical Risks: Shock Scenarios, Strategy Choices, and Comparative Effectiveness",
+      "project": "P1",
+      "score": 87,
+      "source": "crossref",
+      "event_at": "2026-12-08",
+      "url": "https://doi.org/10.54254/2754-1169/2026.39773"
+    },
+    {
       "title": "An Evaluation Framework for Supply Chain Resilience Enabled by Industrial Metaverse Affordances",
       "project": "P1",
       "score": 50,
       "source": "crossref",
       "event_at": "2026-12-06",
       "url": "https://doi.org/10.24135/33ztst90"
-    },
-    {
-      "title": "Artificial Intelligence and Human Decision-Making in Logistics Management: A Conceptual Framework for Operational Efficiency and Supply Chain Resilience",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-05",
-      "url": "https://doi.org/10.6007/ijarbss/v16-i12/29392"
     },
     {
       "title": "Enhancing Supply Chain Resilience in the United Arab Emirates: Strategies for Managing Risks and Ensuring Business Continuity",
@@ -485,25 +538,36 @@
       "url": "https://doi.org/10.65579/31075037.0193"
     },
     {
+      "title": "Market orientation and strategic performance in global firms: A sequential mediation model of innovation and supply chain resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-08",
+      "url": "https://doi.org/10.5038/2640-6489.11.2.1367"
+    },
+    {
       "title": "Sanctions spillovers and disruptive innovation in AI supply chains: Evidence from U.S. export controls on China",
       "project": "P1",
       "score": 46,
       "source": "crossref",
       "event_at": "2026-12-05",
       "url": "https://doi.org/10.1016/j.chieco.2026.102795"
-    },
-    {
-      "title": "Building geopolitical risk resilience through AI adoption in the GCC oil & gas sector: the interplay of digital ambidexterity, supply chain risk management, and strategic flexibility",
-      "project": "P1",
-      "score": 45,
-      "source": "crossref",
-      "event_at": "2026-12-05",
-      "url": "https://doi.org/10.1080/13675567.2026.2771822"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-08T03:24:31.949755+00:00",
+      "status": "degraded",
+      "since": "2026-12-05",
+      "scanned_candidates": 359,
+      "prefilter_pass_count": 6,
+      "data_commit": "5eee480471d70f7d6cff50ad4f461fbcd6140230",
+      "new_candidates": [],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-07T23:49:18.761271+00:00",
       "status": "degraded",
@@ -647,17 +711,6 @@
           ]
         }
       ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-06T18:43:02.694111+00:00",
-      "status": "degraded",
-      "since": "2026-12-03",
-      "scanned_candidates": 387,
-      "prefilter_pass_count": 6,
-      "data_commit": "79e3da6488176f23ff9813567858bc1b1395f037",
-      "new_candidates": [],
       "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }

@@ -2453,5 +2453,49 @@
       "drfarhatulainsonia",
       "muhammadharoon"
     ]
+  },
+  "doi:10.54254/2754-1169/2026.39773": {
+    "fingerprint": "dc2e856201323505c192",
+    "title_norm": "reconstructingsemiconductorsupplychainresilienceundergeopoliticalrisksshockscenariosstrategychoicesandcomparativeeffectiveness",
+    "version": "",
+    "doi": "10.54254/2754-1169/2026.39773",
+    "last_seen": "2026-12-08",
+    "emitted": true,
+    "author_keys": [
+      "wenboliu"
+    ]
+  },
+  "title:reconstructingsemiconductorsupplychainresilienceundergeopoliticalrisksshockscenariosstrategychoicesandcomparativeeffectiveness": {
+    "fingerprint": "dc2e856201323505c192",
+    "title_norm": "reconstructingsemiconductorsupplychainresilienceundergeopoliticalrisksshockscenariosstrategychoicesandcomparativeeffectiveness",
+    "version": "",
+    "doi": "10.54254/2754-1169/2026.39773",
+    "last_seen": "2026-12-08",
+    "emitted": true,
+    "author_keys": [
+      "wenboliu"
+    ]
+  },
+  "doi:10.5038/2640-6489.11.2.1367": {
+    "fingerprint": "29560f286dca5d8f25a0",
+    "title_norm": "marketorientationandstrategicperformanceinglobalfirmsasequentialmediationmodelofinnovationandsupplychainresilience",
+    "version": "",
+    "doi": "10.5038/2640-6489.11.2.1367",
+    "last_seen": "2026-12-08",
+    "emitted": true,
+    "author_keys": [
+      "meisamkarami"
+    ]
+  },
+  "title:marketorientationandstrategicperformanceinglobalfirmsasequentialmediationmodelofinnovationandsupplychainresilience": {
+    "fingerprint": "29560f286dca5d8f25a0",
+    "title_norm": "marketorientationandstrategicperformanceinglobalfirmsasequentialmediationmodelofinnovationandsupplychainresilience",
+    "version": "",
+    "doi": "10.5038/2640-6489.11.2.1367",
+    "last_seen": "2026-12-08",
+    "emitted": true,
+    "author_keys": [
+      "meisamkarami"
+    ]
   }
 }

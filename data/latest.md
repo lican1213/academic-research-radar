@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-08T03:24:31.949755+00:00
+# Academic Research Radar — 2026-12-08T21:56:00.882263+00:00
 
-**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 6
+**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 6
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 473 records
-- arxiv: ok; 4/4 queries; 11 records
+- crossref: ok; 16/16 queries; 474 records
+- arxiv: ok; 4/4 queries; 31 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 9/9; optional RSS=degraded; 83 metadata rows
   - Error: 管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok
 - NCPSSD topic index: ok; 8/8 queries; 20 records
@@ -28,4 +28,5 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.
+- [Reconstructing Semiconductor Supply Chain Resilience under Geopolitical Risks: Shock Scenarios, Strategy Choices, and Comparative Effectiveness](https://doi.org/10.54254/2754-1169/2026.39773) — P1, prefilter 87, crossref_registration 2026-12-08, new
+- [Market orientation and strategic performance in global firms: A sequential mediation model of innovation and supply chain resilience](https://doi.org/10.5038/2640-6489.11.2.1367) — P1, prefilter 50, crossref_registration 2026-12-08, new

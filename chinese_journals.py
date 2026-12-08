@@ -281,7 +281,8 @@ def parse_sufe_home_toc(parser: TocHTML, url: str):
         absolute = urllib.parse.urljoin(url, html.unescape(href))
         p = urllib.parse.urlsplit(absolute)
         if (p.scheme != "https" or p.hostname not in ("qks.sufe.edu.cn", "cjyj.sufe.edu.cn")
-                or p.username or p.password or not article_link("publisher", absolute)):
+                or p.username or p.password or not re.fullmatch(
+                    r"/J/(?:CJYJ|j00001)/Article/Details/[A-Za-z0-9_-]{12,}(?:/CN)?/?", p.path, re.I)):
             continue
         title = " ".join(title.split())
         if not (8 <= len(title) <= 150 and re.search(r"[\u3400-\u9fff]", title)):

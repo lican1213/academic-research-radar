@@ -234,9 +234,82 @@ def catalog_issue_rows(parser: TocHTML, *, journal: str, url: str) -> tuple[str 
     return issue, list(groups[issue].values())
 
 
+SUFE_TOC_HOME = (
+    "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
+    "https://cjyj.sufe.edu.cn/J/CJYJ.html",
+)
+SUFE_TOC_HEADER = re.compile(
+    r"(20\d{2})\s*年\s*第\s*(0?[1-9]|1[0-2])\s*期\s*共\s*(\d{1,3})\s*篇")
+
+
+def parse_sufe_home_toc(parser: TocHTML, url: str):
+    """Use the bounded publisher issue block, not its news/recommendations.
+
+    The new homepage (observed 2026-12-08) declares the selected issue and
+    article count twice. The TOC ends before 本刊检索; later news may name
+    newer issues. Missing boundaries/count mismatch fail closed.
+    """
+    if url not in SUFE_TOC_HOME:
+        raise ValueError("untrusted_sufe_toc_home")
+    text = "\n".join(parser.text_parts)
+    if "财经研究" not in text or not re.search(r"ISSN\s*1001-9952", text, re.I):
+        raise ValueError("sufe_toc_identity_not_verified")
+    end = text.find("本刊检索")
+    if end < 0:
+        raise ValueError("sufe_toc_boundary_missing")
+    headers = list(SUFE_TOC_HEADER.finditer(text, 0, end))
+    if len(headers) < 2:
+        raise ValueError("sufe_toc_header_missing")
+    header = headers[-1]
+    if any((m[1], int(m[2]), int(m[3])) !=
+           (header[1], int(header[2]), int(header[3])) for m in headers):
+        raise ValueError("sufe_toc_header_conflict")
+    issue = f"{header[1]}-{int(header[2]):02d}"
+    expected = int(header[3])
+    if not 1 <= expected <= 100:
+        raise ValueError("sufe_toc_count_invalid")
+    offsets = []
+    offset = 0
+    for part in parser.text_parts:
+        offsets.append(offset)
+        offset += len(part) + 1
+    rows = {}
+    titles = set()
+    for title, href, position in parser.links:
+        if position >= len(offsets) or not header.end() <= offsets[position] < end:
+            continue
+        absolute = urllib.parse.urljoin(url, html.unescape(href))
+        p = urllib.parse.urlsplit(absolute)
+        if (p.scheme != "https" or p.hostname not in ("qks.sufe.edu.cn", "cjyj.sufe.edu.cn")
+                or p.username or p.password or not re.fullmatch(
+                    r"/J/(?:CJYJ|j00001)/Article/Details/[A-Za-z0-9_-]{12,}(?:/CN)?/?", p.path, re.I)):
+            continue
+        title = " ".join(title.split())
+        if not (8 <= len(title) <= 150 and re.search(r"[\u3400-\u9fff]", title)):
+            continue
+        if any(x in title for x in BAD_TITLES):
+            continue
+        ident = re.sub(r"/CN/?$", "", p.path, flags=re.I).rstrip("/").rsplit("/", 1)[-1]
+        key = title_key(title)
+        if ident in rows:
+            if title_key(rows[ident]["title"]) != key:
+                raise ValueError("sufe_toc_conflicting_article_identity")
+            continue
+        if key in titles:
+            raise ValueError("sufe_toc_duplicate_title")
+        titles.add(key)
+        rows[ident] = {"title": title, "url": absolute, "issue": issue,
+                       "url_scope": "article_detail", "toc_online_at": None, "doi": None}
+    if len(rows) != expected:
+        raise ValueError(f"sufe_toc_count_mismatch: {len(rows)}/{expected}")
+    return issue, None, list(rows.values())
+
+
 def parse_toc(payload: bytes, *, journal: str, kind: str, url: str) -> tuple[str | None, str | None, list[dict]]:
     parser = TocHTML()
     parser.feed(payload.decode("utf-8-sig", errors="replace"))
+    if journal == "财经研究" and kind == "publisher" and url in SUFE_TOC_HOME:
+        return parse_sufe_home_toc(parser, url)
     text = "\n".join(parser.text_parts)
     if journal not in text:
         return None, None, []
@@ -616,6 +689,10 @@ class ScanHostBudget:
 # Official finance site is also probed at its canonical apex host, without
 # disabling HTTPS certificate or hostname verification.
 PRIORITY_SOURCES = {
+    "finance_economics": (
+        *(("publisher", url) for url in SUFE_TOC_HOME),
+        FALLBACKS["finance_economics"],
+    ),
     "management_world": (
         ("catalog_index", "https://www.cqvip.com/journal/95499X/95499X"),
         ("catalog", "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1"),
@@ -707,12 +784,17 @@ def resolve_priority_sources(slug: str, journal: str, kind: str, url: str,
             attempts.append({"url": source_url, "status": "verified_issue_only" if not papers else "parsed_rows",
                              "issue": issue, "row_count": len(papers)})
             candidate = (source_kind_output, source_url, issue, date, papers, indexed_count)
+            # Prefer issue-bound rows over a larger mixed list for the same issue.
+            def coverage_rank(rows, selected_issue):
+                bound = [row for row in rows if row.get("issue") == selected_issue]
+                return (bool(rows) and len(bound) == len(rows), len(bound), len(rows))
             if (best is None or issue > best[2]
-                    or (issue == best[2] and len(papers) > len(best[4]))):
+                    or (issue == best[2] and coverage_rank(papers, issue) > coverage_rank(best[4], issue))):
                 best = candidate
             # Current publisher articles are a stronger source than an index
             # with the same/older issue; avoid unnecessary additional requests.
-            if source_kind == "publisher" and papers:
+            if (source_kind == "publisher" and papers and all(p.get("issue") == issue for p in papers)
+                    and best is candidate):
                 break
         except (OSError, ValueError, UnicodeError) as error:
             attempts.append({"url": source_url, "status": "failed",
@@ -951,6 +1033,16 @@ def scan_chinese_journals(out: Path, now: datetime, get=fetch_html, rss_get=None
                             "note": "RSS event date is not verified first publication date."})
                 updated[slug] = {**prior, "articles": sorted(current), "rss_baselined": True}
                 info["rss"].update(status="ok", article_count=len(rss_articles), latest_event=max((x["rss_event_at"] for x in rss_articles if x["rss_event_at"]), default=None))
+                # Independently report known-issue feed leads; never promote
+                # partial feeds to complete TOC or change the seen ledger.
+                if rss_source == "wanfang_rss" and info.get("issue"):
+                    known_issue = info["issue"].replace("-", "")
+                    wf_code = WANFANG_RSS_CODES[slug]
+                    bound_urls = {row["url"] for row in rss_articles
+                                  if re.fullmatch(r"/periodical/" + re.escape(wf_code) +
+                                                  known_issue + r"\d{3}",
+                                                  urllib.parse.urlsplit(row["url"]).path.lower())}
+                    info["rss"]["current_issue_article_count"] = len(bound_urls)
                 if info["status"] not in ("ok", "toc_metadata", "mixed_links"):
                     info["toc_status"] = info["status"]
                     info["status"] = "rss_only"

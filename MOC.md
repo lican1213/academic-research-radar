@@ -1,5 +1,12 @@
 # Academic Radar MOC
 
+## 2026-12-08 / 财经研究新版目录恢复（分支验收中）
+
+- 生产基线：run 47947980624 completed/success，head d2b8266174f15，数据提交 23ba8a99fd0d，latest blob 2b17733d01f604e741087dff383979b9532e6332；中文7/9期次绑定链接，管理世界 rss_only、财经研究 mixed_links；RSS 2有效/4滞后/3失败。
+- 独立公开证据：https://qks.sufe.edu.cn/J/CJYJ.html/CN 显示2026年第10期11篇及完整详情链接；详情 https://qks.sufe.edu.cn/J/CJYJ/Article/Details/ti0qsYVw-RPuF-Kcde-qMdh-kU0FNOXER0pH 明示第10期与 DOI 10.16538/j.cnki.jfe.20260720.302。新版目录双期次/篇数标记、正文止于本刊检索，后续新闻含第12期预告，禁止全页最大期次推断。增加严格区块、期次/篇数一致、详情路径及身份检查；独立域名作为回退，同期纯绑定优先于混合链接。原目录增量机制已存在，不重造账本。
+- 管理世界维普目录宣称18篇但公开页面未稳定暴露完整标题/详情；国哲社移动页实读第10期，官方文章站未取得可用响应，保留真实缺口。万方RSS仅追加同刊同期有效链接计数，不提升TOC覆盖或发表日期。RSS域名DNS/TLS/滞后不伪装成已恢复。
+- 反例测试采用按可见页面结构重建的最小HTML，不是Runner原始响应。检查越界新闻、数量不足、重复、错误期次、外链/错误刊路径、混合回退；匹配HEAD CI、合并后生产扫描及数据读回待验证。未改调度、通知、历史数据、论文筛选或PDF规则。
+
 ## 2026-12-07 / RSS独立来源修复（验收进行中）
 
 - [实测47731634403](https://github.com/lican1213/academic-research-radar/actions/runs/47731634403)：navi.cnki.net DNS失败；rss.cnki.net 可解析但九刊TLS hostname mismatch，禁止关闭证书验证；世界经济官方三个RSS端点403，不绕过。财经研究官方 https://qks.sufe.edu.cn/J/CJYJ/rss.xml 与 cjyj.sufe.edu.cn 同内容，50条。

@@ -539,12 +539,20 @@ class ChineseRSSCoverageTests(unittest.TestCase):
                 self.assertTrue(json.loads((folder/"chinese_seen.json").read_text())["economic_research"]["rss_baselined"])
 
     def test_sufe_new_detail_path_and_issue_format(self):
-        page = ("<h1>财经研究</h1><p>2026年第09期 共11篇</p>"
+        page = ("<h1>财经研究</h1><p>ISSN 1001-9952</p>"
+                "<p>2026年第09期 共1篇</p><p>2026年第09期 共1篇</p>"
                 "<a href='/J/CJYJ/Article/Details/pgbFuTsz-vRzo-GypL-0h9O-AptmzpGperJG'>政府赋能企业出海与知识产权保护研究</a>"
-                "<a href='/J/CJYJ/Article/2026/09/CN'>财经研究第九期目录</a>").encode()
-        issue, _, rows = cj.parse_toc(page, journal="财经研究", kind="publisher", url="https://qks.sufe.edu.cn/J/CJYJ.html/CN")
+                "<a href='/J/CJYJ/Article/2026/09/CN'>财经研究第九期目录</a><h3>本刊检索</h3>").encode()
+        url = "https://qks.sufe.edu.cn/J/CJYJ.html/CN"
+        issue, _, rows = cj.parse_toc(page, journal="财经研究", kind="publisher", url=url)
         self.assertEqual(issue, "2026-09")
         self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["issue"], issue)
+        # The legacy one-row fixture claimed 11 papers; a partial response
+        # must no longer pass the new homepage's full-block contract.
+        with self.assertRaises(ValueError):
+            cj.parse_toc(page.decode().replace("共1篇", "共11篇").encode(),
+                         journal="财经研究", kind="publisher", url=url)
 
     def test_catalog_recovery_baselines_old_same_issue(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -127,3 +127,14 @@ class HandoffTests(unittest.TestCase):
             self.assertEqual(len(result["history"]), 2)
             self.assertEqual(next(x for x in result["history"] if x["data_commit"] == sha)
                              ["new_candidates"][0]["id"], "doi:10.1234/a")
+
+    def test_partial_rss_issue_count_survives_without_toc_promotion(self):
+        current = report(chinese_journals={"management_world": {
+            "journal": "管理世界", "issue": "2026-11", "status": "rss_only",
+            "coverage_kind": "issue_only", "article_snapshot": [],
+            "article_link_count": 0, "rss": {"status": "ok",
+                "article_count": 6, "current_issue_article_count": 4}}})
+        row = packet(current)["journals"][0]
+        self.assertEqual(row["rss"]["current_issue_article_count"], 4)
+        self.assertEqual(row["coverage_kind"], "issue_only")
+        self.assertEqual(row["article_link_count"], 0)

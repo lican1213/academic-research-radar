@@ -2351,7 +2351,7 @@
     "title_norm": "anevaluationframeworkforsupplychainresilienceenabledbyindustrialmetaverseaffordances",
     "version": "",
     "doi": "10.24135/33ztst90",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "emitted": true,
     "author_keys": [
       "xianghuang"
@@ -2362,7 +2362,7 @@
     "title_norm": "anevaluationframeworkforsupplychainresilienceenabledbyindustrialmetaverseaffordances",
     "version": "",
     "doi": "10.24135/33ztst90",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "emitted": true,
     "author_keys": [
       "xianghuang"
@@ -2405,7 +2405,7 @@
     "title_norm": "fintechandenterprisebreakthroughinnovationthecontributoryroleofpatientcapital",
     "version": "",
     "doi": "10.1080/1540496x.2026.2763763",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "emitted": true,
     "author_keys": [
       "chunyanwang",
@@ -2420,7 +2420,7 @@
     "title_norm": "fintechandenterprisebreakthroughinnovationthecontributoryroleofpatientcapital",
     "version": "",
     "doi": "10.1080/1540496x.2026.2763763",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "emitted": true,
     "author_keys": [
       "chunyanwang",
@@ -2435,7 +2435,7 @@
     "title_norm": "enhancingsupplychainresilienceintheunitedarabemiratesstrategiesformanagingrisksandensuringbusinesscontinuity",
     "version": "",
     "doi": "10.65579/31075037.0193",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "emitted": true,
     "author_keys": [
       "drfarhatulainsonia",
@@ -2447,7 +2447,7 @@
     "title_norm": "enhancingsupplychainresilienceintheunitedarabemiratesstrategiesformanagingrisksandensuringbusinesscontinuity",
     "version": "",
     "doi": "10.65579/31075037.0193",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "emitted": true,
     "author_keys": [
       "drfarhatulainsonia",
@@ -2459,7 +2459,7 @@
     "title_norm": "reconstructingsemiconductorsupplychainresilienceundergeopoliticalrisksshockscenariosstrategychoicesandcomparativeeffectiveness",
     "version": "",
     "doi": "10.54254/2754-1169/2026.39773",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "emitted": true,
     "author_keys": [
       "wenboliu"
@@ -2470,7 +2470,7 @@
     "title_norm": "reconstructingsemiconductorsupplychainresilienceundergeopoliticalrisksshockscenariosstrategychoicesandcomparativeeffectiveness",
     "version": "",
     "doi": "10.54254/2754-1169/2026.39773",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "emitted": true,
     "author_keys": [
       "wenboliu"
@@ -2481,7 +2481,7 @@
     "title_norm": "marketorientationandstrategicperformanceinglobalfirmsasequentialmediationmodelofinnovationandsupplychainresilience",
     "version": "",
     "doi": "10.5038/2640-6489.11.2.1367",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "emitted": true,
     "author_keys": [
       "meisamkarami"
@@ -2492,10 +2492,32 @@
     "title_norm": "marketorientationandstrategicperformanceinglobalfirmsasequentialmediationmodelofinnovationandsupplychainresilience",
     "version": "",
     "doi": "10.5038/2640-6489.11.2.1367",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "emitted": true,
     "author_keys": [
       "meisamkarami"
+    ]
+  },
+  "doi:10.54254/2754-1169/2026.39842": {
+    "fingerprint": "567785a12c9ef4c6297a",
+    "title_norm": "suppliergeographicaldispersionandmultisourceprocurementunderdifferentemergencyscenariossupplychainresiliencebasedoncommonriskexposureandinterruptioncorrelation",
+    "version": "",
+    "doi": "10.54254/2754-1169/2026.39842",
+    "last_seen": "2026-12-09",
+    "emitted": true,
+    "author_keys": [
+      "yikunliu"
+    ]
+  },
+  "title:suppliergeographicaldispersionandmultisourceprocurementunderdifferentemergencyscenariossupplychainresiliencebasedoncommonriskexposureandinterruptioncorrelation": {
+    "fingerprint": "567785a12c9ef4c6297a",
+    "title_norm": "suppliergeographicaldispersionandmultisourceprocurementunderdifferentemergencyscenariossupplychainresiliencebasedoncommonriskexposureandinterruptioncorrelation",
+    "version": "",
+    "doi": "10.54254/2754-1169/2026.39842",
+    "last_seen": "2026-12-09",
+    "emitted": true,
+    "author_keys": [
+      "yikunliu"
     ]
   }
 }

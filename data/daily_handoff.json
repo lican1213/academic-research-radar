@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-08T21:57:37.730457+00:00",
-  "window_start": "2026-12-06T21:57:37.730457+00:00",
-  "run_id": "48170699954",
-  "head_sha": "5eee480471d70f7d6cff50ad4f461fbcd6140230",
+  "built_at": "2026-12-09T06:46:38.729883+00:00",
+  "window_start": "2026-12-07T06:46:38.729883+00:00",
+  "run_id": "48246043684",
+  "head_sha": "845cd089cfb0c70c809b90681b01124db6bc18bb",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-08T21:56:00Z",
-  "latest_blob_sha": "fbfe6b2c88e00460cfbac49996ac6f4cd8e73eb8",
+  "scan_started_at": "2026-12-09T06:43:51Z",
+  "latest_blob_sha": "e3944617b68e5ab649cf5cac88cf7a7f6fb0e676",
   "current": {
-    "generated_at": "2026-12-08T21:56:00.882263+00:00",
+    "generated_at": "2026-12-09T06:43:51.952818+00:00",
     "status": "degraded",
-    "since": "2026-12-05",
-    "scanned_candidates": 380,
+    "since": "2026-12-06",
+    "scanned_candidates": 382,
     "prefilter_pass_count": 6,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.54254/2754-1169/2026.39773",
-        "title": "Reconstructing Semiconductor Supply Chain Resilience under Geopolitical Risks: Shock Scenarios, Strategy Choices, and Comparative Effectiveness",
+        "id": "doi:10.54254/2754-1169/2026.39842",
+        "title": "Supplier Geographical Dispersion and Multi-source Procurement under Different Emergency Scenarios Supply Chain Resilience-Based on Common Risk Exposure and Interruption Correlation",
         "authors": [
-          "Wenbo Liu"
+          "Yikun Liu"
         ],
-        "url": "https://doi.org/10.54254/2754-1169/2026.39773",
-        "doi": "10.54254/2754-1169/2026.39773",
+        "url": "https://doi.org/10.54254/2754-1169/2026.39842",
+        "doi": "10.54254/2754-1169/2026.39842",
         "source": "crossref",
         "sources": [
           "crossref"
@@ -38,40 +38,172 @@
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
-        "prefilter_score": 87,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.54254/2754-1169/2026.39773"
-        ]
-      },
-      {
-        "id": "doi:10.5038/2640-6489.11.2.1367",
-        "title": "Market orientation and strategic performance in global firms: A sequential mediation model of innovation and supply chain resilience",
-        "authors": [
-          "Meisam Karami"
-        ],
-        "url": "https://doi.org/10.5038/2640-6489.11.2.1367",
-        "doi": "10.5038/2640-6489.11.2.1367",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Journal of Global Business Insights",
-        "type": "journal-article",
-        "published_at": "2026-09-01",
-        "metadata_created_at": "2026-12-08",
-        "event_at": "2026-12-08",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
         "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.5038/2640-6489.11.2.1367"
-        ]
+        "change": "new"
       }
     ],
-    "chinese_new_candidates": [],
+    "chinese_new_candidates": [
+      {
+        "id": "journal:international_trade:ef90b4134445bbec",
+        "title": "美国对华加征关税、融资约束与企业研发投入",
+        "authors": null,
+        "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/e2651b7c86c6a8efe661211a1af336a1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "国际贸易问题",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-09",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:international_trade:3dbe4d12f230b84c",
+        "title": "友岸外包与企业创新:模仿创新还是自主创新",
+        "authors": null,
+        "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/702a7f306ad7650dfe8e21f2076b5aee",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "国际贸易问题",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-09",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:international_trade:7bd688f80d9e4d7f",
+        "title": "扬帆出海:城市品牌培育与国际技术转出",
+        "authors": null,
+        "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/36d10719ff372845e99051fa972e8a05",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "国际贸易问题",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-09",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:international_trade:24ffae79d5714831",
+        "title": "区域贸易协定环境规则的溢出效应与出口隐含碳排放",
+        "authors": null,
+        "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/438e45f8cf3defd4898b837b2344ea01",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "国际贸易问题",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-09",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:international_trade:3d0fa8c433d9f201",
+        "title": "服务业制度型开放对企业“走出去”的影响研究",
+        "authors": null,
+        "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/d2178d4a761ae8a52c9712a0334b6bf1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "国际贸易问题",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-09",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:international_trade:8088ec9798404dae",
+        "title": "外资参与标准研制与中国企业专利出海",
+        "authors": null,
+        "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/457a8eebf918ab2fa4b078ea1d5085e8",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "国际贸易问题",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-09",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:international_trade:e1aa9f49d5598a06",
+        "title": "中国境外经贸合作区与东道国城市空间结构——基于非洲的实践",
+        "authors": null,
+        "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/07ba9d4f185bed41eb7b0da799d0c855",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "国际贸易问题",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-09",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:international_trade:e0b992f27662309d",
+        "title": "贸易保护冲击如何影响外资企业进入——基于美国对华加征关税的经验证据",
+        "authors": null,
+        "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/5e8ee824b8df8f4fad747b5c507b1277",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "国际贸易问题",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-09",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:international_trade:62a09bad0cd6c9dd",
+        "title": "从直接依赖到间接挂钩：关税冲击下的中美贸易关系演变",
+        "authors": null,
+        "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/54b16efcf6f5a7c06afdceacc9aa4131",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "国际贸易问题",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-09",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:international_trade:8d657e078a39322d",
+        "title": "《国际贸易问题》2026年选题参考",
+        "authors": null,
+        "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/ea27754a8867397c3c8e1346a9753017",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "国际贸易问题",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-09",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      }
+    ],
     "chinese_historical_backfill_leads": []
   },
   "source_status": {
@@ -79,14 +211,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 474,
+      "records": 476,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 31,
+      "records": 30,
       "errors": []
     },
     "chinese_journals": {
@@ -437,7 +569,7 @@
     },
     {
       "journal": "国际贸易问题",
-      "issue": "2026-10",
+      "issue": "2026-11",
       "last_known_issue": "2026-10",
       "status": "ok",
       "coverage_kind": "issue_bound_links",
@@ -546,17 +678,81 @@
       "url": "https://doi.org/10.5038/2640-6489.11.2.1367"
     },
     {
-      "title": "Sanctions spillovers and disruptive innovation in AI supply chains: Evidence from U.S. export controls on China",
+      "title": "Supplier Geographical Dispersion and Multi-source Procurement under Different Emergency Scenarios Supply Chain Resilience-Based on Common Risk Exposure and Interruption Correlation",
       "project": "P1",
-      "score": 46,
+      "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-05",
-      "url": "https://doi.org/10.1016/j.chieco.2026.102795"
+      "event_at": "2026-12-08",
+      "url": "https://doi.org/10.54254/2754-1169/2026.39842"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-08T21:56:00.882263+00:00",
+      "status": "degraded",
+      "since": "2026-12-05",
+      "scanned_candidates": 380,
+      "prefilter_pass_count": 6,
+      "data_commit": "845cd089cfb0c70c809b90681b01124db6bc18bb",
+      "new_candidates": [
+        {
+          "id": "doi:10.54254/2754-1169/2026.39773",
+          "title": "Reconstructing Semiconductor Supply Chain Resilience under Geopolitical Risks: Shock Scenarios, Strategy Choices, and Comparative Effectiveness",
+          "authors": [
+            "Wenbo Liu"
+          ],
+          "url": "https://doi.org/10.54254/2754-1169/2026.39773",
+          "doi": "10.54254/2754-1169/2026.39773",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Advances in Economics, Management and Political Sciences",
+          "type": "journal-article",
+          "published_at": "2026-12-08",
+          "metadata_created_at": "2026-12-08",
+          "event_at": "2026-12-08",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 87,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.54254/2754-1169/2026.39773"
+          ]
+        },
+        {
+          "id": "doi:10.5038/2640-6489.11.2.1367",
+          "title": "Market orientation and strategic performance in global firms: A sequential mediation model of innovation and supply chain resilience",
+          "authors": [
+            "Meisam Karami"
+          ],
+          "url": "https://doi.org/10.5038/2640-6489.11.2.1367",
+          "doi": "10.5038/2640-6489.11.2.1367",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Journal of Global Business Insights",
+          "type": "journal-article",
+          "published_at": "2026-09-01",
+          "metadata_created_at": "2026-12-08",
+          "event_at": "2026-12-08",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.5038/2640-6489.11.2.1367"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-08T03:24:31.949755+00:00",
       "status": "degraded",
@@ -628,86 +824,6 @@
           "change": "new",
           "alternate_ids": [
             "doi:10.65579/31075037.0193"
-          ]
-        }
-      ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-07T03:27:34.857645+00:00",
-      "status": "degraded",
-      "since": "2026-12-04",
-      "scanned_candidates": 362,
-      "prefilter_pass_count": 5,
-      "data_commit": "d2b8266174f15c13303a1c80b8da4cc7e1b41f9c",
-      "new_candidates": [],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-07T01:57:12.271910+00:00",
-      "status": "degraded",
-      "since": "2026-12-04",
-      "scanned_candidates": 352,
-      "prefilter_pass_count": 5,
-      "data_commit": "80a4172cd05e711454bb7364d9ede04ab4210707",
-      "new_candidates": [
-        {
-          "id": "doi:10.24135/33ztst90",
-          "title": "An Evaluation Framework for Supply Chain Resilience Enabled by Industrial Metaverse Affordances",
-          "authors": [
-            "Xiang Huang"
-          ],
-          "url": "https://doi.org/10.24135/33ztst90",
-          "doi": "10.24135/33ztst90",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Rangahau Aranga: AUT Graduate Review",
-          "type": "journal-article",
-          "published_at": "2026-12-07",
-          "metadata_created_at": "2026-12-06",
-          "event_at": "2026-12-06",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.24135/33ztst90"
-          ]
-        },
-        {
-          "id": "doi:10.6007/ijarbss/v16-i12/29392",
-          "title": "Artificial Intelligence and Human Decision-Making in Logistics Management: A Conceptual Framework for Operational Efficiency and Supply Chain Resilience",
-          "authors": [
-            "Nurmunirah Azami",
-            "Muhamad Harif Harun",
-            "Mior Saiful Azwan bin Mior Safian",
-            "Ain Amira Faliyana Binti Rosli",
-            "Nurelya Shafika Mohd Sam",
-            "Irbiana Hanim Binti Tahir"
-          ],
-          "url": "https://doi.org/10.6007/ijarbss/v16-i12/29392",
-          "doi": "10.6007/ijarbss/v16-i12/29392",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "International Journal of Academic Research in Business and Social Sciences",
-          "type": "journal-article",
-          "published_at": "2026-12-03",
-          "metadata_created_at": "2026-12-05",
-          "event_at": "2026-12-05",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.6007/ijarbss/v16-i12/29392"
           ]
         }
       ],

@@ -1,6 +1,6 @@
-# Academic Research Radar — 2026-12-09T06:43:51.952818+00:00
+# Academic Research Radar — 2026-12-10T00:53:21.617212+00:00
 
-**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 6
+**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 4
 
 This is metadata triage, not a verified reading or recommendation.
 
@@ -24,17 +24,8 @@ This is metadata triage, not a verified reading or recommendation.
 
 ### 本次首次观察到的中文文献（不等于今日发表）
 
-- [美国对华加征关税、融资约束与企业研发投入](https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/e2651b7c86c6a8efe661211a1af336a1) — 国际贸易问题 2026-11; 首次观察 2026-12-09; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [友岸外包与企业创新:模仿创新还是自主创新](https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/702a7f306ad7650dfe8e21f2076b5aee) — 国际贸易问题 2026-11; 首次观察 2026-12-09; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [扬帆出海:城市品牌培育与国际技术转出](https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/36d10719ff372845e99051fa972e8a05) — 国际贸易问题 2026-11; 首次观察 2026-12-09; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [区域贸易协定环境规则的溢出效应与出口隐含碳排放](https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/438e45f8cf3defd4898b837b2344ea01) — 国际贸易问题 2026-11; 首次观察 2026-12-09; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [服务业制度型开放对企业“走出去”的影响研究](https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/d2178d4a761ae8a52c9712a0334b6bf1) — 国际贸易问题 2026-11; 首次观察 2026-12-09; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [外资参与标准研制与中国企业专利出海](https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/457a8eebf918ab2fa4b078ea1d5085e8) — 国际贸易问题 2026-11; 首次观察 2026-12-09; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [中国境外经贸合作区与东道国城市空间结构——基于非洲的实践](https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/07ba9d4f185bed41eb7b0da799d0c855) — 国际贸易问题 2026-11; 首次观察 2026-12-09; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [贸易保护冲击如何影响外资企业进入——基于美国对华加征关税的经验证据](https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/5e8ee824b8df8f4fad747b5c507b1277) — 国际贸易问题 2026-11; 首次观察 2026-12-09; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [从直接依赖到间接挂钩：关税冲击下的中美贸易关系演变](https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/54b16efcf6f5a7c06afdceacc9aa4131) — 国际贸易问题 2026-11; 首次观察 2026-12-09; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [《国际贸易问题》2026年选题参考](https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper/ea27754a8867397c3c8e1346a9753017) — 国际贸易问题 2026-11; 首次观察 2026-12-09; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
+本次无新增中文候选；不等于无新论文。目录、混合期次、索引倒退或网络失败均需独立补查。
 
 ## New or revised candidates
 
-- [Supplier Geographical Dispersion and Multi-source Procurement under Different Emergency Scenarios Supply Chain Resilience-Based on Common Risk Exposure and Interruption Correlation](https://doi.org/10.54254/2754-1169/2026.39842) — P1, prefilter 50, crossref_registration 2026-12-08, new
+No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.

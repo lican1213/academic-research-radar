@@ -2459,7 +2459,7 @@
     "title_norm": "reconstructingsemiconductorsupplychainresilienceundergeopoliticalrisksshockscenariosstrategychoicesandcomparativeeffectiveness",
     "version": "",
     "doi": "10.54254/2754-1169/2026.39773",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "emitted": true,
     "author_keys": [
       "wenboliu"
@@ -2470,7 +2470,7 @@
     "title_norm": "reconstructingsemiconductorsupplychainresilienceundergeopoliticalrisksshockscenariosstrategychoicesandcomparativeeffectiveness",
     "version": "",
     "doi": "10.54254/2754-1169/2026.39773",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "emitted": true,
     "author_keys": [
       "wenboliu"
@@ -2481,7 +2481,7 @@
     "title_norm": "marketorientationandstrategicperformanceinglobalfirmsasequentialmediationmodelofinnovationandsupplychainresilience",
     "version": "",
     "doi": "10.5038/2640-6489.11.2.1367",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "emitted": true,
     "author_keys": [
       "meisamkarami"
@@ -2492,7 +2492,7 @@
     "title_norm": "marketorientationandstrategicperformanceinglobalfirmsasequentialmediationmodelofinnovationandsupplychainresilience",
     "version": "",
     "doi": "10.5038/2640-6489.11.2.1367",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "emitted": true,
     "author_keys": [
       "meisamkarami"
@@ -2519,5 +2519,89 @@
     "author_keys": [
       "yikunliu"
     ]
+  },
+  "doi:10.25236/ajbm.2026.081013": {
+    "fingerprint": "fc28f45d337098e0b062",
+    "title_norm": "crossborderdataregulationandcorporatesupplychainresilienceaninverteduexplanation",
+    "version": "",
+    "doi": "10.25236/ajbm.2026.081013",
+    "last_seen": "2026-12-11",
+    "emitted": true,
+    "author_keys": []
+  },
+  "title:crossborderdataregulationandcorporatesupplychainresilienceaninverteduexplanation": {
+    "fingerprint": "fc28f45d337098e0b062",
+    "title_norm": "crossborderdataregulationandcorporatesupplychainresilienceaninverteduexplanation",
+    "version": "",
+    "doi": "10.25236/ajbm.2026.081013",
+    "last_seen": "2026-12-11",
+    "emitted": true,
+    "author_keys": []
+  },
+  "doi:10.47260/amae/1714": {
+    "fingerprint": "14ac0f71efe33488ef34",
+    "title_norm": "theimpactofoverseaswarehousedeploymentonexportsupplychainresilienceincrossborderecommerce",
+    "version": "",
+    "doi": "10.47260/amae/1714",
+    "last_seen": "2026-12-11",
+    "emitted": true,
+    "author_keys": [
+      "xiaoyongqiao"
+    ]
+  },
+  "title:theimpactofoverseaswarehousedeploymentonexportsupplychainresilienceincrossborderecommerce": {
+    "fingerprint": "14ac0f71efe33488ef34",
+    "title_norm": "theimpactofoverseaswarehousedeploymentonexportsupplychainresilienceincrossborderecommerce",
+    "version": "",
+    "doi": "10.47260/amae/1714",
+    "last_seen": "2026-12-11",
+    "emitted": true,
+    "author_keys": [
+      "xiaoyongqiao"
+    ]
+  },
+  "doi:10.1016/j.sftr.2026.102353": {
+    "fingerprint": "3ee09afb8e455984a12d",
+    "title_norm": "greencapitalinafracturingworlddoesesgfocusedforeigndirectinvestmentmitigatesupplychainreshoring",
+    "version": "",
+    "doi": "10.1016/j.sftr.2026.102353",
+    "last_seen": "2026-12-11",
+    "emitted": true,
+    "author_keys": [
+      "dinhbaoho",
+      "ngohanggiangnguyen",
+      "vuhiephoang"
+    ]
+  },
+  "title:greencapitalinafracturingworlddoesesgfocusedforeigndirectinvestmentmitigatesupplychainreshoring": {
+    "fingerprint": "3ee09afb8e455984a12d",
+    "title_norm": "greencapitalinafracturingworlddoesesgfocusedforeigndirectinvestmentmitigatesupplychainreshoring",
+    "version": "",
+    "doi": "10.1016/j.sftr.2026.102353",
+    "last_seen": "2026-12-11",
+    "emitted": true,
+    "author_keys": [
+      "dinhbaoho",
+      "ngohanggiangnguyen",
+      "vuhiephoang"
+    ]
+  },
+  "doi:10.1787/08a62198-en": {
+    "fingerprint": "90807949d5e4bdd68071",
+    "title_norm": "measuringandunderstandingglobalvaluechainsandforeigndirectinvestmentinregions",
+    "version": "",
+    "doi": "10.1787/08a62198-en",
+    "last_seen": "2026-12-11",
+    "emitted": true,
+    "author_keys": []
+  },
+  "title:measuringandunderstandingglobalvaluechainsandforeigndirectinvestmentinregions": {
+    "fingerprint": "90807949d5e4bdd68071",
+    "title_norm": "measuringandunderstandingglobalvaluechainsandforeigndirectinvestmentinregions",
+    "version": "",
+    "doi": "10.1787/08a62198-en",
+    "last_seen": "2026-12-11",
+    "emitted": true,
+    "author_keys": []
   }
 }

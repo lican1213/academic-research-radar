@@ -1,24 +1,234 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-10T00:55:17.999632+00:00",
-  "window_start": "2026-12-08T00:55:17.999632+00:00",
-  "run_id": "48443665492",
-  "head_sha": "91ff584dfcca5d721f41cdbbbbc8853eee33d2d0",
+  "built_at": "2026-12-11T03:25:38.241420+00:00",
+  "window_start": "2026-12-09T03:25:38.241420+00:00",
+  "run_id": "48705456360",
+  "head_sha": "c4355089770e8897953c45e244008c60eb92e21d",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-10T00:53:21Z",
-  "latest_blob_sha": "f2a3853c11c88bbf8b4820d2031bfc7f35055987",
+  "scan_started_at": "2026-12-11T03:23:50Z",
+  "latest_blob_sha": "f6ac3a8504339928a3fb3babd4cdc61389ec26df",
   "current": {
-    "generated_at": "2026-12-10T00:53:21.617212+00:00",
+    "generated_at": "2026-12-11T03:23:50.997159+00:00",
     "status": "degraded",
-    "since": "2026-12-07",
-    "scanned_candidates": 383,
-    "prefilter_pass_count": 4,
+    "since": "2026-12-08",
+    "scanned_candidates": 385,
+    "prefilter_pass_count": 6,
     "data_commit": null,
-    "new_candidates": [],
-    "chinese_new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "doi:10.25236/ajbm.2026.081013",
+        "title": "Cross-Border Data Regulation and Corporate Supply Chain Resilience: An Inverted-U Explanation",
+        "authors": [],
+        "url": "https://doi.org/10.25236/ajbm.2026.081013",
+        "doi": "10.25236/ajbm.2026.081013",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Academic Journal of Business &amp; Management",
+        "type": "journal-article",
+        "published_at": "2026-01-01",
+        "metadata_created_at": "2026-12-10",
+        "event_at": "2026-12-10",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.25236/ajbm.2026.081013"
+        ]
+      },
+      {
+        "id": "doi:10.47260/amae/1714",
+        "title": "The Impact of Overseas Warehouse Deployment on Export Supply Chain Resilience in Cross-Border E-Commerce",
+        "authors": [
+          "Xiaoyong Qiao"
+        ],
+        "url": "https://doi.org/10.47260/amae/1714",
+        "doi": "10.47260/amae/1714",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Advances in Management and Applied Economics",
+        "type": "journal-article",
+        "published_at": "2026-12-11",
+        "metadata_created_at": "2026-12-10",
+        "event_at": "2026-12-10",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.47260/amae/1714"
+        ]
+      },
+      {
+        "id": "doi:10.1016/j.sftr.2026.102353",
+        "title": "Green capital in a fracturing world: Does ESG-focused foreign direct investment mitigate supply chain reshoring?",
+        "authors": [
+          "Dinh Bao Ho",
+          "Vu Hiep Hoang",
+          "Ngo Hang Giang Nguyen"
+        ],
+        "url": "https://doi.org/10.1016/j.sftr.2026.102353",
+        "doi": "10.1016/j.sftr.2026.102353",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Sustainable Futures",
+        "type": "journal-article",
+        "published_at": "2026-12-01",
+        "metadata_created_at": "2026-12-10",
+        "event_at": "2026-12-10",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1A",
+        "prefilter_score": 40,
+        "change": "new"
+      },
+      {
+        "id": "doi:10.1787/08a62198-en",
+        "title": "Measuring and Understanding Global Value Chains and Foreign Direct Investment in Regions",
+        "authors": [],
+        "url": "https://doi.org/10.1787/08a62198-en",
+        "doi": "10.1787/08a62198-en",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "OECD Regional Development Studies",
+        "type": "book",
+        "published_at": "2026-12-15",
+        "metadata_created_at": "2026-12-11",
+        "event_at": "2026-12-11",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1A",
+        "prefilter_score": 40,
+        "change": "new"
+      }
+    ],
+    "chinese_new_candidates": [
+      {
+        "id": "journal:world_economy:13cd169320f7c57b",
+        "title": "新型举国体制：标识性概念的学理化阐释",
+        "authors": null,
+        "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/3",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-11",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy:9281ac5a312dccdf",
+        "title": "涉税信息共享、跨境投资监管与企业对外直接投资",
+        "authors": null,
+        "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/21",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-11",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy:3e3c5b624826c426",
+        "title": "出口退税制度创新的双刃剑效应：来自跨境电商的证据",
+        "authors": null,
+        "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/60",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-11",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy:7e54a27d5e68e38c",
+        "title": "正确政绩观引领、绩效考核体制转型与生物多样性保护",
+        "authors": null,
+        "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/97",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-11",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy:3869615568298dbe",
+        "title": "从溢出到突破：数字知识流动与企业创新边界",
+        "authors": null,
+        "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/134",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-11",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy:dece872aa08c4bd6",
+        "title": "科技成果赋权改革何以推动高校科技成果转化",
+        "authors": null,
+        "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/170",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-11",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy:06fc255f7c7631e5",
+        "title": "线上流量冲击、要素配置与文旅产业福利效应",
+        "authors": null,
+        "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/195",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-11",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      }
+    ],
     "chinese_historical_backfill_leads": []
   },
   "source_status": {
@@ -26,14 +236,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 476,
+      "records": 475,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 30,
+      "records": 32,
       "errors": []
     },
     "chinese_journals": {
@@ -76,20 +286,20 @@
       },
       "rss": {
         "status": "stale",
-        "article_count": 18,
+        "article_count": 20,
         "reason": "feed events missing/old or issue behind known TOC",
         "url": "https://apps.wanfangdata.com.cn/perios/rss/jjyj",
         "source": "wanfang_rss",
-        "latest_event": "2026-05-19",
-        "latest_issue": "2026-05",
+        "latest_event": "2026-09-19",
+        "latest_issue": "2026-09",
         "attempts": [
           {
             "source": "wanfang_rss",
             "url": "https://apps.wanfangdata.com.cn/perios/rss/jjyj",
             "status": "stale",
-            "article_count": 18,
-            "latest_event": "2026-05-19",
-            "latest_issue": "2026-05",
+            "article_count": 20,
+            "latest_event": "2026-09-19",
+            "latest_issue": "2026-09",
             "reason": "feed events missing/old or issue behind known TOC"
           },
           {
@@ -121,20 +331,20 @@
       },
       "rss": {
         "status": "stale",
-        "article_count": 18,
+        "article_count": 20,
         "reason": "feed events missing/old or issue behind known TOC",
         "url": "https://apps.wanfangdata.com.cn/perios/rss/zggyjj",
         "source": "wanfang_rss",
-        "latest_event": "2026-05-29",
-        "latest_issue": "2026-05",
+        "latest_event": "2026-09-29",
+        "latest_issue": "2026-09",
         "attempts": [
           {
             "source": "wanfang_rss",
             "url": "https://apps.wanfangdata.com.cn/perios/rss/zggyjj",
             "status": "stale",
-            "article_count": 18,
-            "latest_event": "2026-05-29",
-            "latest_issue": "2026-05",
+            "article_count": 20,
+            "latest_event": "2026-09-29",
+            "latest_issue": "2026-09",
             "reason": "feed events missing/old or issue behind known TOC"
           },
           {
@@ -205,7 +415,7 @@
     },
     {
       "journal": "世界经济",
-      "issue": "2026-11",
+      "issue": "2026-12",
       "last_known_issue": "2026-11",
       "status": "ok",
       "coverage_kind": "issue_bound_links",
@@ -267,20 +477,20 @@
       },
       "rss": {
         "status": "stale",
-        "article_count": 18,
+        "article_count": 20,
         "reason": "feed events missing/old or issue behind known TOC",
         "url": "https://apps.wanfangdata.com.cn/perios/rss/sljjjsjjyj",
         "source": "wanfang_rss",
-        "latest_event": "2026-06-14",
-        "latest_issue": "2026-06",
+        "latest_event": "2026-10-14",
+        "latest_issue": "2026-10",
         "attempts": [
           {
             "source": "wanfang_rss",
             "url": "https://apps.wanfangdata.com.cn/perios/rss/sljjjsjjyj",
             "status": "stale",
-            "article_count": 18,
-            "latest_event": "2026-06-14",
-            "latest_issue": "2026-06",
+            "article_count": 20,
+            "latest_event": "2026-10-14",
+            "latest_issue": "2026-10",
             "reason": "feed events missing/old or issue behind known TOC"
           },
           {
@@ -453,14 +663,6 @@
   ],
   "prefilter_diagnostics": [
     {
-      "title": "FinTech and Enterprise Breakthrough Innovation: The Contributory Role of Patient Capital",
-      "project": "P0",
-      "score": 45,
-      "source": "crossref",
-      "event_at": "2026-12-07",
-      "url": "https://doi.org/10.1080/1540496x.2026.2763763"
-    },
-    {
       "title": "Reconstructing Semiconductor Supply Chain Resilience under Geopolitical Risks: Shock Scenarios, Strategy Choices, and Comparative Effectiveness",
       "project": "P1",
       "score": 87,
@@ -469,12 +671,12 @@
       "url": "https://doi.org/10.54254/2754-1169/2026.39773"
     },
     {
-      "title": "Enhancing Supply Chain Resilience in the United Arab Emirates: Strategies for Managing Risks and Ensuring Business Continuity",
+      "title": "Cross-Border Data Regulation and Corporate Supply Chain Resilience: An Inverted-U Explanation",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-07",
-      "url": "https://doi.org/10.65579/31075037.0193"
+      "event_at": "2026-12-10",
+      "url": "https://doi.org/10.25236/ajbm.2026.081013"
     },
     {
       "title": "Market orientation and strategic performance in global firms: A sequential mediation model of innovation and supply chain resilience",
@@ -483,11 +685,30 @@
       "source": "crossref",
       "event_at": "2026-12-08",
       "url": "https://doi.org/10.5038/2640-6489.11.2.1367"
+    },
+    {
+      "title": "The Impact of Overseas Warehouse Deployment on Export Supply Chain Resilience in Cross-Border E-Commerce",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-10",
+      "url": "https://doi.org/10.47260/amae/1714"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-10T00:53:21.617212+00:00",
+      "status": "degraded",
+      "since": "2026-12-07",
+      "scanned_candidates": 383,
+      "prefilter_pass_count": 4,
+      "data_commit": "c4355089770e8897953c45e244008c60eb92e21d",
+      "new_candidates": [],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-09T06:43:51.952818+00:00",
       "status": "degraded",
@@ -682,81 +903,6 @@
           "url_scope": "article_detail"
         }
       ],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-08T21:56:00.882263+00:00",
-      "status": "degraded",
-      "since": "2026-12-05",
-      "scanned_candidates": 380,
-      "prefilter_pass_count": 6,
-      "data_commit": "845cd089cfb0c70c809b90681b01124db6bc18bb",
-      "new_candidates": [
-        {
-          "id": "doi:10.54254/2754-1169/2026.39773",
-          "title": "Reconstructing Semiconductor Supply Chain Resilience under Geopolitical Risks: Shock Scenarios, Strategy Choices, and Comparative Effectiveness",
-          "authors": [
-            "Wenbo Liu"
-          ],
-          "url": "https://doi.org/10.54254/2754-1169/2026.39773",
-          "doi": "10.54254/2754-1169/2026.39773",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Advances in Economics, Management and Political Sciences",
-          "type": "journal-article",
-          "published_at": "2026-12-08",
-          "metadata_created_at": "2026-12-08",
-          "event_at": "2026-12-08",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 87,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.54254/2754-1169/2026.39773"
-          ]
-        },
-        {
-          "id": "doi:10.5038/2640-6489.11.2.1367",
-          "title": "Market orientation and strategic performance in global firms: A sequential mediation model of innovation and supply chain resilience",
-          "authors": [
-            "Meisam Karami"
-          ],
-          "url": "https://doi.org/10.5038/2640-6489.11.2.1367",
-          "doi": "10.5038/2640-6489.11.2.1367",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Journal of Global Business Insights",
-          "type": "journal-article",
-          "published_at": "2026-09-01",
-          "metadata_created_at": "2026-12-08",
-          "event_at": "2026-12-08",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.5038/2640-6489.11.2.1367"
-          ]
-        }
-      ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-08T03:24:31.949755+00:00",
-      "status": "degraded",
-      "since": "2026-12-05",
-      "scanned_candidates": 359,
-      "prefilter_pass_count": 6,
-      "data_commit": "5eee480471d70f7d6cff50ad4f461fbcd6140230",
-      "new_candidates": [],
-      "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }
   ],

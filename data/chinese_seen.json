@@ -59,9 +59,9 @@
       "自动化发展如何影响收入分配水平扩张和垂直进步的技术分解"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_success_at": "2026-12-11T03:23:50.997159+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_issue_observed_at": "2026-12-11T03:23:50.997159+00:00",
     "last_article_issue": "2026-10"
   },
   "china_industrial": {
@@ -114,9 +114,9 @@
       "隐私监管与数字经济核心企业经营绩效基于个人信息保护法实施的经验证据"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_success_at": "2026-12-11T03:23:50.997159+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_issue_observed_at": "2026-12-11T03:23:50.997159+00:00",
     "last_article_issue": "2026-09"
   },
   "management_world": {
@@ -201,11 +201,11 @@
     "baselined": true,
     "last_success_at": "2026-11-30T03:25:39.313491+00:00",
     "rss_baselined": true,
-    "last_issue_observed_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_issue_observed_at": "2026-12-11T03:23:50.997159+00:00",
     "last_article_issue": "2026-11"
   },
   "world_economy": {
-    "issue": "2026-11",
+    "issue": "2026-12",
     "articles": [
       "url:sjjj.magtech.com.cn/CN/Y2026/V49/I11/121",
       "url:sjjj.magtech.com.cn/CN/Y2026/V49/I11/161",
@@ -214,11 +214,20 @@
       "url:sjjj.magtech.com.cn/CN/Y2026/V49/I11/3",
       "url:sjjj.magtech.com.cn/CN/Y2026/V49/I11/45",
       "url:sjjj.magtech.com.cn/CN/Y2026/V49/I11/81",
+      "url:sjjj.magtech.com.cn/CN/Y2026/V49/I12/134",
+      "url:sjjj.magtech.com.cn/CN/Y2026/V49/I12/170",
+      "url:sjjj.magtech.com.cn/CN/Y2026/V49/I12/195",
+      "url:sjjj.magtech.com.cn/CN/Y2026/V49/I12/21",
+      "url:sjjj.magtech.com.cn/CN/Y2026/V49/I12/3",
+      "url:sjjj.magtech.com.cn/CN/Y2026/V49/I12/60",
+      "url:sjjj.magtech.com.cn/CN/Y2026/V49/I12/97",
       "中国国际进口博览会的溢出效应研究",
       "产业链政策与地方现代化产业体系建设基于链长制的研究",
       "人工智能专利首发竞赛中的逆境突破失败何以激励创新",
+      "从溢出到突破数字知识流动与企业创新边界",
       "以购促转政府数智采购与企业数智化转型",
       "出口管制技术脱钩与人才培养来自中国高考的证据",
+      "出口退税制度创新的双刃剑效应来自跨境电商的证据",
       "出行市场准入与消费性服务业扩张",
       "劳动司法保障与民营企业高质量创新",
       "历史文化创造性转化产业转型升级与乡村绿色发展",
@@ -226,13 +235,18 @@
       "投资于运动青少年体育锻炼与成年劳动力市场表现",
       "政企协同与绿色创新链长制的硬约束与强牵引",
       "政府采购能否促进专精特新中小企业强链塑链",
-      "研发税收激励与企业数字资本深化"
+      "新型举国体制标识性概念的学理化阐释",
+      "正确政绩观引领绩效考核体制转型与生物多样性保护",
+      "涉税信息共享跨境投资监管与企业对外直接投资",
+      "研发税收激励与企业数字资本深化",
+      "科技成果赋权改革何以推动高校科技成果转化",
+      "线上流量冲击要素配置与文旅产业福利效应"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_success_at": "2026-12-11T03:23:50.997159+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-10T00:53:21.617212+00:00",
-    "last_article_issue": "2026-11"
+    "last_issue_observed_at": "2026-12-11T03:23:50.997159+00:00",
+    "last_article_issue": "2026-12"
   },
   "finance_economics": {
     "issue": "2026-10",
@@ -320,9 +334,9 @@
       "预期信用损失模型与企业创新来自新金融工具准则实施的证据"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_success_at": "2026-12-11T03:23:50.997159+00:00",
     "rss_baselined": true,
-    "last_issue_observed_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_issue_observed_at": "2026-12-11T03:23:50.997159+00:00",
     "last_article_issue": "2026-10"
   },
   "quant_economics": {
@@ -401,9 +415,9 @@
       "需求结构升级创新动能转换与中国经济增长"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_success_at": "2026-12-11T03:23:50.997159+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_issue_observed_at": "2026-12-11T03:23:50.997159+00:00",
     "last_article_issue": "2026-11"
   },
   "financial_research": {
@@ -433,9 +447,9 @@
       "银行资产负债结构放贷能力与货币政策传导效果基于政府债券增持的视角"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_success_at": "2026-12-11T03:23:50.997159+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_issue_observed_at": "2026-12-11T03:23:50.997159+00:00",
     "last_article_issue": "2026-10"
   },
   "international_trade": {
@@ -507,9 +521,9 @@
       "连接广度与通行深度贸易协定网络中心度对全球价值链参与韧性的影响"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_success_at": "2026-12-11T03:23:50.997159+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_issue_observed_at": "2026-12-11T03:23:50.997159+00:00",
     "last_article_issue": "2026-11"
   },
   "world_economy_studies": {
@@ -576,9 +590,9 @@
       "逆向知识转移与企业出口韧性基于母子公司专利文本语义匹配的经验证据"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_success_at": "2026-12-11T03:23:50.997159+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-10T00:53:21.617212+00:00",
+    "last_issue_observed_at": "2026-12-11T03:23:50.997159+00:00",
     "last_article_issue": "2026-11"
   }
 }

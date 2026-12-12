@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T03:23:50.997159+00:00",
+  "generated_at": "2026-12-12T03:21:24.762501+00:00",
   "status": "degraded",
-  "since": "2026-12-08",
+  "since": "2026-12-09",
   "source_status": {
     "crossref": {
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 475,
+      "records": 472,
       "errors": []
     },
     "arxiv": {
@@ -44,7 +44,7 @@
           "journal": "经济研究",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-          "checked_at": "2026-12-11T03:23:50.997159+00:00",
+          "checked_at": "2026-12-12T03:21:24.762501+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -241,7 +241,7 @@
           "journal": "中国工业经济",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-          "checked_at": "2026-12-11T03:23:50.997159+00:00",
+          "checked_at": "2026-12-12T03:21:24.762501+00:00",
           "status": "ok",
           "issue": "2026-09",
           "issue_date": null,
@@ -410,7 +410,7 @@
           "journal": "管理世界",
           "source_kind": "catalog",
           "url": "https://www.cqvip.com/journal/95499X/95499X",
-          "checked_at": "2026-12-11T03:23:50.997159+00:00",
+          "checked_at": "2026-12-12T03:21:24.762501+00:00",
           "status": "rss_only",
           "issue": "2026-11",
           "issue_date": null,
@@ -468,12 +468,12 @@
           "journal": "世界经济",
           "source_kind": "publisher",
           "url": "https://sjjj.magtech.com.cn/CN/home",
-          "checked_at": "2026-12-11T03:23:50.997159+00:00",
+          "checked_at": "2026-12-12T03:21:24.762501+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": "2026-12-10",
           "article_count": 7,
-          "last_known_issue": "2026-11",
+          "last_known_issue": "2026-12",
           "article_snapshot": [
             {
               "title": "新型举国体制：标识性概念的学理化阐释",
@@ -595,7 +595,7 @@
           "journal": "数量经济技术经济研究",
           "source_kind": "publisher",
           "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-          "checked_at": "2026-12-11T03:23:50.997159+00:00",
+          "checked_at": "2026-12-12T03:21:24.762501+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -746,7 +746,7 @@
           "journal": "财经研究",
           "source_kind": "publisher",
           "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-          "checked_at": "2026-12-11T03:23:50.997159+00:00",
+          "checked_at": "2026-12-12T03:21:24.762501+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -926,7 +926,7 @@
           "journal": "金融研究",
           "source_kind": "publisher",
           "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-          "checked_at": "2026-12-11T03:23:50.997159+00:00",
+          "checked_at": "2026-12-12T03:21:24.762501+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": "2026-10-25",
@@ -1099,7 +1099,7 @@
           "journal": "国际贸易问题",
           "source_kind": "publisher",
           "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-11T03:23:50.997159+00:00",
+          "checked_at": "2026-12-12T03:21:24.762501+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1251,7 +1251,7 @@
           "journal": "世界经济研究",
           "source_kind": "publisher",
           "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-11T03:23:50.997159+00:00",
+          "checked_at": "2026-12-12T03:21:24.762501+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1397,16 +1397,32 @@
       }
     }
   },
-  "scanned_candidates": 385,
-  "prefilter_pass_count": 6,
+  "scanned_candidates": 390,
+  "prefilter_pass_count": 11,
   "prefilter_diagnostics": [
     {
-      "title": "Reconstructing Semiconductor Supply Chain Resilience under Geopolitical Risks: Shock Scenarios, Strategy Choices, and Comparative Effectiveness",
+      "title": "Supply Chain Resilience in the Era of Geopolitical Uncertainty: A Mixed-Methods Investigation of Strategic Responses to Global Disruptions",
       "project": "P1",
-      "score": 87,
+      "score": 60,
       "source": "crossref",
-      "event_at": "2026-12-08",
-      "url": "https://doi.org/10.54254/2754-1169/2026.39773"
+      "event_at": "2026-12-11",
+      "url": "https://doi.org/10.63620/mkjscelo.2026.1027"
+    },
+    {
+      "title": "Accelerated development of high-strength steels with a focus on supply chain resilience and Global Warming Potential",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-11",
+      "url": "https://doi.org/10.1080/26889277.2026.2764444"
+    },
+    {
+      "title": "Artificial Intelligence Enabled SAP S/4HANA Integration and Supply Chain Resilience among Pharmaceutical Industry",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-11",
+      "url": "https://doi.org/10.65521/jah.v4i1s.283"
     },
     {
       "title": "Cross-Border Data Regulation and Corporate Supply Chain Resilience: An Inverted-U Explanation",
@@ -1417,63 +1433,172 @@
       "url": "https://doi.org/10.25236/ajbm.2026.081013"
     },
     {
-      "title": "Market orientation and strategic performance in global firms: A sequential mediation model of innovation and supply chain resilience",
+      "title": "Digital Supply Chain Integration and Its Impact on Supply Chain Resilience and Organisational Performance",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-08",
-      "url": "https://doi.org/10.5038/2640-6489.11.2.1367"
+      "event_at": "2026-12-11",
+      "url": "https://doi.org/10.63544/ijss.v5i6.353"
     },
     {
-      "title": "The Impact of Overseas Warehouse Deployment on Export Supply Chain Resilience in Cross-Border E-Commerce",
+      "title": "Effect of Enterprise Risk Management on Supply Chain Resilience in the Batam Logistics Industry: The Role of Knowledge Management and Technology Adoption",
       "project": "P1",
       "score": 50,
       "source": "crossref",
       "event_at": "2026-12-10",
-      "url": "https://doi.org/10.47260/amae/1714"
+      "url": "https://doi.org/10.47747/ijbme.v7i4.3797"
+    },
+    {
+      "title": "How inter-organizational justice influences supply chain resilience: the moderating role of artificial intelligence capability",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-11",
+      "url": "https://doi.org/10.1108/imds-06-2026-1185"
+    },
+    {
+      "title": "Strategic Agility and Supply Chain Resilience: Building Sustainable Competitive Advantage in an Uncertain Business Environment",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-11",
+      "url": "https://doi.org/10.63544/jbii.v5i12.316"
     }
   ],
   "new_candidates": [
     {
-      "id": "doi:10.25236/ajbm.2026.081013",
-      "title": "Cross-Border Data Regulation and Corporate Supply Chain Resilience: An Inverted-U Explanation",
-      "authors": [],
-      "url": "https://doi.org/10.25236/ajbm.2026.081013",
-      "doi": "10.25236/ajbm.2026.081013",
+      "id": "doi:10.63620/mkjscelo.2026.1027",
+      "title": "Supply Chain Resilience in the Era of Geopolitical Uncertainty: A Mixed-Methods Investigation of Strategic Responses to Global Disruptions",
+      "authors": [
+        "Shankar Subramanian Iyer"
+      ],
+      "url": "https://doi.org/10.63620/mkjscelo.2026.1027",
+      "doi": "10.63620/mkjscelo.2026.1027",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "Academic Journal of Business &amp; Management",
+      "venue": "Journal of Supply Chain Engineering and Logistics Optimization",
       "type": "journal-article",
-      "published_at": "2026-01-01",
-      "metadata_created_at": "2026-12-10",
-      "event_at": "2026-12-10",
+      "published_at": "2026-11-01",
+      "metadata_created_at": "2026-12-11",
+      "event_at": "2026-12-11",
       "event_type": "crossref_registration",
       "version": "",
       "project": "P1",
       "eligible": true,
-      "prefilter_score": 50,
+      "prefilter_score": 60,
       "alternate_ids": [
-        "doi:10.25236/ajbm.2026.081013"
+        "doi:10.63620/mkjscelo.2026.1027"
       ],
       "change": "new"
     },
     {
-      "id": "doi:10.47260/amae/1714",
-      "title": "The Impact of Overseas Warehouse Deployment on Export Supply Chain Resilience in Cross-Border E-Commerce",
+      "id": "doi:10.1080/26889277.2026.2764444",
+      "title": "Accelerated development of high-strength steels with a focus on supply chain resilience and Global Warming Potential",
       "authors": [
-        "Xiaoyong Qiao"
+        "Bernd Schuscha",
+        "Dominik Brandl",
+        "Daniel Scheiber",
+        "Gerald Ressel",
+        "Hans-Peter Gänser",
+        "Werner Ecker"
       ],
-      "url": "https://doi.org/10.47260/amae/1714",
-      "doi": "10.47260/amae/1714",
+      "url": "https://doi.org/10.1080/26889277.2026.2764444",
+      "doi": "10.1080/26889277.2026.2764444",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "Advances in Management and Applied Economics",
+      "venue": "European Journal of Materials",
       "type": "journal-article",
       "published_at": "2026-12-11",
+      "metadata_created_at": "2026-12-11",
+      "event_at": "2026-12-11",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.1080/26889277.2026.2764444"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.65521/jah.v4i1s.283",
+      "title": "Artificial Intelligence Enabled SAP S/4HANA Integration and Supply Chain Resilience among Pharmaceutical Industry",
+      "authors": [
+        "Nirmala Parixit Patel",
+        "Prakash Divakaran"
+      ],
+      "url": "https://doi.org/10.65521/jah.v4i1s.283",
+      "doi": "10.65521/jah.v4i1s.283",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Journal of Arts and Humanities",
+      "type": "journal-article",
+      "published_at": "2026-12-09",
+      "metadata_created_at": "2026-12-11",
+      "event_at": "2026-12-11",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.65521/jah.v4i1s.283"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.63544/ijss.v5i6.353",
+      "title": "Digital Supply Chain Integration and Its Impact on Supply Chain Resilience and Organisational Performance",
+      "authors": [
+        "Danial Bashir",
+        "Junaid Javaid",
+        "Sami Ullah",
+        "Adeena Javaid Javaid"
+      ],
+      "url": "https://doi.org/10.63544/ijss.v5i6.353",
+      "doi": "10.63544/ijss.v5i6.353",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Inverge Journal of Social Sciences",
+      "type": "journal-article",
+      "published_at": "2026-12-09",
+      "metadata_created_at": "2026-12-11",
+      "event_at": "2026-12-11",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.63544/ijss.v5i6.353"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.47747/ijbme.v7i4.3797",
+      "title": "Effect of Enterprise Risk Management on Supply Chain Resilience in the Batam Logistics Industry: The Role of Knowledge Management and Technology Adoption",
+      "authors": [
+        "Putri Damayanti",
+        "Nasar Buntu Laulita"
+      ],
+      "url": "https://doi.org/10.47747/ijbme.v7i4.3797",
+      "doi": "10.47747/ijbme.v7i4.3797",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "International Journal of Business, Management and Economics",
+      "type": "journal-article",
+      "published_at": "2026-11-16",
       "metadata_created_at": "2026-12-10",
       "event_at": "2026-12-10",
       "event_type": "crossref_registration",
@@ -1482,56 +1607,69 @@
       "eligible": true,
       "prefilter_score": 50,
       "alternate_ids": [
-        "doi:10.47260/amae/1714"
+        "doi:10.47747/ijbme.v7i4.3797"
       ],
       "change": "new"
     },
     {
-      "id": "doi:10.1016/j.sftr.2026.102353",
-      "title": "Green capital in a fracturing world: Does ESG-focused foreign direct investment mitigate supply chain reshoring?",
+      "id": "doi:10.1108/imds-06-2026-1185",
+      "title": "How inter-organizational justice influences supply chain resilience: the moderating role of artificial intelligence capability",
       "authors": [
-        "Dinh Bao Ho",
-        "Vu Hiep Hoang",
-        "Ngo Hang Giang Nguyen"
+        "Yuanyuan Zhang",
+        "Xiayu Chen",
+        "Shaobo Wei",
+        "Meng Wang"
       ],
-      "url": "https://doi.org/10.1016/j.sftr.2026.102353",
-      "doi": "10.1016/j.sftr.2026.102353",
+      "url": "https://doi.org/10.1108/imds-06-2026-1185",
+      "doi": "10.1108/imds-06-2026-1185",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "Sustainable Futures",
+      "venue": "Industrial Management &amp; Data Systems",
       "type": "journal-article",
-      "published_at": "2026-12-01",
-      "metadata_created_at": "2026-12-10",
-      "event_at": "2026-12-10",
-      "event_type": "crossref_registration",
-      "version": "",
-      "project": "P1A",
-      "eligible": true,
-      "prefilter_score": 40,
-      "change": "new"
-    },
-    {
-      "id": "doi:10.1787/08a62198-en",
-      "title": "Measuring and Understanding Global Value Chains and Foreign Direct Investment in Regions",
-      "authors": [],
-      "url": "https://doi.org/10.1787/08a62198-en",
-      "doi": "10.1787/08a62198-en",
-      "source": "crossref",
-      "sources": [
-        "crossref"
-      ],
-      "venue": "OECD Regional Development Studies",
-      "type": "book",
       "published_at": "2026-12-15",
       "metadata_created_at": "2026-12-11",
       "event_at": "2026-12-11",
       "event_type": "crossref_registration",
       "version": "",
-      "project": "P1A",
+      "project": "P1",
       "eligible": true,
-      "prefilter_score": 40,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.1108/imds-06-2026-1185"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.63544/jbii.v5i12.316",
+      "title": "Strategic Agility and Supply Chain Resilience: Building Sustainable Competitive Advantage in an Uncertain Business Environment",
+      "authors": [
+        "Muhammad Muzamil Safdar",
+        "Adeel Shahzad",
+        "Rubab Gul",
+        "Amjid Khan",
+        "Muhammad Arslan"
+      ],
+      "url": "https://doi.org/10.63544/jbii.v5i12.316",
+      "doi": "10.63544/jbii.v5i12.316",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Journal of Business Insight and Innovation",
+      "type": "journal-article",
+      "published_at": "2026-12-06",
+      "metadata_created_at": "2026-12-11",
+      "event_at": "2026-12-11",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.63544/jbii.v5i12.316"
+      ],
       "change": "new"
     }
   ],
@@ -1541,7 +1679,7 @@
       "journal": "经济研究",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-      "checked_at": "2026-12-11T03:23:50.997159+00:00",
+      "checked_at": "2026-12-12T03:21:24.762501+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -1738,7 +1876,7 @@
       "journal": "中国工业经济",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-      "checked_at": "2026-12-11T03:23:50.997159+00:00",
+      "checked_at": "2026-12-12T03:21:24.762501+00:00",
       "status": "ok",
       "issue": "2026-09",
       "issue_date": null,
@@ -1907,7 +2045,7 @@
       "journal": "管理世界",
       "source_kind": "catalog",
       "url": "https://www.cqvip.com/journal/95499X/95499X",
-      "checked_at": "2026-12-11T03:23:50.997159+00:00",
+      "checked_at": "2026-12-12T03:21:24.762501+00:00",
       "status": "rss_only",
       "issue": "2026-11",
       "issue_date": null,
@@ -1965,12 +2103,12 @@
       "journal": "世界经济",
       "source_kind": "publisher",
       "url": "https://sjjj.magtech.com.cn/CN/home",
-      "checked_at": "2026-12-11T03:23:50.997159+00:00",
+      "checked_at": "2026-12-12T03:21:24.762501+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": "2026-12-10",
       "article_count": 7,
-      "last_known_issue": "2026-11",
+      "last_known_issue": "2026-12",
       "article_snapshot": [
         {
           "title": "新型举国体制：标识性概念的学理化阐释",
@@ -2092,7 +2230,7 @@
       "journal": "数量经济技术经济研究",
       "source_kind": "publisher",
       "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-      "checked_at": "2026-12-11T03:23:50.997159+00:00",
+      "checked_at": "2026-12-12T03:21:24.762501+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2243,7 +2381,7 @@
       "journal": "财经研究",
       "source_kind": "publisher",
       "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-      "checked_at": "2026-12-11T03:23:50.997159+00:00",
+      "checked_at": "2026-12-12T03:21:24.762501+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -2423,7 +2561,7 @@
       "journal": "金融研究",
       "source_kind": "publisher",
       "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-      "checked_at": "2026-12-11T03:23:50.997159+00:00",
+      "checked_at": "2026-12-12T03:21:24.762501+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": "2026-10-25",
@@ -2596,7 +2734,7 @@
       "journal": "国际贸易问题",
       "source_kind": "publisher",
       "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-11T03:23:50.997159+00:00",
+      "checked_at": "2026-12-12T03:21:24.762501+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2748,7 +2886,7 @@
       "journal": "世界经济研究",
       "source_kind": "publisher",
       "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-11T03:23:50.997159+00:00",
+      "checked_at": "2026-12-12T03:21:24.762501+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2885,147 +3023,6 @@
       }
     }
   },
-  "chinese_new_candidates": [
-    {
-      "id": "journal:world_economy:13cd169320f7c57b",
-      "title": "新型举国体制：标识性概念的学理化阐释",
-      "authors": null,
-      "pages": null,
-      "url_scope": "article_detail",
-      "journal": "世界经济",
-      "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/3",
-      "source": "chinese_journal_toc",
-      "source_kind": "publisher",
-      "issue": "2026-12",
-      "issue_date": "2026-12-10",
-      "published_at": null,
-      "toc_online_at": null,
-      "doi": null,
-      "first_observed_at": "2026-12-11",
-      "event_type": "first_seen_in_toc",
-      "date_verified": false,
-      "note": "TOC online date may differ from article detail publication date; verify both."
-    },
-    {
-      "id": "journal:world_economy:9281ac5a312dccdf",
-      "title": "涉税信息共享、跨境投资监管与企业对外直接投资",
-      "authors": null,
-      "pages": null,
-      "url_scope": "article_detail",
-      "journal": "世界经济",
-      "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/21",
-      "source": "chinese_journal_toc",
-      "source_kind": "publisher",
-      "issue": "2026-12",
-      "issue_date": "2026-12-10",
-      "published_at": null,
-      "toc_online_at": null,
-      "doi": null,
-      "first_observed_at": "2026-12-11",
-      "event_type": "first_seen_in_toc",
-      "date_verified": false,
-      "note": "TOC online date may differ from article detail publication date; verify both."
-    },
-    {
-      "id": "journal:world_economy:3e3c5b624826c426",
-      "title": "出口退税制度创新的双刃剑效应：来自跨境电商的证据",
-      "authors": null,
-      "pages": null,
-      "url_scope": "article_detail",
-      "journal": "世界经济",
-      "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/60",
-      "source": "chinese_journal_toc",
-      "source_kind": "publisher",
-      "issue": "2026-12",
-      "issue_date": "2026-12-10",
-      "published_at": null,
-      "toc_online_at": null,
-      "doi": null,
-      "first_observed_at": "2026-12-11",
-      "event_type": "first_seen_in_toc",
-      "date_verified": false,
-      "note": "TOC online date may differ from article detail publication date; verify both."
-    },
-    {
-      "id": "journal:world_economy:7e54a27d5e68e38c",
-      "title": "正确政绩观引领、绩效考核体制转型与生物多样性保护",
-      "authors": null,
-      "pages": null,
-      "url_scope": "article_detail",
-      "journal": "世界经济",
-      "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/97",
-      "source": "chinese_journal_toc",
-      "source_kind": "publisher",
-      "issue": "2026-12",
-      "issue_date": "2026-12-10",
-      "published_at": null,
-      "toc_online_at": null,
-      "doi": null,
-      "first_observed_at": "2026-12-11",
-      "event_type": "first_seen_in_toc",
-      "date_verified": false,
-      "note": "TOC online date may differ from article detail publication date; verify both."
-    },
-    {
-      "id": "journal:world_economy:3869615568298dbe",
-      "title": "从溢出到突破：数字知识流动与企业创新边界",
-      "authors": null,
-      "pages": null,
-      "url_scope": "article_detail",
-      "journal": "世界经济",
-      "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/134",
-      "source": "chinese_journal_toc",
-      "source_kind": "publisher",
-      "issue": "2026-12",
-      "issue_date": "2026-12-10",
-      "published_at": null,
-      "toc_online_at": null,
-      "doi": null,
-      "first_observed_at": "2026-12-11",
-      "event_type": "first_seen_in_toc",
-      "date_verified": false,
-      "note": "TOC online date may differ from article detail publication date; verify both."
-    },
-    {
-      "id": "journal:world_economy:dece872aa08c4bd6",
-      "title": "科技成果赋权改革何以推动高校科技成果转化",
-      "authors": null,
-      "pages": null,
-      "url_scope": "article_detail",
-      "journal": "世界经济",
-      "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/170",
-      "source": "chinese_journal_toc",
-      "source_kind": "publisher",
-      "issue": "2026-12",
-      "issue_date": "2026-12-10",
-      "published_at": null,
-      "toc_online_at": null,
-      "doi": null,
-      "first_observed_at": "2026-12-11",
-      "event_type": "first_seen_in_toc",
-      "date_verified": false,
-      "note": "TOC online date may differ from article detail publication date; verify both."
-    },
-    {
-      "id": "journal:world_economy:06fc255f7c7631e5",
-      "title": "线上流量冲击、要素配置与文旅产业福利效应",
-      "authors": null,
-      "pages": null,
-      "url_scope": "article_detail",
-      "journal": "世界经济",
-      "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/195",
-      "source": "chinese_journal_toc",
-      "source_kind": "publisher",
-      "issue": "2026-12",
-      "issue_date": "2026-12-10",
-      "published_at": null,
-      "toc_online_at": null,
-      "doi": null,
-      "first_observed_at": "2026-12-11",
-      "event_type": "first_seen_in_toc",
-      "date_verified": false,
-      "note": "TOC online date may differ from article detail publication date; verify both."
-    }
-  ],
+  "chinese_new_candidates": [],
   "chinese_historical_backfill_leads": []
 }

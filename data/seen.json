@@ -2525,7 +2525,7 @@
     "title_norm": "crossborderdataregulationandcorporatesupplychainresilienceaninverteduexplanation",
     "version": "",
     "doi": "10.25236/ajbm.2026.081013",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "emitted": true,
     "author_keys": []
   },
@@ -2534,7 +2534,7 @@
     "title_norm": "crossborderdataregulationandcorporatesupplychainresilienceaninverteduexplanation",
     "version": "",
     "doi": "10.25236/ajbm.2026.081013",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "emitted": true,
     "author_keys": []
   },
@@ -2543,7 +2543,7 @@
     "title_norm": "theimpactofoverseaswarehousedeploymentonexportsupplychainresilienceincrossborderecommerce",
     "version": "",
     "doi": "10.47260/amae/1714",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "emitted": true,
     "author_keys": [
       "xiaoyongqiao"
@@ -2554,7 +2554,7 @@
     "title_norm": "theimpactofoverseaswarehousedeploymentonexportsupplychainresilienceincrossborderecommerce",
     "version": "",
     "doi": "10.47260/amae/1714",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "emitted": true,
     "author_keys": [
       "xiaoyongqiao"
@@ -2565,7 +2565,7 @@
     "title_norm": "greencapitalinafracturingworlddoesesgfocusedforeigndirectinvestmentmitigatesupplychainreshoring",
     "version": "",
     "doi": "10.1016/j.sftr.2026.102353",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "emitted": true,
     "author_keys": [
       "dinhbaoho",
@@ -2578,7 +2578,7 @@
     "title_norm": "greencapitalinafracturingworlddoesesgfocusedforeigndirectinvestmentmitigatesupplychainreshoring",
     "version": "",
     "doi": "10.1016/j.sftr.2026.102353",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "emitted": true,
     "author_keys": [
       "dinhbaoho",
@@ -2591,7 +2591,7 @@
     "title_norm": "measuringandunderstandingglobalvaluechainsandforeigndirectinvestmentinregions",
     "version": "",
     "doi": "10.1787/08a62198-en",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "emitted": true,
     "author_keys": []
   },
@@ -2600,8 +2600,196 @@
     "title_norm": "measuringandunderstandingglobalvaluechainsandforeigndirectinvestmentinregions",
     "version": "",
     "doi": "10.1787/08a62198-en",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "emitted": true,
     "author_keys": []
+  },
+  "doi:10.63620/mkjscelo.2026.1027": {
+    "fingerprint": "a4a1448bc41b67736ea4",
+    "title_norm": "supplychainresilienceintheeraofgeopoliticaluncertaintyamixedmethodsinvestigationofstrategicresponsestoglobaldisruptions",
+    "version": "",
+    "doi": "10.63620/mkjscelo.2026.1027",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "shankarsubramanianiyer"
+    ]
+  },
+  "title:supplychainresilienceintheeraofgeopoliticaluncertaintyamixedmethodsinvestigationofstrategicresponsestoglobaldisruptions": {
+    "fingerprint": "a4a1448bc41b67736ea4",
+    "title_norm": "supplychainresilienceintheeraofgeopoliticaluncertaintyamixedmethodsinvestigationofstrategicresponsestoglobaldisruptions",
+    "version": "",
+    "doi": "10.63620/mkjscelo.2026.1027",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "shankarsubramanianiyer"
+    ]
+  },
+  "doi:10.1080/26889277.2026.2764444": {
+    "fingerprint": "9b828fc0f1f00f930e9c",
+    "title_norm": "accelerateddevelopmentofhighstrengthsteelswithafocusonsupplychainresilienceandglobalwarmingpotential",
+    "version": "",
+    "doi": "10.1080/26889277.2026.2764444",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "berndschuscha",
+      "danielscheiber",
+      "dominikbrandl",
+      "geraldressel",
+      "hanspetergänser",
+      "wernerecker"
+    ]
+  },
+  "title:accelerateddevelopmentofhighstrengthsteelswithafocusonsupplychainresilienceandglobalwarmingpotential": {
+    "fingerprint": "9b828fc0f1f00f930e9c",
+    "title_norm": "accelerateddevelopmentofhighstrengthsteelswithafocusonsupplychainresilienceandglobalwarmingpotential",
+    "version": "",
+    "doi": "10.1080/26889277.2026.2764444",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "berndschuscha",
+      "danielscheiber",
+      "dominikbrandl",
+      "geraldressel",
+      "hanspetergänser",
+      "wernerecker"
+    ]
+  },
+  "doi:10.65521/jah.v4i1s.283": {
+    "fingerprint": "dfde06fc40dc12ecfd7a",
+    "title_norm": "artificialintelligenceenabledsaps4hanaintegrationandsupplychainresilienceamongpharmaceuticalindustry",
+    "version": "",
+    "doi": "10.65521/jah.v4i1s.283",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "nirmalaparixitpatel",
+      "prakashdivakaran"
+    ]
+  },
+  "title:artificialintelligenceenabledsaps4hanaintegrationandsupplychainresilienceamongpharmaceuticalindustry": {
+    "fingerprint": "dfde06fc40dc12ecfd7a",
+    "title_norm": "artificialintelligenceenabledsaps4hanaintegrationandsupplychainresilienceamongpharmaceuticalindustry",
+    "version": "",
+    "doi": "10.65521/jah.v4i1s.283",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "nirmalaparixitpatel",
+      "prakashdivakaran"
+    ]
+  },
+  "doi:10.63544/ijss.v5i6.353": {
+    "fingerprint": "b6018883266a059cdfb1",
+    "title_norm": "digitalsupplychainintegrationanditsimpactonsupplychainresilienceandorganisationalperformance",
+    "version": "",
+    "doi": "10.63544/ijss.v5i6.353",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "adeenajavaidjavaid",
+      "danialbashir",
+      "junaidjavaid",
+      "samiullah"
+    ]
+  },
+  "title:digitalsupplychainintegrationanditsimpactonsupplychainresilienceandorganisationalperformance": {
+    "fingerprint": "b6018883266a059cdfb1",
+    "title_norm": "digitalsupplychainintegrationanditsimpactonsupplychainresilienceandorganisationalperformance",
+    "version": "",
+    "doi": "10.63544/ijss.v5i6.353",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "adeenajavaidjavaid",
+      "danialbashir",
+      "junaidjavaid",
+      "samiullah"
+    ]
+  },
+  "doi:10.47747/ijbme.v7i4.3797": {
+    "fingerprint": "44b8cbad34d8382167e7",
+    "title_norm": "effectofenterpriseriskmanagementonsupplychainresilienceinthebatamlogisticsindustrytheroleofknowledgemanagementandtechnologyadoption",
+    "version": "",
+    "doi": "10.47747/ijbme.v7i4.3797",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "nasarbuntulaulita",
+      "putridamayanti"
+    ]
+  },
+  "title:effectofenterpriseriskmanagementonsupplychainresilienceinthebatamlogisticsindustrytheroleofknowledgemanagementandtechnologyadoption": {
+    "fingerprint": "44b8cbad34d8382167e7",
+    "title_norm": "effectofenterpriseriskmanagementonsupplychainresilienceinthebatamlogisticsindustrytheroleofknowledgemanagementandtechnologyadoption",
+    "version": "",
+    "doi": "10.47747/ijbme.v7i4.3797",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "nasarbuntulaulita",
+      "putridamayanti"
+    ]
+  },
+  "doi:10.1108/imds-06-2026-1185": {
+    "fingerprint": "34c012e763be7418d64c",
+    "title_norm": "howinterorganizationaljusticeinfluencessupplychainresiliencethemoderatingroleofartificialintelligencecapability",
+    "version": "",
+    "doi": "10.1108/imds-06-2026-1185",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "mengwang",
+      "shaobowei",
+      "xiayuchen",
+      "yuanyuanzhang"
+    ]
+  },
+  "title:howinterorganizationaljusticeinfluencessupplychainresiliencethemoderatingroleofartificialintelligencecapability": {
+    "fingerprint": "34c012e763be7418d64c",
+    "title_norm": "howinterorganizationaljusticeinfluencessupplychainresiliencethemoderatingroleofartificialintelligencecapability",
+    "version": "",
+    "doi": "10.1108/imds-06-2026-1185",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "mengwang",
+      "shaobowei",
+      "xiayuchen",
+      "yuanyuanzhang"
+    ]
+  },
+  "doi:10.63544/jbii.v5i12.316": {
+    "fingerprint": "75777d75f5f091c00b04",
+    "title_norm": "strategicagilityandsupplychainresiliencebuildingsustainablecompetitiveadvantageinanuncertainbusinessenvironment",
+    "version": "",
+    "doi": "10.63544/jbii.v5i12.316",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "adeelshahzad",
+      "amjidkhan",
+      "muhammadarslan",
+      "muhammadmuzamilsafdar",
+      "rubabgul"
+    ]
+  },
+  "title:strategicagilityandsupplychainresiliencebuildingsustainablecompetitiveadvantageinanuncertainbusinessenvironment": {
+    "fingerprint": "75777d75f5f091c00b04",
+    "title_norm": "strategicagilityandsupplychainresiliencebuildingsustainablecompetitiveadvantageinanuncertainbusinessenvironment",
+    "version": "",
+    "doi": "10.63544/jbii.v5i12.316",
+    "last_seen": "2026-12-12",
+    "emitted": true,
+    "author_keys": [
+      "adeelshahzad",
+      "amjidkhan",
+      "muhammadarslan",
+      "muhammadmuzamilsafdar",
+      "rubabgul"
+    ]
   }
 }

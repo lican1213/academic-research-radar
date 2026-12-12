@@ -1,10 +1,10 @@
-# Academic Research Radar — 2026-12-11T03:23:50.997159+00:00
+# Academic Research Radar — 2026-12-12T03:21:24.762501+00:00
 
-**Status:** degraded; **New or changed candidates:** 4; **Metadata prefilter passes:** 6
+**Status:** degraded; **New or changed candidates:** 7; **Metadata prefilter passes:** 11
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 475 records
+- crossref: ok; 16/16 queries; 472 records
 - arxiv: ok; 4/4 queries; 32 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 9/9; optional RSS=degraded; 83 metadata rows
   - Error: 管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok
@@ -24,17 +24,14 @@ This is metadata triage, not a verified reading or recommendation.
 
 ### 本次首次观察到的中文文献（不等于今日发表）
 
-- [新型举国体制：标识性概念的学理化阐释](https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/3) — 世界经济 2026-12; 首次观察 2026-12-11; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [涉税信息共享、跨境投资监管与企业对外直接投资](https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/21) — 世界经济 2026-12; 首次观察 2026-12-11; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [出口退税制度创新的双刃剑效应：来自跨境电商的证据](https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/60) — 世界经济 2026-12; 首次观察 2026-12-11; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [正确政绩观引领、绩效考核体制转型与生物多样性保护](https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/97) — 世界经济 2026-12; 首次观察 2026-12-11; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [从溢出到突破：数字知识流动与企业创新边界](https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/134) — 世界经济 2026-12; 首次观察 2026-12-11; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [科技成果赋权改革何以推动高校科技成果转化](https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/170) — 世界经济 2026-12; 首次观察 2026-12-11; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [线上流量冲击、要素配置与文旅产业福利效应](https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/195) — 世界经济 2026-12; 首次观察 2026-12-11; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
+本次无新增中文候选；不等于无新论文。目录、混合期次、索引倒退或网络失败均需独立补查。
 
 ## New or revised candidates
 
-- [Cross-Border Data Regulation and Corporate Supply Chain Resilience: An Inverted-U Explanation](https://doi.org/10.25236/ajbm.2026.081013) — P1, prefilter 50, crossref_registration 2026-12-10, new
-- [The Impact of Overseas Warehouse Deployment on Export Supply Chain Resilience in Cross-Border E-Commerce](https://doi.org/10.47260/amae/1714) — P1, prefilter 50, crossref_registration 2026-12-10, new
-- [Green capital in a fracturing world: Does ESG-focused foreign direct investment mitigate supply chain reshoring?](https://doi.org/10.1016/j.sftr.2026.102353) — P1A, prefilter 40, crossref_registration 2026-12-10, new
-- [Measuring and Understanding Global Value Chains and Foreign Direct Investment in Regions](https://doi.org/10.1787/08a62198-en) — P1A, prefilter 40, crossref_registration 2026-12-11, new
+- [Supply Chain Resilience in the Era of Geopolitical Uncertainty: A Mixed-Methods Investigation of Strategic Responses to Global Disruptions](https://doi.org/10.63620/mkjscelo.2026.1027) — P1, prefilter 60, crossref_registration 2026-12-11, new
+- [Accelerated development of high-strength steels with a focus on supply chain resilience and Global Warming Potential](https://doi.org/10.1080/26889277.2026.2764444) — P1, prefilter 50, crossref_registration 2026-12-11, new
+- [Artificial Intelligence Enabled SAP S/4HANA Integration and Supply Chain Resilience among Pharmaceutical Industry](https://doi.org/10.65521/jah.v4i1s.283) — P1, prefilter 50, crossref_registration 2026-12-11, new
+- [Digital Supply Chain Integration and Its Impact on Supply Chain Resilience and Organisational Performance](https://doi.org/10.63544/ijss.v5i6.353) — P1, prefilter 50, crossref_registration 2026-12-11, new
+- [Effect of Enterprise Risk Management on Supply Chain Resilience in the Batam Logistics Industry: The Role of Knowledge Management and Technology Adoption](https://doi.org/10.47747/ijbme.v7i4.3797) — P1, prefilter 50, crossref_registration 2026-12-10, new
+- [How inter-organizational justice influences supply chain resilience: the moderating role of artificial intelligence capability](https://doi.org/10.1108/imds-06-2026-1185) — P1, prefilter 50, crossref_registration 2026-12-11, new
+- [Strategic Agility and Supply Chain Resilience: Building Sustainable Competitive Advantage in an Uncertain Business Environment](https://doi.org/10.63544/jbii.v5i12.316) — P1, prefilter 50, crossref_registration 2026-12-11, new

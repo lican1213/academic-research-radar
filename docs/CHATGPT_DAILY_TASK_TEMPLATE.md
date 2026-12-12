@@ -13,7 +13,7 @@
 - GitHub 仓库URL：`https://github.com/YOUR_GITHUB_ACCOUNT/academic-research-radar`
 
 **每次实际执行**
-1. 先从我的 Fork 的 `main` 分支读取 `data/latest.json`、`data/latest.md` 和适用的 `radar_profile.json`（若有），核对 `generated_at`、`status`、`research_profile.name`、各来源 `source_status`、`new_candidates`、`chinese_new_candidates` 与失败原因。**只使用我的 Fork，不读 `lican1213/academic-research-radar` 的旧数据替代**。如无法连接 GitHub，尝试读取该公开 Fork 的 raw JSON；仍不能获取就明确说明未读到，独立做公开学术检索，严禁假装已经检查过仓库。
+1. 先读我的 Fork 的 main 中 `README.md` 的“日报冷启动”一节并实际完成该证据读回流程；以 `data/daily_handoff.json` 为日报入口，`data/latest.json` 为原始证据。**只使用我的 Fork，不读 `lican1213/academic-research-radar` 的旧数据替代**。如入口无法读取，明确说明缺口，继续独立公开检索，严禁假装已检查仓库。
 2. 阅读最近48小时公开的新发表、online first、工作论文版本变化；当来源延迟时回看14天，旧文章只列“历史补漏”。独立检索与我研究方向相关的中文经济学期刊、英文期刊、Crossref、NBER/CEPR/RePEc/arXiv（按相关性，不需要每天机械覆盖全部），核对真实发表/版本日期、作者、DOI或稳定详情页。不要把首次抓取、RSS更新或Crossref创建日期误当发表日期。
 3. 仅保留与我的选题直接相关、**能指出可操作研究影响**的重点论文0—3篇；观察项0—2篇。先判断这篇与我现有研究的重合边界，尤其看它做了什么、没做什么、我能往前推进的最小增量。不能为了数量凑文章；不要把模型关键词分数当学术质量分。
 4. 优先核对最关键的1篇公开可获得的正式 PDF。明确使用的证据层级：`题录/摘要`、`完整PDF已实际取得`、`PDF具体页码/模型或回归表已独立核验`。只有最后一级才讨论回归表的系数、标准误、机制与识别细节；不能用摘要或下载成功代替逐表审读。如 PDF 无法获取，说明阻断原因，不猜数据也不绕过付费/身份验证。

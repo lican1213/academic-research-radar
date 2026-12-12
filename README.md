@@ -12,13 +12,22 @@
 Crossref + arXiv (英文/开放元数据) + 中文九刊 (出版方目录/权威目录索引)
     -> 时间窗筛选 -> 主题打分 -> DOI/arXiv/标题去重
     -> data/latest.json / data/latest.md + data/seen.json + data/chinese_seen.json
+    -> data/daily_handoff.json (当次证据 + 48小时可见提交历史)
     -> ChatGPT 每日核对原文并筛出高价值增量
 ```
+
+### 日报冷启动
+
+1. 从目标仓库（上游或自己的 Fork）的 main 固定当前提交 SHA，先读 `data/daily_handoff.json`；核对 `repository`、`run_id`、`head_sha`、`scan_outcome`、`current_is_new_output`、`current_usable`、`current.generated_at`，独立读取对应 Actions run 及固定提交的 `data/latest.json`，确认原文件 Git blob SHA 与 `latest_blob_sha` 一致。Fork 还要核对 `data/fork_initialized.json` 和适用的 `radar_profile.json`；不得拿上游数据替代。
+2. 当次扫描只看 `current`；日报还要读取 `history`、`window_start`、`history_status`、`history_gaps`，检查报告实际时间与证据窗的差距及当前数据是否仍在36小时可用窗内，按身份及事件区分新候选、历史补录和已经交付的重复项。历史覆盖仅指可见提交，不等于所有应有的调度都已执行。handoff 缺失、过时、不匹配或不可用时，回读原始快照和可见 Git 历史，并公开缺口；不能把旧产物充作新扫描。
+3. 逐刊读取 `journals`，针对缺口回查原始 `chinese_journals` 的 `article_snapshot`、`source_attempts`、`rss` 与公开来源。分别报告工作流结论、当期期次绑定的目录链接、逐篇核验状态、RSS 时效及新增候选；RSS 线索和索引宣称篇数不算完整目录，零新增不等于没有新文章。标题/日期/全文的核验须另有真实来源证据。
+
+如果 GitHub 连接不可用，尝试目标公开仓库的 raw JSON；仍读不到则明确说明仓库证据缺失，继续独立公开检索。
 
 ### 调度与时区
 
 - Actions：每日 `22:17 UTC`、`10:17 UTC`，即北京时间次日 06:17、当日 18:17；另可手动运行。
-- ChatGPT：每日北京时间 09:30 发送研究雷达，因此晨间日报使用最近一次 Actions 扫描及其后实时搜索的最新信息。
+- ChatGPT：每日北京时间 09:30 发送研究雷达，晨间日报按上述冷启动入口核对当次及历史增量，再实时补检。
 - GitHub Actions 的 `schedule` 可能延迟甚至遗漏；以记录里的实际 `generated_at` 和 `source_status` 判断新鲜度，不能把预定时间说成完成时间。
 
 ## 源和边界

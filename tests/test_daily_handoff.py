@@ -138,3 +138,39 @@ class HandoffTests(unittest.TestCase):
         self.assertEqual(row["rss"]["current_issue_article_count"], 4)
         self.assertEqual(row["coverage_kind"], "issue_only")
         self.assertEqual(row["article_link_count"], 0)
+
+    def test_daily_entry_points_to_history_and_original_evidence(self):
+        root = Path(__file__).resolve().parents[1]
+        readme = (root / "README.md").read_text(encoding="utf-8")
+        template = (root / "docs/CHATGPT_DAILY_TASK_TEMPLATE.md").read_text(encoding="utf-8")
+        entry = readme.split("### 日报冷启动", 1)[1].split("\n### ", 1)[0]
+        for field in ("data/daily_handoff.json", "data/latest.json", "latest_blob_sha",
+                      "current_usable", "history", "history_gaps", "article_snapshot",
+                      "source_attempts", "rss"):
+            self.assertIn(field, entry)
+        self.assertIn("日报冷启动", template)
+        self.assertIn("data/daily_handoff.json", template)
+        self.assertIn("只使用我的 Fork", template)
+
+    def test_cold_start_chinese_history_and_rss_are_distinct(self):
+        # Reconstructed counts from the 2026-12-12 production readback;
+        # not a live scan or proof of individual article reachability.
+        old = report(24)
+        old["chinese_new_candidates"] = [
+            {"id": f"journal:world_economy:{i}", "journal": "世界经济",
+             "issue": "2026-12", "event_type": "first_seen_in_toc",
+             "published_at": None, "date_verified": False}
+            for i in range(7)
+        ]
+        current = report(chinese_journals={"management_world": {
+            "journal": "管理世界", "status": "rss_only", "issue": "2026-11",
+            "coverage_kind": "issue_only", "article_link_count": 0,
+            "article_snapshot": [], "rss": {"status": "ok", "article_count": 6,
+                                                "current_issue_article_count": 6}}})
+        result = packet(current, [("previous", old)])
+        self.assertEqual(result["current"]["chinese_new_candidates"], [])
+        self.assertEqual(len(result["history"][0]["chinese_new_candidates"]), 7)
+        row = result["journals"][0]
+        self.assertEqual(row["article_link_count"], 0)
+        self.assertEqual(row["snapshot_counts"]["verified_links"], 0)
+        self.assertEqual(row["rss"]["current_issue_article_count"], 6)

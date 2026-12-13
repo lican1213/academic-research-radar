@@ -1,221 +1,74 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-12T03:24:02.085504+00:00",
-  "window_start": "2026-12-10T03:24:02.085504+00:00",
-  "run_id": "48924604219",
-  "head_sha": "aef6bb2eb59fc2bfb9be3bcd2b39dd63c7b8e673",
+  "built_at": "2026-12-13T02:02:36.127235+00:00",
+  "window_start": "2026-12-11T02:02:36.127235+00:00",
+  "run_id": "49053950988",
+  "head_sha": "fe403134de00f2b8d8c9a28b66f6a4650e36e0e1",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-12T03:21:24Z",
-  "latest_blob_sha": "5c47fe5c6256b083a4363349a4b194215d485a59",
+  "scan_started_at": "2026-12-13T01:59:25Z",
+  "latest_blob_sha": "7126d737ec066e7fa4548cd4f759e5194c84f83c",
   "current": {
-    "generated_at": "2026-12-12T03:21:24.762501+00:00",
+    "generated_at": "2026-12-13T01:59:25.266012+00:00",
     "status": "degraded",
-    "since": "2026-12-09",
-    "scanned_candidates": 390,
-    "prefilter_pass_count": 11,
+    "since": "2026-12-10",
+    "scanned_candidates": 385,
+    "prefilter_pass_count": 13,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.63620/mkjscelo.2026.1027",
-        "title": "Supply Chain Resilience in the Era of Geopolitical Uncertainty: A Mixed-Methods Investigation of Strategic Responses to Global Disruptions",
+        "id": "doi:10.1016/j.eap.2026.12.031",
+        "title": "The Impact of Heterogeneous Patient Capital upon Corporate Breakthrough Innovation",
         "authors": [
-          "Shankar Subramanian Iyer"
+          "Yanyu Fu",
+          "Changyi Zhao",
+          "Xuekun Suo",
+          "Kang Xu"
         ],
-        "url": "https://doi.org/10.63620/mkjscelo.2026.1027",
-        "doi": "10.63620/mkjscelo.2026.1027",
+        "url": "https://doi.org/10.1016/j.eap.2026.12.031",
+        "doi": "10.1016/j.eap.2026.12.031",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Journal of Supply Chain Engineering and Logistics Optimization",
+        "venue": "Economic Analysis and Policy",
         "type": "journal-article",
-        "published_at": "2026-11-01",
-        "metadata_created_at": "2026-12-11",
-        "event_at": "2026-12-11",
+        "published_at": "2026-12-01",
+        "metadata_created_at": "2026-12-12",
+        "event_at": "2026-12-12",
         "event_type": "crossref_registration",
         "version": "",
-        "project": "P1",
-        "prefilter_score": 60,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.63620/mkjscelo.2026.1027"
-        ]
+        "project": "P0",
+        "prefilter_score": 45,
+        "change": "new"
       },
       {
-        "id": "doi:10.1080/26889277.2026.2764444",
-        "title": "Accelerated development of high-strength steels with a focus on supply chain resilience and Global Warming Potential",
+        "id": "doi:10.1108/jmtm-11-2025-1109",
+        "title": "Geopolitical risk, blockchain technology application, customer concentration: from the perspective of manufacturing firms",
         "authors": [
-          "Bernd Schuscha",
-          "Dominik Brandl",
-          "Daniel Scheiber",
-          "Gerald Ressel",
-          "Hans-Peter Gänser",
-          "Werner Ecker"
+          "Xiaoyu Zhang",
+          "Xinyi Wang",
+          "Yongchao Zhao",
+          "Chunhua Xin"
         ],
-        "url": "https://doi.org/10.1080/26889277.2026.2764444",
-        "doi": "10.1080/26889277.2026.2764444",
+        "url": "https://doi.org/10.1108/jmtm-11-2025-1109",
+        "doi": "10.1108/jmtm-11-2025-1109",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "European Journal of Materials",
+        "venue": "Journal of Manufacturing Technology Management",
         "type": "journal-article",
-        "published_at": "2026-12-11",
-        "metadata_created_at": "2026-12-11",
-        "event_at": "2026-12-11",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.1080/26889277.2026.2764444"
-        ]
-      },
-      {
-        "id": "doi:10.65521/jah.v4i1s.283",
-        "title": "Artificial Intelligence Enabled SAP S/4HANA Integration and Supply Chain Resilience among Pharmaceutical Industry",
-        "authors": [
-          "Nirmala Parixit Patel",
-          "Prakash Divakaran"
-        ],
-        "url": "https://doi.org/10.65521/jah.v4i1s.283",
-        "doi": "10.65521/jah.v4i1s.283",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Journal of Arts and Humanities",
-        "type": "journal-article",
-        "published_at": "2026-12-09",
-        "metadata_created_at": "2026-12-11",
-        "event_at": "2026-12-11",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.65521/jah.v4i1s.283"
-        ]
-      },
-      {
-        "id": "doi:10.63544/ijss.v5i6.353",
-        "title": "Digital Supply Chain Integration and Its Impact on Supply Chain Resilience and Organisational Performance",
-        "authors": [
-          "Danial Bashir",
-          "Junaid Javaid",
-          "Sami Ullah",
-          "Adeena Javaid Javaid"
-        ],
-        "url": "https://doi.org/10.63544/ijss.v5i6.353",
-        "doi": "10.63544/ijss.v5i6.353",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Inverge Journal of Social Sciences",
-        "type": "journal-article",
-        "published_at": "2026-12-09",
-        "metadata_created_at": "2026-12-11",
-        "event_at": "2026-12-11",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.63544/ijss.v5i6.353"
-        ]
-      },
-      {
-        "id": "doi:10.47747/ijbme.v7i4.3797",
-        "title": "Effect of Enterprise Risk Management on Supply Chain Resilience in the Batam Logistics Industry: The Role of Knowledge Management and Technology Adoption",
-        "authors": [
-          "Putri Damayanti",
-          "Nasar Buntu Laulita"
-        ],
-        "url": "https://doi.org/10.47747/ijbme.v7i4.3797",
-        "doi": "10.47747/ijbme.v7i4.3797",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "International Journal of Business, Management and Economics",
-        "type": "journal-article",
-        "published_at": "2026-11-16",
+        "published_at": "2026-12-14",
         "metadata_created_at": "2026-12-10",
         "event_at": "2026-12-10",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.47747/ijbme.v7i4.3797"
-        ]
-      },
-      {
-        "id": "doi:10.1108/imds-06-2026-1185",
-        "title": "How inter-organizational justice influences supply chain resilience: the moderating role of artificial intelligence capability",
-        "authors": [
-          "Yuanyuan Zhang",
-          "Xiayu Chen",
-          "Shaobo Wei",
-          "Meng Wang"
-        ],
-        "url": "https://doi.org/10.1108/imds-06-2026-1185",
-        "doi": "10.1108/imds-06-2026-1185",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Industrial Management &amp; Data Systems",
-        "type": "journal-article",
-        "published_at": "2026-12-15",
-        "metadata_created_at": "2026-12-11",
-        "event_at": "2026-12-11",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.1108/imds-06-2026-1185"
-        ]
-      },
-      {
-        "id": "doi:10.63544/jbii.v5i12.316",
-        "title": "Strategic Agility and Supply Chain Resilience: Building Sustainable Competitive Advantage in an Uncertain Business Environment",
-        "authors": [
-          "Muhammad Muzamil Safdar",
-          "Adeel Shahzad",
-          "Rubab Gul",
-          "Amjid Khan",
-          "Muhammad Arslan"
-        ],
-        "url": "https://doi.org/10.63544/jbii.v5i12.316",
-        "doi": "10.63544/jbii.v5i12.316",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Journal of Business Insight and Innovation",
-        "type": "journal-article",
-        "published_at": "2026-12-06",
-        "metadata_created_at": "2026-12-11",
-        "event_at": "2026-12-11",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.63544/jbii.v5i12.316"
-        ]
+        "prefilter_score": 45,
+        "change": "new"
       }
     ],
     "chinese_new_candidates": [],
@@ -226,14 +79,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 472,
+      "records": 468,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 32,
+      "records": 25,
       "errors": []
     },
     "chinese_journals": {
@@ -653,6 +506,14 @@
   ],
   "prefilter_diagnostics": [
     {
+      "title": "The Impact of Heterogeneous Patient Capital upon Corporate Breakthrough Innovation",
+      "project": "P0",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-12",
+      "url": "https://doi.org/10.1016/j.eap.2026.12.031"
+    },
+    {
       "title": "Supply Chain Resilience in the Era of Geopolitical Uncertainty: A Mixed-Methods Investigation of Strategic Responses to Global Disruptions",
       "project": "P1",
       "score": 60,
@@ -699,27 +560,222 @@
       "source": "crossref",
       "event_at": "2026-12-10",
       "url": "https://doi.org/10.47747/ijbme.v7i4.3797"
-    },
-    {
-      "title": "How inter-organizational justice influences supply chain resilience: the moderating role of artificial intelligence capability",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.1108/imds-06-2026-1185"
-    },
-    {
-      "title": "Strategic Agility and Supply Chain Resilience: Building Sustainable Competitive Advantage in an Uncertain Business Environment",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.63544/jbii.v5i12.316"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-12T03:21:24.762501+00:00",
+      "status": "degraded",
+      "since": "2026-12-09",
+      "scanned_candidates": 390,
+      "prefilter_pass_count": 11,
+      "data_commit": "fe403134de00f2b8d8c9a28b66f6a4650e36e0e1",
+      "new_candidates": [
+        {
+          "id": "doi:10.63620/mkjscelo.2026.1027",
+          "title": "Supply Chain Resilience in the Era of Geopolitical Uncertainty: A Mixed-Methods Investigation of Strategic Responses to Global Disruptions",
+          "authors": [
+            "Shankar Subramanian Iyer"
+          ],
+          "url": "https://doi.org/10.63620/mkjscelo.2026.1027",
+          "doi": "10.63620/mkjscelo.2026.1027",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Journal of Supply Chain Engineering and Logistics Optimization",
+          "type": "journal-article",
+          "published_at": "2026-11-01",
+          "metadata_created_at": "2026-12-11",
+          "event_at": "2026-12-11",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 60,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.63620/mkjscelo.2026.1027"
+          ]
+        },
+        {
+          "id": "doi:10.1080/26889277.2026.2764444",
+          "title": "Accelerated development of high-strength steels with a focus on supply chain resilience and Global Warming Potential",
+          "authors": [
+            "Bernd Schuscha",
+            "Dominik Brandl",
+            "Daniel Scheiber",
+            "Gerald Ressel",
+            "Hans-Peter Gänser",
+            "Werner Ecker"
+          ],
+          "url": "https://doi.org/10.1080/26889277.2026.2764444",
+          "doi": "10.1080/26889277.2026.2764444",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "European Journal of Materials",
+          "type": "journal-article",
+          "published_at": "2026-12-11",
+          "metadata_created_at": "2026-12-11",
+          "event_at": "2026-12-11",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.1080/26889277.2026.2764444"
+          ]
+        },
+        {
+          "id": "doi:10.65521/jah.v4i1s.283",
+          "title": "Artificial Intelligence Enabled SAP S/4HANA Integration and Supply Chain Resilience among Pharmaceutical Industry",
+          "authors": [
+            "Nirmala Parixit Patel",
+            "Prakash Divakaran"
+          ],
+          "url": "https://doi.org/10.65521/jah.v4i1s.283",
+          "doi": "10.65521/jah.v4i1s.283",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Journal of Arts and Humanities",
+          "type": "journal-article",
+          "published_at": "2026-12-09",
+          "metadata_created_at": "2026-12-11",
+          "event_at": "2026-12-11",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.65521/jah.v4i1s.283"
+          ]
+        },
+        {
+          "id": "doi:10.63544/ijss.v5i6.353",
+          "title": "Digital Supply Chain Integration and Its Impact on Supply Chain Resilience and Organisational Performance",
+          "authors": [
+            "Danial Bashir",
+            "Junaid Javaid",
+            "Sami Ullah",
+            "Adeena Javaid Javaid"
+          ],
+          "url": "https://doi.org/10.63544/ijss.v5i6.353",
+          "doi": "10.63544/ijss.v5i6.353",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Inverge Journal of Social Sciences",
+          "type": "journal-article",
+          "published_at": "2026-12-09",
+          "metadata_created_at": "2026-12-11",
+          "event_at": "2026-12-11",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.63544/ijss.v5i6.353"
+          ]
+        },
+        {
+          "id": "doi:10.47747/ijbme.v7i4.3797",
+          "title": "Effect of Enterprise Risk Management on Supply Chain Resilience in the Batam Logistics Industry: The Role of Knowledge Management and Technology Adoption",
+          "authors": [
+            "Putri Damayanti",
+            "Nasar Buntu Laulita"
+          ],
+          "url": "https://doi.org/10.47747/ijbme.v7i4.3797",
+          "doi": "10.47747/ijbme.v7i4.3797",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "International Journal of Business, Management and Economics",
+          "type": "journal-article",
+          "published_at": "2026-11-16",
+          "metadata_created_at": "2026-12-10",
+          "event_at": "2026-12-10",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.47747/ijbme.v7i4.3797"
+          ]
+        },
+        {
+          "id": "doi:10.1108/imds-06-2026-1185",
+          "title": "How inter-organizational justice influences supply chain resilience: the moderating role of artificial intelligence capability",
+          "authors": [
+            "Yuanyuan Zhang",
+            "Xiayu Chen",
+            "Shaobo Wei",
+            "Meng Wang"
+          ],
+          "url": "https://doi.org/10.1108/imds-06-2026-1185",
+          "doi": "10.1108/imds-06-2026-1185",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Industrial Management &amp; Data Systems",
+          "type": "journal-article",
+          "published_at": "2026-12-15",
+          "metadata_created_at": "2026-12-11",
+          "event_at": "2026-12-11",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.1108/imds-06-2026-1185"
+          ]
+        },
+        {
+          "id": "doi:10.63544/jbii.v5i12.316",
+          "title": "Strategic Agility and Supply Chain Resilience: Building Sustainable Competitive Advantage in an Uncertain Business Environment",
+          "authors": [
+            "Muhammad Muzamil Safdar",
+            "Adeel Shahzad",
+            "Rubab Gul",
+            "Amjid Khan",
+            "Muhammad Arslan"
+          ],
+          "url": "https://doi.org/10.63544/jbii.v5i12.316",
+          "doi": "10.63544/jbii.v5i12.316",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Journal of Business Insight and Innovation",
+          "type": "journal-article",
+          "published_at": "2026-12-06",
+          "metadata_created_at": "2026-12-11",
+          "event_at": "2026-12-11",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.63544/jbii.v5i12.316"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-11T03:23:50.997159+00:00",
       "status": "degraded",

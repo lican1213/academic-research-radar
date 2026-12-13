@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-12T03:21:24.762501+00:00
+# Academic Research Radar — 2026-12-13T01:59:25.266012+00:00
 
-**Status:** degraded; **New or changed candidates:** 7; **Metadata prefilter passes:** 11
+**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 13
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 472 records
-- arxiv: ok; 4/4 queries; 32 records
+- crossref: ok; 16/16 queries; 468 records
+- arxiv: ok; 4/4 queries; 25 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 9/9; optional RSS=degraded; 83 metadata rows
   - Error: 管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok
 - NCPSSD topic index: ok; 8/8 queries; 20 records
@@ -28,10 +28,5 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Supply Chain Resilience in the Era of Geopolitical Uncertainty: A Mixed-Methods Investigation of Strategic Responses to Global Disruptions](https://doi.org/10.63620/mkjscelo.2026.1027) — P1, prefilter 60, crossref_registration 2026-12-11, new
-- [Accelerated development of high-strength steels with a focus on supply chain resilience and Global Warming Potential](https://doi.org/10.1080/26889277.2026.2764444) — P1, prefilter 50, crossref_registration 2026-12-11, new
-- [Artificial Intelligence Enabled SAP S/4HANA Integration and Supply Chain Resilience among Pharmaceutical Industry](https://doi.org/10.65521/jah.v4i1s.283) — P1, prefilter 50, crossref_registration 2026-12-11, new
-- [Digital Supply Chain Integration and Its Impact on Supply Chain Resilience and Organisational Performance](https://doi.org/10.63544/ijss.v5i6.353) — P1, prefilter 50, crossref_registration 2026-12-11, new
-- [Effect of Enterprise Risk Management on Supply Chain Resilience in the Batam Logistics Industry: The Role of Knowledge Management and Technology Adoption](https://doi.org/10.47747/ijbme.v7i4.3797) — P1, prefilter 50, crossref_registration 2026-12-10, new
-- [How inter-organizational justice influences supply chain resilience: the moderating role of artificial intelligence capability](https://doi.org/10.1108/imds-06-2026-1185) — P1, prefilter 50, crossref_registration 2026-12-11, new
-- [Strategic Agility and Supply Chain Resilience: Building Sustainable Competitive Advantage in an Uncertain Business Environment](https://doi.org/10.63544/jbii.v5i12.316) — P1, prefilter 50, crossref_registration 2026-12-11, new
+- [The Impact of Heterogeneous Patient Capital upon Corporate Breakthrough Innovation](https://doi.org/10.1016/j.eap.2026.12.031) — P0, prefilter 45, crossref_registration 2026-12-12, new
+- [Geopolitical risk, blockchain technology application, customer concentration: from the perspective of manufacturing firms](https://doi.org/10.1108/jmtm-11-2025-1109) — P1, prefilter 45, crossref_registration 2026-12-10, new

@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-13T01:59:25.266012+00:00
+# Academic Research Radar — 2026-12-14T01:53:48.241243+00:00
 
-**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 13
+**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 10
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 468 records
-- arxiv: ok; 4/4 queries; 25 records
+- crossref: ok; 16/16 queries; 478 records
+- arxiv: ok; 4/4 queries; 0 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 9/9; optional RSS=degraded; 83 metadata rows
   - Error: 管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok
 - NCPSSD topic index: ok; 8/8 queries; 20 records
@@ -28,5 +28,5 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [The Impact of Heterogeneous Patient Capital upon Corporate Breakthrough Innovation](https://doi.org/10.1016/j.eap.2026.12.031) — P0, prefilter 45, crossref_registration 2026-12-12, new
-- [Geopolitical risk, blockchain technology application, customer concentration: from the perspective of manufacturing firms](https://doi.org/10.1108/jmtm-11-2025-1109) — P1, prefilter 45, crossref_registration 2026-12-10, new
+- [The impact of digital dynamic capabilities and smart logistics capabilities on supply chain resilience: The mediating role of decision intelligence](https://doi.org/10.5267/j.jpm.2026.12.002) — P1, prefilter 55, crossref_registration 2026-12-11, new
+- [Artificial intelligence and supply chain resilience in the automotive industry: a systematic literature-based analysis](https://doi.org/10.1108/lore-10-2025-0144) — P1, prefilter 50, crossref_registration 2026-12-13, new

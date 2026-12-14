@@ -1,74 +1,80 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-13T02:02:36.127235+00:00",
-  "window_start": "2026-12-11T02:02:36.127235+00:00",
-  "run_id": "49053950988",
-  "head_sha": "fe403134de00f2b8d8c9a28b66f6a4650e36e0e1",
+  "built_at": "2026-12-14T01:57:01.432985+00:00",
+  "window_start": "2026-12-12T01:57:01.432985+00:00",
+  "run_id": "49194705946",
+  "head_sha": "e685ee21259784283a4de7bd15a598dc83259744",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-13T01:59:25Z",
-  "latest_blob_sha": "7126d737ec066e7fa4548cd4f759e5194c84f83c",
+  "scan_started_at": "2026-12-14T01:53:48Z",
+  "latest_blob_sha": "fc1325461fa261cd9de0a53c32871a2a6411b215",
   "current": {
-    "generated_at": "2026-12-13T01:59:25.266012+00:00",
+    "generated_at": "2026-12-14T01:53:48.241243+00:00",
     "status": "degraded",
-    "since": "2026-12-10",
-    "scanned_candidates": 385,
-    "prefilter_pass_count": 13,
+    "since": "2026-12-11",
+    "scanned_candidates": 346,
+    "prefilter_pass_count": 10,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.1016/j.eap.2026.12.031",
-        "title": "The Impact of Heterogeneous Patient Capital upon Corporate Breakthrough Innovation",
+        "id": "doi:10.5267/j.jpm.2026.12.002",
+        "title": "The impact of digital dynamic capabilities and smart logistics capabilities on supply chain resilience: The mediating role of decision intelligence",
         "authors": [
-          "Yanyu Fu",
-          "Changyi Zhao",
-          "Xuekun Suo",
-          "Kang Xu"
+          "Khaldoon Khawaldeh",
+          "Esraa Alawamleh",
+          "Majed Mohammad Al-rahahleh",
+          "Saba Alsatari",
+          "Saja Jamil Mohammad AlRawashdeh",
+          "Areej Hijazin"
         ],
-        "url": "https://doi.org/10.1016/j.eap.2026.12.031",
-        "doi": "10.1016/j.eap.2026.12.031",
+        "url": "https://doi.org/10.5267/j.jpm.2026.12.002",
+        "doi": "10.5267/j.jpm.2026.12.002",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Economic Analysis and Policy",
+        "venue": "Journal of Project Management",
         "type": "journal-article",
-        "published_at": "2026-12-01",
-        "metadata_created_at": "2026-12-12",
-        "event_at": "2026-12-12",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P0",
-        "prefilter_score": 45,
-        "change": "new"
-      },
-      {
-        "id": "doi:10.1108/jmtm-11-2025-1109",
-        "title": "Geopolitical risk, blockchain technology application, customer concentration: from the perspective of manufacturing firms",
-        "authors": [
-          "Xiaoyu Zhang",
-          "Xinyi Wang",
-          "Yongchao Zhao",
-          "Chunhua Xin"
-        ],
-        "url": "https://doi.org/10.1108/jmtm-11-2025-1109",
-        "doi": "10.1108/jmtm-11-2025-1109",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Journal of Manufacturing Technology Management",
-        "type": "journal-article",
-        "published_at": "2026-12-14",
-        "metadata_created_at": "2026-12-10",
-        "event_at": "2026-12-10",
+        "published_at": "2026-01-01",
+        "metadata_created_at": "2026-12-11",
+        "event_at": "2026-12-11",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
-        "prefilter_score": 45,
-        "change": "new"
+        "prefilter_score": 55,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.5267/j.jpm.2026.12.002"
+        ]
+      },
+      {
+        "id": "doi:10.1108/lore-10-2025-0144",
+        "title": "Artificial intelligence and supply chain resilience in the automotive industry: a systematic literature-based analysis",
+        "authors": [
+          "Oussama Ferraa",
+          "Badr Touzi"
+        ],
+        "url": "https://doi.org/10.1108/lore-10-2025-0144",
+        "doi": "10.1108/lore-10-2025-0144",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Logistics Research",
+        "type": "journal-article",
+        "published_at": "2026-12-15",
+        "metadata_created_at": "2026-12-13",
+        "event_at": "2026-12-13",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.1108/lore-10-2025-0144"
+        ]
       }
     ],
     "chinese_new_candidates": [],
@@ -79,14 +85,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 468,
+      "records": 478,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 25,
+      "records": 0,
       "errors": []
     },
     "chinese_journals": {
@@ -522,6 +528,14 @@
       "url": "https://doi.org/10.63620/mkjscelo.2026.1027"
     },
     {
+      "title": "The impact of digital dynamic capabilities and smart logistics capabilities on supply chain resilience: The mediating role of decision intelligence",
+      "project": "P1",
+      "score": 55,
+      "source": "crossref",
+      "event_at": "2026-12-11",
+      "url": "https://doi.org/10.5267/j.jpm.2026.12.002"
+    },
+    {
       "title": "Accelerated development of high-strength steels with a focus on supply chain resilience and Global Warming Potential",
       "project": "P1",
       "score": 50,
@@ -538,12 +552,12 @@
       "url": "https://doi.org/10.65521/jah.v4i1s.283"
     },
     {
-      "title": "Cross-Border Data Regulation and Corporate Supply Chain Resilience: An Inverted-U Explanation",
+      "title": "Artificial intelligence and supply chain resilience in the automotive industry: a systematic literature-based analysis",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-10",
-      "url": "https://doi.org/10.25236/ajbm.2026.081013"
+      "event_at": "2026-12-13",
+      "url": "https://doi.org/10.1108/lore-10-2025-0144"
     },
     {
       "title": "Digital Supply Chain Integration and Its Impact on Supply Chain Resilience and Organisational Performance",
@@ -554,17 +568,81 @@
       "url": "https://doi.org/10.63544/ijss.v5i6.353"
     },
     {
-      "title": "Effect of Enterprise Risk Management on Supply Chain Resilience in the Batam Logistics Industry: The Role of Knowledge Management and Technology Adoption",
+      "title": "How inter-organizational justice influences supply chain resilience: the moderating role of artificial intelligence capability",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-10",
-      "url": "https://doi.org/10.47747/ijbme.v7i4.3797"
+      "event_at": "2026-12-11",
+      "url": "https://doi.org/10.1108/imds-06-2026-1185"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-13T01:59:25.266012+00:00",
+      "status": "degraded",
+      "since": "2026-12-10",
+      "scanned_candidates": 385,
+      "prefilter_pass_count": 13,
+      "data_commit": "e685ee21259784283a4de7bd15a598dc83259744",
+      "new_candidates": [
+        {
+          "id": "doi:10.1016/j.eap.2026.12.031",
+          "title": "The Impact of Heterogeneous Patient Capital upon Corporate Breakthrough Innovation",
+          "authors": [
+            "Yanyu Fu",
+            "Changyi Zhao",
+            "Xuekun Suo",
+            "Kang Xu"
+          ],
+          "url": "https://doi.org/10.1016/j.eap.2026.12.031",
+          "doi": "10.1016/j.eap.2026.12.031",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Economic Analysis and Policy",
+          "type": "journal-article",
+          "published_at": "2026-12-01",
+          "metadata_created_at": "2026-12-12",
+          "event_at": "2026-12-12",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P0",
+          "prefilter_score": 45,
+          "change": "new"
+        },
+        {
+          "id": "doi:10.1108/jmtm-11-2025-1109",
+          "title": "Geopolitical risk, blockchain technology application, customer concentration: from the perspective of manufacturing firms",
+          "authors": [
+            "Xiaoyu Zhang",
+            "Xinyi Wang",
+            "Yongchao Zhao",
+            "Chunhua Xin"
+          ],
+          "url": "https://doi.org/10.1108/jmtm-11-2025-1109",
+          "doi": "10.1108/jmtm-11-2025-1109",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Journal of Manufacturing Technology Management",
+          "type": "journal-article",
+          "published_at": "2026-12-14",
+          "metadata_created_at": "2026-12-10",
+          "event_at": "2026-12-10",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 45,
+          "change": "new"
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-12T03:21:24.762501+00:00",
       "status": "degraded",
@@ -774,227 +852,6 @@
         }
       ],
       "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-11T03:23:50.997159+00:00",
-      "status": "degraded",
-      "since": "2026-12-08",
-      "scanned_candidates": 385,
-      "prefilter_pass_count": 6,
-      "data_commit": "aef6bb2eb59fc2bfb9be3bcd2b39dd63c7b8e673",
-      "new_candidates": [
-        {
-          "id": "doi:10.25236/ajbm.2026.081013",
-          "title": "Cross-Border Data Regulation and Corporate Supply Chain Resilience: An Inverted-U Explanation",
-          "authors": [],
-          "url": "https://doi.org/10.25236/ajbm.2026.081013",
-          "doi": "10.25236/ajbm.2026.081013",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Academic Journal of Business &amp; Management",
-          "type": "journal-article",
-          "published_at": "2026-01-01",
-          "metadata_created_at": "2026-12-10",
-          "event_at": "2026-12-10",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.25236/ajbm.2026.081013"
-          ]
-        },
-        {
-          "id": "doi:10.47260/amae/1714",
-          "title": "The Impact of Overseas Warehouse Deployment on Export Supply Chain Resilience in Cross-Border E-Commerce",
-          "authors": [
-            "Xiaoyong Qiao"
-          ],
-          "url": "https://doi.org/10.47260/amae/1714",
-          "doi": "10.47260/amae/1714",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Advances in Management and Applied Economics",
-          "type": "journal-article",
-          "published_at": "2026-12-11",
-          "metadata_created_at": "2026-12-10",
-          "event_at": "2026-12-10",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.47260/amae/1714"
-          ]
-        },
-        {
-          "id": "doi:10.1016/j.sftr.2026.102353",
-          "title": "Green capital in a fracturing world: Does ESG-focused foreign direct investment mitigate supply chain reshoring?",
-          "authors": [
-            "Dinh Bao Ho",
-            "Vu Hiep Hoang",
-            "Ngo Hang Giang Nguyen"
-          ],
-          "url": "https://doi.org/10.1016/j.sftr.2026.102353",
-          "doi": "10.1016/j.sftr.2026.102353",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Sustainable Futures",
-          "type": "journal-article",
-          "published_at": "2026-12-01",
-          "metadata_created_at": "2026-12-10",
-          "event_at": "2026-12-10",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1A",
-          "prefilter_score": 40,
-          "change": "new"
-        },
-        {
-          "id": "doi:10.1787/08a62198-en",
-          "title": "Measuring and Understanding Global Value Chains and Foreign Direct Investment in Regions",
-          "authors": [],
-          "url": "https://doi.org/10.1787/08a62198-en",
-          "doi": "10.1787/08a62198-en",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "OECD Regional Development Studies",
-          "type": "book",
-          "published_at": "2026-12-15",
-          "metadata_created_at": "2026-12-11",
-          "event_at": "2026-12-11",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1A",
-          "prefilter_score": 40,
-          "change": "new"
-        }
-      ],
-      "chinese_new_candidates": [
-        {
-          "id": "journal:world_economy:13cd169320f7c57b",
-          "title": "新型举国体制：标识性概念的学理化阐释",
-          "authors": null,
-          "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/3",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "世界经济",
-          "issue": "2026-12",
-          "first_observed_at": "2026-12-11",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:world_economy:9281ac5a312dccdf",
-          "title": "涉税信息共享、跨境投资监管与企业对外直接投资",
-          "authors": null,
-          "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/21",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "世界经济",
-          "issue": "2026-12",
-          "first_observed_at": "2026-12-11",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:world_economy:3e3c5b624826c426",
-          "title": "出口退税制度创新的双刃剑效应：来自跨境电商的证据",
-          "authors": null,
-          "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/60",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "世界经济",
-          "issue": "2026-12",
-          "first_observed_at": "2026-12-11",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:world_economy:7e54a27d5e68e38c",
-          "title": "正确政绩观引领、绩效考核体制转型与生物多样性保护",
-          "authors": null,
-          "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/97",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "世界经济",
-          "issue": "2026-12",
-          "first_observed_at": "2026-12-11",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:world_economy:3869615568298dbe",
-          "title": "从溢出到突破：数字知识流动与企业创新边界",
-          "authors": null,
-          "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/134",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "世界经济",
-          "issue": "2026-12",
-          "first_observed_at": "2026-12-11",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:world_economy:dece872aa08c4bd6",
-          "title": "科技成果赋权改革何以推动高校科技成果转化",
-          "authors": null,
-          "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/170",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "世界经济",
-          "issue": "2026-12",
-          "first_observed_at": "2026-12-11",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:world_economy:06fc255f7c7631e5",
-          "title": "线上流量冲击、要素配置与文旅产业福利效应",
-          "authors": null,
-          "url": "https://sjjj.magtech.com.cn/CN/Y2026/V49/I12/195",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "世界经济",
-          "issue": "2026-12",
-          "first_observed_at": "2026-12-11",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        }
-      ],
       "chinese_historical_backfill_leads": []
     }
   ],

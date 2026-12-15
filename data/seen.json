@@ -2797,7 +2797,7 @@
     "title_norm": "theimpactofheterogeneouspatientcapitaluponcorporatebreakthroughinnovation",
     "version": "",
     "doi": "10.1016/j.eap.2026.12.031",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "emitted": true,
     "author_keys": [
       "changyizhao",
@@ -2811,7 +2811,7 @@
     "title_norm": "theimpactofheterogeneouspatientcapitaluponcorporatebreakthroughinnovation",
     "version": "",
     "doi": "10.1016/j.eap.2026.12.031",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "emitted": true,
     "author_keys": [
       "changyizhao",
@@ -2885,7 +2885,7 @@
     "title_norm": "artificialintelligenceandsupplychainresilienceintheautomotiveindustryasystematicliteraturebasedanalysis",
     "version": "",
     "doi": "10.1108/lore-10-2025-0144",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "emitted": true,
     "author_keys": [
       "badrtouzi",
@@ -2897,11 +2897,153 @@
     "title_norm": "artificialintelligenceandsupplychainresilienceintheautomotiveindustryasystematicliteraturebasedanalysis",
     "version": "",
     "doi": "10.1108/lore-10-2025-0144",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "emitted": true,
     "author_keys": [
       "badrtouzi",
       "oussamaferraa"
+    ]
+  },
+  "doi:10.21203/rs.3.rs-10787167/v1": {
+    "fingerprint": "c1713a1ba8b409a983a6",
+    "title_norm": "patientcapitalandtheinvestmentfinancingmaturitymismatchoffirmsevidencefromgovernmentguidancefundsinchina",
+    "version": "",
+    "doi": "10.21203/rs.3.rs-10787167/v1",
+    "last_seen": "2026-12-15",
+    "emitted": true,
+    "author_keys": [
+      "haijiangchen",
+      "shubinwang",
+      "xuhuiding"
+    ]
+  },
+  "title:patientcapitalandtheinvestmentfinancingmaturitymismatchoffirmsevidencefromgovernmentguidancefundsinchina": {
+    "fingerprint": "c1713a1ba8b409a983a6",
+    "title_norm": "patientcapitalandtheinvestmentfinancingmaturitymismatchoffirmsevidencefromgovernmentguidancefundsinchina",
+    "version": "",
+    "doi": "10.21203/rs.3.rs-10787167/v1",
+    "last_seen": "2026-12-15",
+    "emitted": true,
+    "author_keys": [
+      "haijiangchen",
+      "shubinwang",
+      "xuhuiding"
+    ]
+  },
+  "doi:10.3390/laws15060199": {
+    "fingerprint": "5d947de388fee6960780",
+    "title_norm": "supplychainresilienceandperformancerequirementdisciplinesvietnamslegalchallengesunderwtolawandthepaththroughinterpretativeevolution",
+    "version": "",
+    "doi": "10.3390/laws15060199",
+    "last_seen": "2026-12-15",
+    "emitted": true,
+    "author_keys": [
+      "sumeiyu",
+      "thimaithuongnguyen"
+    ]
+  },
+  "title:supplychainresilienceandperformancerequirementdisciplinesvietnamslegalchallengesunderwtolawandthepaththroughinterpretativeevolution": {
+    "fingerprint": "5d947de388fee6960780",
+    "title_norm": "supplychainresilienceandperformancerequirementdisciplinesvietnamslegalchallengesunderwtolawandthepaththroughinterpretativeevolution",
+    "version": "",
+    "doi": "10.3390/laws15060199",
+    "last_seen": "2026-12-15",
+    "emitted": true,
+    "author_keys": [
+      "sumeiyu",
+      "thimaithuongnguyen"
+    ]
+  },
+  "doi:10.54254/2754-1169/2026.bh40235": {
+    "fingerprint": "3c7a2873c39b3fddcf88",
+    "title_norm": "theimpactofchinasdegreeofopeninguponcorporatesupplychainresilience",
+    "version": "",
+    "doi": "10.54254/2754-1169/2026.bh40235",
+    "last_seen": "2026-12-15",
+    "emitted": true,
+    "author_keys": [
+      "shenxinwang"
+    ]
+  },
+  "title:theimpactofchinasdegreeofopeninguponcorporatesupplychainresilience": {
+    "fingerprint": "3c7a2873c39b3fddcf88",
+    "title_norm": "theimpactofchinasdegreeofopeninguponcorporatesupplychainresilience",
+    "version": "",
+    "doi": "10.54254/2754-1169/2026.bh40235",
+    "last_seen": "2026-12-15",
+    "emitted": true,
+    "author_keys": [
+      "shenxinwang"
+    ]
+  },
+  "doi:10.54097/6ydh1j11": {
+    "fingerprint": "dc6c0cea32175fb97ae0",
+    "title_norm": "theimpactofdigitalintelligenttransformationoncorporatesupplychainresilience",
+    "version": "",
+    "doi": "10.54097/6ydh1j11",
+    "last_seen": "2026-12-15",
+    "emitted": true,
+    "author_keys": [
+      "tengfeiwang",
+      "zhiqiangzhou"
+    ]
+  },
+  "title:theimpactofdigitalintelligenttransformationoncorporatesupplychainresilience": {
+    "fingerprint": "dc6c0cea32175fb97ae0",
+    "title_norm": "theimpactofdigitalintelligenttransformationoncorporatesupplychainresilience",
+    "version": "",
+    "doi": "10.54097/6ydh1j11",
+    "last_seen": "2026-12-15",
+    "emitted": true,
+    "author_keys": [
+      "tengfeiwang",
+      "zhiqiangzhou"
+    ]
+  },
+  "doi:10.61996/economy.v4i2.162": {
+    "fingerprint": "95438c7066f62ce2d41c",
+    "title_norm": "resourcenationalismgeopoliticalalignmentandstrategicvaluechainupgradinghowindustrialdownstreammandatesreshapeforeigndirectinvestmentandfirmproductivity",
+    "version": "",
+    "doi": "10.61996/economy.v4i2.162",
+    "last_seen": "2026-12-15",
+    "emitted": true,
+    "author_keys": [
+      "emirabdullah",
+      "jasminealieva"
+    ]
+  },
+  "title:resourcenationalismgeopoliticalalignmentandstrategicvaluechainupgradinghowindustrialdownstreammandatesreshapeforeigndirectinvestmentandfirmproductivity": {
+    "fingerprint": "95438c7066f62ce2d41c",
+    "title_norm": "resourcenationalismgeopoliticalalignmentandstrategicvaluechainupgradinghowindustrialdownstreammandatesreshapeforeigndirectinvestmentandfirmproductivity",
+    "version": "",
+    "doi": "10.61996/economy.v4i2.162",
+    "last_seen": "2026-12-15",
+    "emitted": true,
+    "author_keys": [
+      "emirabdullah",
+      "jasminealieva"
+    ]
+  },
+  "doi:10.54254/2755-2721/2027.po40148": {
+    "fingerprint": "c889f752e3e2fd2daa52",
+    "title_norm": "multiobjectiveoptimizationofregionalsupplychainreconfigurationforchinesemultinationalfirmsundergeopoliticalshocks",
+    "version": "",
+    "doi": "10.54254/2755-2721/2027.po40148",
+    "last_seen": "2026-12-15",
+    "emitted": true,
+    "author_keys": [
+      "yuweili"
+    ]
+  },
+  "title:multiobjectiveoptimizationofregionalsupplychainreconfigurationforchinesemultinationalfirmsundergeopoliticalshocks": {
+    "fingerprint": "c889f752e3e2fd2daa52",
+    "title_norm": "multiobjectiveoptimizationofregionalsupplychainreconfigurationforchinesemultinationalfirmsundergeopoliticalshocks",
+    "version": "",
+    "doi": "10.54254/2755-2721/2027.po40148",
+    "last_seen": "2026-12-15",
+    "emitted": true,
+    "author_keys": [
+      "yuweili"
     ]
   }
 }

@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-14T01:53:48.241243+00:00",
+  "generated_at": "2026-12-15T07:38:20.397123+00:00",
   "status": "degraded",
-  "since": "2026-12-11",
+  "since": "2026-12-12",
   "source_status": {
     "crossref": {
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 478,
+      "records": 477,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 0,
+      "records": 30,
       "errors": []
     },
     "chinese_journals": {
@@ -37,14 +37,15 @@
       ],
       "records": 83,
       "errors": [
-        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok"
+        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok",
+        "NCPSSD topic index: degraded (7/8)"
       ],
       "journals": {
         "economic_research": {
           "journal": "经济研究",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-          "checked_at": "2026-12-14T01:53:48.241243+00:00",
+          "checked_at": "2026-12-15T07:38:20.397123+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -241,7 +242,7 @@
           "journal": "中国工业经济",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-          "checked_at": "2026-12-14T01:53:48.241243+00:00",
+          "checked_at": "2026-12-15T07:38:20.397123+00:00",
           "status": "ok",
           "issue": "2026-09",
           "issue_date": null,
@@ -410,7 +411,7 @@
           "journal": "管理世界",
           "source_kind": "catalog",
           "url": "https://www.cqvip.com/journal/95499X/95499X",
-          "checked_at": "2026-12-14T01:53:48.241243+00:00",
+          "checked_at": "2026-12-15T07:38:20.397123+00:00",
           "status": "rss_only",
           "issue": "2026-11",
           "issue_date": null,
@@ -468,7 +469,7 @@
           "journal": "世界经济",
           "source_kind": "publisher",
           "url": "https://sjjj.magtech.com.cn/CN/home",
-          "checked_at": "2026-12-14T01:53:48.241243+00:00",
+          "checked_at": "2026-12-15T07:38:20.397123+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": "2026-12-10",
@@ -595,7 +596,7 @@
           "journal": "数量经济技术经济研究",
           "source_kind": "publisher",
           "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-          "checked_at": "2026-12-14T01:53:48.241243+00:00",
+          "checked_at": "2026-12-15T07:38:20.397123+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -746,7 +747,7 @@
           "journal": "财经研究",
           "source_kind": "publisher",
           "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-          "checked_at": "2026-12-14T01:53:48.241243+00:00",
+          "checked_at": "2026-12-15T07:38:20.397123+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -926,18 +927,18 @@
           "journal": "金融研究",
           "source_kind": "publisher",
           "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-          "checked_at": "2026-12-14T01:53:48.241243+00:00",
+          "checked_at": "2026-12-15T07:38:20.397123+00:00",
           "status": "ok",
-          "issue": "2026-10",
-          "issue_date": "2026-10-25",
+          "issue": "2026-11",
+          "issue_date": "2026-11-25",
           "article_count": 11,
           "last_known_issue": "2026-10",
           "article_snapshot": [
             {
-              "title": "银行资产负债结构、放贷能力与货币政策传导效果——基于政府债券增持的视角",
-              "url": "http://www.jryj.org.cn/CN/abstract/abstract1662.shtml",
+              "title": "人大债务监督法制化与地方政府债务风险释放",
+              "url": "http://www.jryj.org.cn/CN/abstract/abstract1673.shtml",
               "toc_online_at": null,
-              "issue": "2026-10",
+              "issue": "2026-11",
               "url_scope": "article_detail",
               "doi": null,
               "published_at": null,
@@ -946,10 +947,10 @@
               "role": "current_issue"
             },
             {
-              "title": "地缘政治风险、跨境供应链与中国企业债券信用利差",
-              "url": "http://www.jryj.org.cn/CN/abstract/abstract1663.shtml",
+              "title": "结构性分成激励与地方政府债务融资行为——兼论中国宏观部门债务结构变化的财政动因",
+              "url": "http://www.jryj.org.cn/CN/abstract/abstract1674.shtml",
               "toc_online_at": null,
-              "issue": "2026-10",
+              "issue": "2026-11",
               "url_scope": "article_detail",
               "doi": null,
               "published_at": null,
@@ -958,10 +959,10 @@
               "role": "current_issue"
             },
             {
-              "title": "中国企业价格加成和劳动收入份额——基于非中性技术进步视角",
-              "url": "http://www.jryj.org.cn/CN/abstract/abstract1664.shtml",
+              "title": "地方隐性债务扩张会影响货币政策传导效率吗？——基于地市数据与企业投资的实证研究",
+              "url": "http://www.jryj.org.cn/CN/abstract/abstract1675.shtml",
               "toc_online_at": null,
-              "issue": "2026-10",
+              "issue": "2026-11",
               "url_scope": "article_detail",
               "doi": null,
               "published_at": null,
@@ -970,10 +971,10 @@
               "role": "current_issue"
             },
             {
-              "title": "贸易冲突下企业提前布局战略性新兴产业的韧性效应——基于美国对华出口管制的场景",
-              "url": "http://www.jryj.org.cn/CN/abstract/abstract1665.shtml",
+              "title": "20世纪30—40年代中国的固定汇率和汇率危机",
+              "url": "http://www.jryj.org.cn/CN/abstract/abstract1676.shtml",
               "toc_online_at": null,
-              "issue": "2026-10",
+              "issue": "2026-11",
               "url_scope": "article_detail",
               "doi": null,
               "published_at": null,
@@ -982,10 +983,10 @@
               "role": "current_issue"
             },
             {
-              "title": "外贸下乡:自贸试验区农村劳动力增收效应的空间断点研究",
-              "url": "http://www.jryj.org.cn/CN/abstract/abstract1666.shtml",
+              "title": "职工基本养老保险缴费基数的代际流动效应:理论与实证",
+              "url": "http://www.jryj.org.cn/CN/abstract/abstract1677.shtml",
               "toc_online_at": null,
-              "issue": "2026-10",
+              "issue": "2026-11",
               "url_scope": "article_detail",
               "doi": null,
               "published_at": null,
@@ -994,10 +995,10 @@
               "role": "current_issue"
             },
             {
-              "title": "股权结构的流动性冲击敞口如何影响债券信用利差——基于不确定性风险和治理效应视角的检验",
-              "url": "http://www.jryj.org.cn/CN/abstract/abstract1667.shtml",
+              "title": "绿色债券的经营风险缓释效应研究——基于风险分担与风险管理视角",
+              "url": "http://www.jryj.org.cn/CN/abstract/abstract1678.shtml",
               "toc_online_at": null,
-              "issue": "2026-10",
+              "issue": "2026-11",
               "url_scope": "article_detail",
               "doi": null,
               "published_at": null,
@@ -1006,10 +1007,10 @@
               "role": "current_issue"
             },
             {
-              "title": "数据共享与企业创新——来自用户数字足迹的证据",
-              "url": "http://www.jryj.org.cn/CN/abstract/abstract1668.shtml",
+              "title": "ESG、纵向一体化与产业链尾部风险",
+              "url": "http://www.jryj.org.cn/CN/abstract/abstract1679.shtml",
               "toc_online_at": null,
-              "issue": "2026-10",
+              "issue": "2026-11",
               "url_scope": "article_detail",
               "doi": null,
               "published_at": null,
@@ -1018,10 +1019,10 @@
               "role": "current_issue"
             },
             {
-              "title": "公共数据开放有助于破解银行业小微企业贷款“三元悖论”难题吗？",
-              "url": "http://www.jryj.org.cn/CN/abstract/abstract1669.shtml",
+              "title": "贷款年化利率明示政策和金融消费者保护——基于行为经济学的视角",
+              "url": "http://www.jryj.org.cn/CN/abstract/abstract1680.shtml",
               "toc_online_at": null,
-              "issue": "2026-10",
+              "issue": "2026-11",
               "url_scope": "article_detail",
               "doi": null,
               "published_at": null,
@@ -1030,10 +1031,10 @@
               "role": "current_issue"
             },
             {
-              "title": "分化之谜:绿色信贷纳入MPA考核如何影响工业企业风险承担能力",
-              "url": "http://www.jryj.org.cn/CN/abstract/abstract1670.shtml",
+              "title": "市场监管水平与技术创新——基于行政处罚数据的经验分析",
+              "url": "http://www.jryj.org.cn/CN/abstract/abstract1681.shtml",
               "toc_online_at": null,
-              "issue": "2026-10",
+              "issue": "2026-11",
               "url_scope": "article_detail",
               "doi": null,
               "published_at": null,
@@ -1042,10 +1043,10 @@
               "role": "current_issue"
             },
             {
-              "title": "企业“主动”披露违规的短期溢出效应研究——来自同行企业信息披露改善的经验证据",
-              "url": "http://www.jryj.org.cn/CN/abstract/abstract1671.shtml",
+              "title": "IPO申购资金冻结对固定收益市场冲击研究",
+              "url": "http://www.jryj.org.cn/CN/abstract/abstract1682.shtml",
               "toc_online_at": null,
-              "issue": "2026-10",
+              "issue": "2026-11",
               "url_scope": "article_detail",
               "doi": null,
               "published_at": null,
@@ -1054,10 +1055,10 @@
               "role": "current_issue"
             },
             {
-              "title": "市场化退市改革中的价格压力机制研究——基于一元退市“磁吸效应”的微观证据",
-              "url": "http://www.jryj.org.cn/CN/abstract/abstract1672.shtml",
+              "title": "技术变革下的基金能力——基金能适应量化交易的冲击吗？",
+              "url": "http://www.jryj.org.cn/CN/abstract/abstract1683.shtml",
               "toc_online_at": null,
-              "issue": "2026-10",
+              "issue": "2026-11",
               "url_scope": "article_detail",
               "doi": null,
               "published_at": null,
@@ -1070,7 +1071,7 @@
             {
               "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
               "status": "parsed_rows",
-              "issue": "2026-10",
+              "issue": "2026-11",
               "row_count": 11
             }
           ],
@@ -1099,7 +1100,7 @@
           "journal": "国际贸易问题",
           "source_kind": "publisher",
           "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-14T01:53:48.241243+00:00",
+          "checked_at": "2026-12-15T07:38:20.397123+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1251,7 +1252,7 @@
           "journal": "世界经济研究",
           "source_kind": "publisher",
           "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-14T01:53:48.241243+00:00",
+          "checked_at": "2026-12-15T07:38:20.397123+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1389,17 +1390,27 @@
         }
       },
       "ncpssd_topic_index": {
-        "status": "ok",
-        "queries_ok": 8,
+        "status": "degraded",
+        "queries_ok": 7,
         "queries_total": 8,
-        "records": 20,
-        "errors": []
+        "records": 12,
+        "errors": [
+          "对外直接投资: TimeoutError: The read operation timed out"
+        ]
       }
     }
   },
-  "scanned_candidates": 346,
-  "prefilter_pass_count": 10,
+  "scanned_candidates": 405,
+  "prefilter_pass_count": 8,
   "prefilter_diagnostics": [
+    {
+      "title": "Patient capital and the investment–financing maturity mismatch of firms: Evidence from government guidance funds in China",
+      "project": "P0",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-14",
+      "url": "https://doi.org/10.21203/rs.3.rs-10787167/v1"
+    },
     {
       "title": "The Impact of Heterogeneous Patient Capital upon Corporate Breakthrough Innovation",
       "project": "P0",
@@ -1407,38 +1418,6 @@
       "source": "crossref",
       "event_at": "2026-12-12",
       "url": "https://doi.org/10.1016/j.eap.2026.12.031"
-    },
-    {
-      "title": "Supply Chain Resilience in the Era of Geopolitical Uncertainty: A Mixed-Methods Investigation of Strategic Responses to Global Disruptions",
-      "project": "P1",
-      "score": 60,
-      "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.63620/mkjscelo.2026.1027"
-    },
-    {
-      "title": "The impact of digital dynamic capabilities and smart logistics capabilities on supply chain resilience: The mediating role of decision intelligence",
-      "project": "P1",
-      "score": 55,
-      "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.5267/j.jpm.2026.12.002"
-    },
-    {
-      "title": "Accelerated development of high-strength steels with a focus on supply chain resilience and Global Warming Potential",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.1080/26889277.2026.2764444"
-    },
-    {
-      "title": "Artificial Intelligence Enabled SAP S/4HANA Integration and Supply Chain Resilience among Pharmaceutical Industry",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.65521/jah.v4i1s.283"
     },
     {
       "title": "Artificial intelligence and supply chain resilience in the automotive industry: a systematic literature-based analysis",
@@ -1449,81 +1428,203 @@
       "url": "https://doi.org/10.1108/lore-10-2025-0144"
     },
     {
-      "title": "Digital Supply Chain Integration and Its Impact on Supply Chain Resilience and Organisational Performance",
+      "title": "Supply Chain Resilience and Performance Requirement Disciplines: Vietnam’s Legal Challenges Under WTO Law and the Path Through Interpretative Evolution",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.63544/ijss.v5i6.353"
+      "event_at": "2026-12-14",
+      "url": "https://doi.org/10.3390/laws15060199"
     },
     {
-      "title": "How inter-organizational justice influences supply chain resilience: the moderating role of artificial intelligence capability",
+      "title": "The Impact of China's Degree of Opening-Up on Corporate Supply Chain Resilience",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.1108/imds-06-2026-1185"
+      "event_at": "2026-12-15",
+      "url": "https://doi.org/10.54254/2754-1169/2026.bh40235"
+    },
+    {
+      "title": "The Impact of Digital-Intelligent Transformation on Corporate Supply Chain Resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-15",
+      "url": "https://doi.org/10.54097/6ydh1j11"
+    },
+    {
+      "title": "Resource Nationalism, Geopolitical Alignment, and Strategic Value-Chain Upgrading: How Industrial Downstream Mandates Reshape Foreign Direct Investment and Firm Productivity",
+      "project": "P1",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-15",
+      "url": "https://doi.org/10.61996/economy.v4i2.162"
+    },
+    {
+      "title": "Multiobjective Optimization of Regional Supply Chain Reconfiguration for Chinese Multinational Firms under Geopolitical Shocks",
+      "project": "P1",
+      "score": 40,
+      "source": "crossref",
+      "event_at": "2026-12-15",
+      "url": "https://doi.org/10.54254/2755-2721/2027.po40148"
     }
   ],
   "new_candidates": [
     {
-      "id": "doi:10.5267/j.jpm.2026.12.002",
-      "title": "The impact of digital dynamic capabilities and smart logistics capabilities on supply chain resilience: The mediating role of decision intelligence",
+      "id": "doi:10.21203/rs.3.rs-10787167/v1",
+      "title": "Patient capital and the investment–financing maturity mismatch of firms: Evidence from government guidance funds in China",
       "authors": [
-        "Khaldoon Khawaldeh",
-        "Esraa Alawamleh",
-        "Majed Mohammad Al-rahahleh",
-        "Saba Alsatari",
-        "Saja Jamil Mohammad AlRawashdeh",
-        "Areej Hijazin"
+        "Xuhui Ding",
+        "Haijiang Chen",
+        "Shubin Wang"
       ],
-      "url": "https://doi.org/10.5267/j.jpm.2026.12.002",
-      "doi": "10.5267/j.jpm.2026.12.002",
+      "url": "https://doi.org/10.21203/rs.3.rs-10787167/v1",
+      "doi": "10.21203/rs.3.rs-10787167/v1",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "Journal of Project Management",
-      "type": "journal-article",
-      "published_at": "2026-01-01",
-      "metadata_created_at": "2026-12-11",
-      "event_at": "2026-12-11",
+      "venue": "",
+      "type": "posted-content",
+      "published_at": "2026-12-14",
+      "metadata_created_at": "2026-12-14",
+      "event_at": "2026-12-14",
       "event_type": "crossref_registration",
       "version": "",
-      "project": "P1",
+      "project": "P0",
       "eligible": true,
-      "prefilter_score": 55,
-      "alternate_ids": [
-        "doi:10.5267/j.jpm.2026.12.002"
-      ],
+      "prefilter_score": 45,
       "change": "new"
     },
     {
-      "id": "doi:10.1108/lore-10-2025-0144",
-      "title": "Artificial intelligence and supply chain resilience in the automotive industry: a systematic literature-based analysis",
+      "id": "doi:10.3390/laws15060199",
+      "title": "Supply Chain Resilience and Performance Requirement Disciplines: Vietnam’s Legal Challenges Under WTO Law and the Path Through Interpretative Evolution",
       "authors": [
-        "Oussama Ferraa",
-        "Badr Touzi"
+        "Thi Mai Thuong Nguyen",
+        "Sumei Yu"
       ],
-      "url": "https://doi.org/10.1108/lore-10-2025-0144",
-      "doi": "10.1108/lore-10-2025-0144",
+      "url": "https://doi.org/10.3390/laws15060199",
+      "doi": "10.3390/laws15060199",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "Logistics Research",
+      "venue": "Laws",
       "type": "journal-article",
-      "published_at": "2026-12-15",
-      "metadata_created_at": "2026-12-13",
-      "event_at": "2026-12-13",
+      "published_at": "2026-12-13",
+      "metadata_created_at": "2026-12-14",
+      "event_at": "2026-12-14",
       "event_type": "crossref_registration",
       "version": "",
       "project": "P1",
       "eligible": true,
       "prefilter_score": 50,
       "alternate_ids": [
-        "doi:10.1108/lore-10-2025-0144"
+        "doi:10.3390/laws15060199"
       ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.54254/2754-1169/2026.bh40235",
+      "title": "The Impact of China's Degree of Opening-Up on Corporate Supply Chain Resilience",
+      "authors": [
+        "Shenxin Wang"
+      ],
+      "url": "https://doi.org/10.54254/2754-1169/2026.bh40235",
+      "doi": "10.54254/2754-1169/2026.bh40235",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Advances in Economics, Management and Political Sciences",
+      "type": "journal-article",
+      "published_at": "2026-12-15",
+      "metadata_created_at": "2026-12-15",
+      "event_at": "2026-12-15",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.54254/2754-1169/2026.bh40235"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.54097/6ydh1j11",
+      "title": "The Impact of Digital-Intelligent Transformation on Corporate Supply Chain Resilience",
+      "authors": [
+        "Tengfei Wang",
+        "Zhiqiang Zhou"
+      ],
+      "url": "https://doi.org/10.54097/6ydh1j11",
+      "doi": "10.54097/6ydh1j11",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Frontiers in Business, Economics and Management",
+      "type": "journal-article",
+      "published_at": "2026-12-14",
+      "metadata_created_at": "2026-12-15",
+      "event_at": "2026-12-15",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.54097/6ydh1j11"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.61996/economy.v4i2.162",
+      "title": "Resource Nationalism, Geopolitical Alignment, and Strategic Value-Chain Upgrading: How Industrial Downstream Mandates Reshape Foreign Direct Investment and Firm Productivity",
+      "authors": [
+        "Emir Abdullah",
+        "Jasmine Alieva"
+      ],
+      "url": "https://doi.org/10.61996/economy.v4i2.162",
+      "doi": "10.61996/economy.v4i2.162",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Enigma in Economics",
+      "type": "journal-article",
+      "published_at": "2026-12-01",
+      "metadata_created_at": "2026-12-15",
+      "event_at": "2026-12-15",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 45,
+      "change": "new"
+    },
+    {
+      "id": "doi:10.54254/2755-2721/2027.po40148",
+      "title": "Multiobjective Optimization of Regional Supply Chain Reconfiguration for Chinese Multinational Firms under Geopolitical Shocks",
+      "authors": [
+        "Yuwei Li"
+      ],
+      "url": "https://doi.org/10.54254/2755-2721/2027.po40148",
+      "doi": "10.54254/2755-2721/2027.po40148",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Applied and Computational Engineering",
+      "type": "journal-article",
+      "published_at": "2026-12-15",
+      "metadata_created_at": "2026-12-15",
+      "event_at": "2026-12-15",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 40,
       "change": "new"
     }
   ],
@@ -1533,7 +1634,7 @@
       "journal": "经济研究",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-      "checked_at": "2026-12-14T01:53:48.241243+00:00",
+      "checked_at": "2026-12-15T07:38:20.397123+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -1730,7 +1831,7 @@
       "journal": "中国工业经济",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-      "checked_at": "2026-12-14T01:53:48.241243+00:00",
+      "checked_at": "2026-12-15T07:38:20.397123+00:00",
       "status": "ok",
       "issue": "2026-09",
       "issue_date": null,
@@ -1899,7 +2000,7 @@
       "journal": "管理世界",
       "source_kind": "catalog",
       "url": "https://www.cqvip.com/journal/95499X/95499X",
-      "checked_at": "2026-12-14T01:53:48.241243+00:00",
+      "checked_at": "2026-12-15T07:38:20.397123+00:00",
       "status": "rss_only",
       "issue": "2026-11",
       "issue_date": null,
@@ -1957,7 +2058,7 @@
       "journal": "世界经济",
       "source_kind": "publisher",
       "url": "https://sjjj.magtech.com.cn/CN/home",
-      "checked_at": "2026-12-14T01:53:48.241243+00:00",
+      "checked_at": "2026-12-15T07:38:20.397123+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": "2026-12-10",
@@ -2084,7 +2185,7 @@
       "journal": "数量经济技术经济研究",
       "source_kind": "publisher",
       "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-      "checked_at": "2026-12-14T01:53:48.241243+00:00",
+      "checked_at": "2026-12-15T07:38:20.397123+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2235,7 +2336,7 @@
       "journal": "财经研究",
       "source_kind": "publisher",
       "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-      "checked_at": "2026-12-14T01:53:48.241243+00:00",
+      "checked_at": "2026-12-15T07:38:20.397123+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -2415,18 +2516,18 @@
       "journal": "金融研究",
       "source_kind": "publisher",
       "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-      "checked_at": "2026-12-14T01:53:48.241243+00:00",
+      "checked_at": "2026-12-15T07:38:20.397123+00:00",
       "status": "ok",
-      "issue": "2026-10",
-      "issue_date": "2026-10-25",
+      "issue": "2026-11",
+      "issue_date": "2026-11-25",
       "article_count": 11,
       "last_known_issue": "2026-10",
       "article_snapshot": [
         {
-          "title": "银行资产负债结构、放贷能力与货币政策传导效果——基于政府债券增持的视角",
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1662.shtml",
+          "title": "人大债务监督法制化与地方政府债务风险释放",
+          "url": "http://www.jryj.org.cn/CN/abstract/abstract1673.shtml",
           "toc_online_at": null,
-          "issue": "2026-10",
+          "issue": "2026-11",
           "url_scope": "article_detail",
           "doi": null,
           "published_at": null,
@@ -2435,10 +2536,10 @@
           "role": "current_issue"
         },
         {
-          "title": "地缘政治风险、跨境供应链与中国企业债券信用利差",
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1663.shtml",
+          "title": "结构性分成激励与地方政府债务融资行为——兼论中国宏观部门债务结构变化的财政动因",
+          "url": "http://www.jryj.org.cn/CN/abstract/abstract1674.shtml",
           "toc_online_at": null,
-          "issue": "2026-10",
+          "issue": "2026-11",
           "url_scope": "article_detail",
           "doi": null,
           "published_at": null,
@@ -2447,10 +2548,10 @@
           "role": "current_issue"
         },
         {
-          "title": "中国企业价格加成和劳动收入份额——基于非中性技术进步视角",
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1664.shtml",
+          "title": "地方隐性债务扩张会影响货币政策传导效率吗？——基于地市数据与企业投资的实证研究",
+          "url": "http://www.jryj.org.cn/CN/abstract/abstract1675.shtml",
           "toc_online_at": null,
-          "issue": "2026-10",
+          "issue": "2026-11",
           "url_scope": "article_detail",
           "doi": null,
           "published_at": null,
@@ -2459,10 +2560,10 @@
           "role": "current_issue"
         },
         {
-          "title": "贸易冲突下企业提前布局战略性新兴产业的韧性效应——基于美国对华出口管制的场景",
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1665.shtml",
+          "title": "20世纪30—40年代中国的固定汇率和汇率危机",
+          "url": "http://www.jryj.org.cn/CN/abstract/abstract1676.shtml",
           "toc_online_at": null,
-          "issue": "2026-10",
+          "issue": "2026-11",
           "url_scope": "article_detail",
           "doi": null,
           "published_at": null,
@@ -2471,10 +2572,10 @@
           "role": "current_issue"
         },
         {
-          "title": "外贸下乡:自贸试验区农村劳动力增收效应的空间断点研究",
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1666.shtml",
+          "title": "职工基本养老保险缴费基数的代际流动效应:理论与实证",
+          "url": "http://www.jryj.org.cn/CN/abstract/abstract1677.shtml",
           "toc_online_at": null,
-          "issue": "2026-10",
+          "issue": "2026-11",
           "url_scope": "article_detail",
           "doi": null,
           "published_at": null,
@@ -2483,10 +2584,10 @@
           "role": "current_issue"
         },
         {
-          "title": "股权结构的流动性冲击敞口如何影响债券信用利差——基于不确定性风险和治理效应视角的检验",
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1667.shtml",
+          "title": "绿色债券的经营风险缓释效应研究——基于风险分担与风险管理视角",
+          "url": "http://www.jryj.org.cn/CN/abstract/abstract1678.shtml",
           "toc_online_at": null,
-          "issue": "2026-10",
+          "issue": "2026-11",
           "url_scope": "article_detail",
           "doi": null,
           "published_at": null,
@@ -2495,10 +2596,10 @@
           "role": "current_issue"
         },
         {
-          "title": "数据共享与企业创新——来自用户数字足迹的证据",
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1668.shtml",
+          "title": "ESG、纵向一体化与产业链尾部风险",
+          "url": "http://www.jryj.org.cn/CN/abstract/abstract1679.shtml",
           "toc_online_at": null,
-          "issue": "2026-10",
+          "issue": "2026-11",
           "url_scope": "article_detail",
           "doi": null,
           "published_at": null,
@@ -2507,10 +2608,10 @@
           "role": "current_issue"
         },
         {
-          "title": "公共数据开放有助于破解银行业小微企业贷款“三元悖论”难题吗？",
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1669.shtml",
+          "title": "贷款年化利率明示政策和金融消费者保护——基于行为经济学的视角",
+          "url": "http://www.jryj.org.cn/CN/abstract/abstract1680.shtml",
           "toc_online_at": null,
-          "issue": "2026-10",
+          "issue": "2026-11",
           "url_scope": "article_detail",
           "doi": null,
           "published_at": null,
@@ -2519,10 +2620,10 @@
           "role": "current_issue"
         },
         {
-          "title": "分化之谜:绿色信贷纳入MPA考核如何影响工业企业风险承担能力",
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1670.shtml",
+          "title": "市场监管水平与技术创新——基于行政处罚数据的经验分析",
+          "url": "http://www.jryj.org.cn/CN/abstract/abstract1681.shtml",
           "toc_online_at": null,
-          "issue": "2026-10",
+          "issue": "2026-11",
           "url_scope": "article_detail",
           "doi": null,
           "published_at": null,
@@ -2531,10 +2632,10 @@
           "role": "current_issue"
         },
         {
-          "title": "企业“主动”披露违规的短期溢出效应研究——来自同行企业信息披露改善的经验证据",
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1671.shtml",
+          "title": "IPO申购资金冻结对固定收益市场冲击研究",
+          "url": "http://www.jryj.org.cn/CN/abstract/abstract1682.shtml",
           "toc_online_at": null,
-          "issue": "2026-10",
+          "issue": "2026-11",
           "url_scope": "article_detail",
           "doi": null,
           "published_at": null,
@@ -2543,10 +2644,10 @@
           "role": "current_issue"
         },
         {
-          "title": "市场化退市改革中的价格压力机制研究——基于一元退市“磁吸效应”的微观证据",
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1672.shtml",
+          "title": "技术变革下的基金能力——基金能适应量化交易的冲击吗？",
+          "url": "http://www.jryj.org.cn/CN/abstract/abstract1683.shtml",
           "toc_online_at": null,
-          "issue": "2026-10",
+          "issue": "2026-11",
           "url_scope": "article_detail",
           "doi": null,
           "published_at": null,
@@ -2559,7 +2660,7 @@
         {
           "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
           "status": "parsed_rows",
-          "issue": "2026-10",
+          "issue": "2026-11",
           "row_count": 11
         }
       ],
@@ -2588,7 +2689,7 @@
       "journal": "国际贸易问题",
       "source_kind": "publisher",
       "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-14T01:53:48.241243+00:00",
+      "checked_at": "2026-12-15T07:38:20.397123+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2740,7 +2841,7 @@
       "journal": "世界经济研究",
       "source_kind": "publisher",
       "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-14T01:53:48.241243+00:00",
+      "checked_at": "2026-12-15T07:38:20.397123+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2877,6 +2978,227 @@
       }
     }
   },
-  "chinese_new_candidates": [],
+  "chinese_new_candidates": [
+    {
+      "id": "journal:financial_research:bb34e195265b942a",
+      "title": "人大债务监督法制化与地方政府债务风险释放",
+      "authors": null,
+      "pages": null,
+      "url_scope": "article_detail",
+      "journal": "金融研究",
+      "url": "http://www.jryj.org.cn/CN/abstract/abstract1673.shtml",
+      "source": "chinese_journal_toc",
+      "source_kind": "publisher",
+      "issue": "2026-11",
+      "issue_date": "2026-11-25",
+      "published_at": null,
+      "toc_online_at": null,
+      "doi": null,
+      "first_observed_at": "2026-12-15",
+      "event_type": "first_seen_in_toc",
+      "date_verified": false,
+      "note": "TOC online date may differ from article detail publication date; verify both."
+    },
+    {
+      "id": "journal:financial_research:06cb21dcc216d17f",
+      "title": "结构性分成激励与地方政府债务融资行为——兼论中国宏观部门债务结构变化的财政动因",
+      "authors": null,
+      "pages": null,
+      "url_scope": "article_detail",
+      "journal": "金融研究",
+      "url": "http://www.jryj.org.cn/CN/abstract/abstract1674.shtml",
+      "source": "chinese_journal_toc",
+      "source_kind": "publisher",
+      "issue": "2026-11",
+      "issue_date": "2026-11-25",
+      "published_at": null,
+      "toc_online_at": null,
+      "doi": null,
+      "first_observed_at": "2026-12-15",
+      "event_type": "first_seen_in_toc",
+      "date_verified": false,
+      "note": "TOC online date may differ from article detail publication date; verify both."
+    },
+    {
+      "id": "journal:financial_research:c9c3b55f03028849",
+      "title": "地方隐性债务扩张会影响货币政策传导效率吗？——基于地市数据与企业投资的实证研究",
+      "authors": null,
+      "pages": null,
+      "url_scope": "article_detail",
+      "journal": "金融研究",
+      "url": "http://www.jryj.org.cn/CN/abstract/abstract1675.shtml",
+      "source": "chinese_journal_toc",
+      "source_kind": "publisher",
+      "issue": "2026-11",
+      "issue_date": "2026-11-25",
+      "published_at": null,
+      "toc_online_at": null,
+      "doi": null,
+      "first_observed_at": "2026-12-15",
+      "event_type": "first_seen_in_toc",
+      "date_verified": false,
+      "note": "TOC online date may differ from article detail publication date; verify both."
+    },
+    {
+      "id": "journal:financial_research:9371cbb011467590",
+      "title": "20世纪30—40年代中国的固定汇率和汇率危机",
+      "authors": null,
+      "pages": null,
+      "url_scope": "article_detail",
+      "journal": "金融研究",
+      "url": "http://www.jryj.org.cn/CN/abstract/abstract1676.shtml",
+      "source": "chinese_journal_toc",
+      "source_kind": "publisher",
+      "issue": "2026-11",
+      "issue_date": "2026-11-25",
+      "published_at": null,
+      "toc_online_at": null,
+      "doi": null,
+      "first_observed_at": "2026-12-15",
+      "event_type": "first_seen_in_toc",
+      "date_verified": false,
+      "note": "TOC online date may differ from article detail publication date; verify both."
+    },
+    {
+      "id": "journal:financial_research:3042249e1673cab8",
+      "title": "职工基本养老保险缴费基数的代际流动效应:理论与实证",
+      "authors": null,
+      "pages": null,
+      "url_scope": "article_detail",
+      "journal": "金融研究",
+      "url": "http://www.jryj.org.cn/CN/abstract/abstract1677.shtml",
+      "source": "chinese_journal_toc",
+      "source_kind": "publisher",
+      "issue": "2026-11",
+      "issue_date": "2026-11-25",
+      "published_at": null,
+      "toc_online_at": null,
+      "doi": null,
+      "first_observed_at": "2026-12-15",
+      "event_type": "first_seen_in_toc",
+      "date_verified": false,
+      "note": "TOC online date may differ from article detail publication date; verify both."
+    },
+    {
+      "id": "journal:financial_research:9fead2422572bc22",
+      "title": "绿色债券的经营风险缓释效应研究——基于风险分担与风险管理视角",
+      "authors": null,
+      "pages": null,
+      "url_scope": "article_detail",
+      "journal": "金融研究",
+      "url": "http://www.jryj.org.cn/CN/abstract/abstract1678.shtml",
+      "source": "chinese_journal_toc",
+      "source_kind": "publisher",
+      "issue": "2026-11",
+      "issue_date": "2026-11-25",
+      "published_at": null,
+      "toc_online_at": null,
+      "doi": null,
+      "first_observed_at": "2026-12-15",
+      "event_type": "first_seen_in_toc",
+      "date_verified": false,
+      "note": "TOC online date may differ from article detail publication date; verify both."
+    },
+    {
+      "id": "journal:financial_research:8b23005b47569c5e",
+      "title": "ESG、纵向一体化与产业链尾部风险",
+      "authors": null,
+      "pages": null,
+      "url_scope": "article_detail",
+      "journal": "金融研究",
+      "url": "http://www.jryj.org.cn/CN/abstract/abstract1679.shtml",
+      "source": "chinese_journal_toc",
+      "source_kind": "publisher",
+      "issue": "2026-11",
+      "issue_date": "2026-11-25",
+      "published_at": null,
+      "toc_online_at": null,
+      "doi": null,
+      "first_observed_at": "2026-12-15",
+      "event_type": "first_seen_in_toc",
+      "date_verified": false,
+      "note": "TOC online date may differ from article detail publication date; verify both."
+    },
+    {
+      "id": "journal:financial_research:359ee92db39b2682",
+      "title": "贷款年化利率明示政策和金融消费者保护——基于行为经济学的视角",
+      "authors": null,
+      "pages": null,
+      "url_scope": "article_detail",
+      "journal": "金融研究",
+      "url": "http://www.jryj.org.cn/CN/abstract/abstract1680.shtml",
+      "source": "chinese_journal_toc",
+      "source_kind": "publisher",
+      "issue": "2026-11",
+      "issue_date": "2026-11-25",
+      "published_at": null,
+      "toc_online_at": null,
+      "doi": null,
+      "first_observed_at": "2026-12-15",
+      "event_type": "first_seen_in_toc",
+      "date_verified": false,
+      "note": "TOC online date may differ from article detail publication date; verify both."
+    },
+    {
+      "id": "journal:financial_research:74f9317beccd7123",
+      "title": "市场监管水平与技术创新——基于行政处罚数据的经验分析",
+      "authors": null,
+      "pages": null,
+      "url_scope": "article_detail",
+      "journal": "金融研究",
+      "url": "http://www.jryj.org.cn/CN/abstract/abstract1681.shtml",
+      "source": "chinese_journal_toc",
+      "source_kind": "publisher",
+      "issue": "2026-11",
+      "issue_date": "2026-11-25",
+      "published_at": null,
+      "toc_online_at": null,
+      "doi": null,
+      "first_observed_at": "2026-12-15",
+      "event_type": "first_seen_in_toc",
+      "date_verified": false,
+      "note": "TOC online date may differ from article detail publication date; verify both."
+    },
+    {
+      "id": "journal:financial_research:c6fa54958d6105e8",
+      "title": "IPO申购资金冻结对固定收益市场冲击研究",
+      "authors": null,
+      "pages": null,
+      "url_scope": "article_detail",
+      "journal": "金融研究",
+      "url": "http://www.jryj.org.cn/CN/abstract/abstract1682.shtml",
+      "source": "chinese_journal_toc",
+      "source_kind": "publisher",
+      "issue": "2026-11",
+      "issue_date": "2026-11-25",
+      "published_at": null,
+      "toc_online_at": null,
+      "doi": null,
+      "first_observed_at": "2026-12-15",
+      "event_type": "first_seen_in_toc",
+      "date_verified": false,
+      "note": "TOC online date may differ from article detail publication date; verify both."
+    },
+    {
+      "id": "journal:financial_research:382e5fceb7d76562",
+      "title": "技术变革下的基金能力——基金能适应量化交易的冲击吗？",
+      "authors": null,
+      "pages": null,
+      "url_scope": "article_detail",
+      "journal": "金融研究",
+      "url": "http://www.jryj.org.cn/CN/abstract/abstract1683.shtml",
+      "source": "chinese_journal_toc",
+      "source_kind": "publisher",
+      "issue": "2026-11",
+      "issue_date": "2026-11-25",
+      "published_at": null,
+      "toc_online_at": null,
+      "doi": null,
+      "first_observed_at": "2026-12-15",
+      "event_type": "first_seen_in_toc",
+      "date_verified": false,
+      "note": "TOC online date may differ from article detail publication date; verify both."
+    }
+  ],
   "chinese_historical_backfill_leads": []
 }

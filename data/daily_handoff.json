@@ -1,83 +1,354 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-14T01:57:01.432985+00:00",
-  "window_start": "2026-12-12T01:57:01.432985+00:00",
-  "run_id": "49194705946",
-  "head_sha": "e685ee21259784283a4de7bd15a598dc83259744",
+  "built_at": "2026-12-15T07:42:39.561522+00:00",
+  "window_start": "2026-12-13T07:42:39.561522+00:00",
+  "run_id": "49489748891",
+  "head_sha": "6fcbc8402919b82e4bdf4c6d353aefdb4d277477",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-14T01:53:48Z",
-  "latest_blob_sha": "fc1325461fa261cd9de0a53c32871a2a6411b215",
+  "scan_started_at": "2026-12-15T07:38:20Z",
+  "latest_blob_sha": "0c504410c1b9a85d24e779063a6bf7236ccd96f2",
   "current": {
-    "generated_at": "2026-12-14T01:53:48.241243+00:00",
+    "generated_at": "2026-12-15T07:38:20.397123+00:00",
     "status": "degraded",
-    "since": "2026-12-11",
-    "scanned_candidates": 346,
-    "prefilter_pass_count": 10,
+    "since": "2026-12-12",
+    "scanned_candidates": 405,
+    "prefilter_pass_count": 8,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.5267/j.jpm.2026.12.002",
-        "title": "The impact of digital dynamic capabilities and smart logistics capabilities on supply chain resilience: The mediating role of decision intelligence",
+        "id": "doi:10.21203/rs.3.rs-10787167/v1",
+        "title": "Patient capital and the investment–financing maturity mismatch of firms: Evidence from government guidance funds in China",
         "authors": [
-          "Khaldoon Khawaldeh",
-          "Esraa Alawamleh",
-          "Majed Mohammad Al-rahahleh",
-          "Saba Alsatari",
-          "Saja Jamil Mohammad AlRawashdeh",
-          "Areej Hijazin"
+          "Xuhui Ding",
+          "Haijiang Chen",
+          "Shubin Wang"
         ],
-        "url": "https://doi.org/10.5267/j.jpm.2026.12.002",
-        "doi": "10.5267/j.jpm.2026.12.002",
+        "url": "https://doi.org/10.21203/rs.3.rs-10787167/v1",
+        "doi": "10.21203/rs.3.rs-10787167/v1",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Journal of Project Management",
-        "type": "journal-article",
-        "published_at": "2026-01-01",
-        "metadata_created_at": "2026-12-11",
-        "event_at": "2026-12-11",
+        "venue": "",
+        "type": "posted-content",
+        "published_at": "2026-12-14",
+        "metadata_created_at": "2026-12-14",
+        "event_at": "2026-12-14",
         "event_type": "crossref_registration",
         "version": "",
-        "project": "P1",
-        "prefilter_score": 55,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.5267/j.jpm.2026.12.002"
-        ]
+        "project": "P0",
+        "prefilter_score": 45,
+        "change": "new"
       },
       {
-        "id": "doi:10.1108/lore-10-2025-0144",
-        "title": "Artificial intelligence and supply chain resilience in the automotive industry: a systematic literature-based analysis",
+        "id": "doi:10.3390/laws15060199",
+        "title": "Supply Chain Resilience and Performance Requirement Disciplines: Vietnam’s Legal Challenges Under WTO Law and the Path Through Interpretative Evolution",
         "authors": [
-          "Oussama Ferraa",
-          "Badr Touzi"
+          "Thi Mai Thuong Nguyen",
+          "Sumei Yu"
         ],
-        "url": "https://doi.org/10.1108/lore-10-2025-0144",
-        "doi": "10.1108/lore-10-2025-0144",
+        "url": "https://doi.org/10.3390/laws15060199",
+        "doi": "10.3390/laws15060199",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Logistics Research",
+        "venue": "Laws",
         "type": "journal-article",
-        "published_at": "2026-12-15",
-        "metadata_created_at": "2026-12-13",
-        "event_at": "2026-12-13",
+        "published_at": "2026-12-13",
+        "metadata_created_at": "2026-12-14",
+        "event_at": "2026-12-14",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
         "prefilter_score": 50,
         "change": "new",
         "alternate_ids": [
-          "doi:10.1108/lore-10-2025-0144"
+          "doi:10.3390/laws15060199"
         ]
+      },
+      {
+        "id": "doi:10.54254/2754-1169/2026.bh40235",
+        "title": "The Impact of China's Degree of Opening-Up on Corporate Supply Chain Resilience",
+        "authors": [
+          "Shenxin Wang"
+        ],
+        "url": "https://doi.org/10.54254/2754-1169/2026.bh40235",
+        "doi": "10.54254/2754-1169/2026.bh40235",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Advances in Economics, Management and Political Sciences",
+        "type": "journal-article",
+        "published_at": "2026-12-15",
+        "metadata_created_at": "2026-12-15",
+        "event_at": "2026-12-15",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.54254/2754-1169/2026.bh40235"
+        ]
+      },
+      {
+        "id": "doi:10.54097/6ydh1j11",
+        "title": "The Impact of Digital-Intelligent Transformation on Corporate Supply Chain Resilience",
+        "authors": [
+          "Tengfei Wang",
+          "Zhiqiang Zhou"
+        ],
+        "url": "https://doi.org/10.54097/6ydh1j11",
+        "doi": "10.54097/6ydh1j11",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Frontiers in Business, Economics and Management",
+        "type": "journal-article",
+        "published_at": "2026-12-14",
+        "metadata_created_at": "2026-12-15",
+        "event_at": "2026-12-15",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.54097/6ydh1j11"
+        ]
+      },
+      {
+        "id": "doi:10.61996/economy.v4i2.162",
+        "title": "Resource Nationalism, Geopolitical Alignment, and Strategic Value-Chain Upgrading: How Industrial Downstream Mandates Reshape Foreign Direct Investment and Firm Productivity",
+        "authors": [
+          "Emir Abdullah",
+          "Jasmine Alieva"
+        ],
+        "url": "https://doi.org/10.61996/economy.v4i2.162",
+        "doi": "10.61996/economy.v4i2.162",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Enigma in Economics",
+        "type": "journal-article",
+        "published_at": "2026-12-01",
+        "metadata_created_at": "2026-12-15",
+        "event_at": "2026-12-15",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 45,
+        "change": "new"
+      },
+      {
+        "id": "doi:10.54254/2755-2721/2027.po40148",
+        "title": "Multiobjective Optimization of Regional Supply Chain Reconfiguration for Chinese Multinational Firms under Geopolitical Shocks",
+        "authors": [
+          "Yuwei Li"
+        ],
+        "url": "https://doi.org/10.54254/2755-2721/2027.po40148",
+        "doi": "10.54254/2755-2721/2027.po40148",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Applied and Computational Engineering",
+        "type": "journal-article",
+        "published_at": "2026-12-15",
+        "metadata_created_at": "2026-12-15",
+        "event_at": "2026-12-15",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 40,
+        "change": "new"
       }
     ],
-    "chinese_new_candidates": [],
+    "chinese_new_candidates": [
+      {
+        "id": "journal:financial_research:bb34e195265b942a",
+        "title": "人大债务监督法制化与地方政府债务风险释放",
+        "authors": null,
+        "url": "http://www.jryj.org.cn/CN/abstract/abstract1673.shtml",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "金融研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-15",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:financial_research:06cb21dcc216d17f",
+        "title": "结构性分成激励与地方政府债务融资行为——兼论中国宏观部门债务结构变化的财政动因",
+        "authors": null,
+        "url": "http://www.jryj.org.cn/CN/abstract/abstract1674.shtml",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "金融研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-15",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:financial_research:c9c3b55f03028849",
+        "title": "地方隐性债务扩张会影响货币政策传导效率吗？——基于地市数据与企业投资的实证研究",
+        "authors": null,
+        "url": "http://www.jryj.org.cn/CN/abstract/abstract1675.shtml",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "金融研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-15",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:financial_research:9371cbb011467590",
+        "title": "20世纪30—40年代中国的固定汇率和汇率危机",
+        "authors": null,
+        "url": "http://www.jryj.org.cn/CN/abstract/abstract1676.shtml",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "金融研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-15",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:financial_research:3042249e1673cab8",
+        "title": "职工基本养老保险缴费基数的代际流动效应:理论与实证",
+        "authors": null,
+        "url": "http://www.jryj.org.cn/CN/abstract/abstract1677.shtml",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "金融研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-15",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:financial_research:9fead2422572bc22",
+        "title": "绿色债券的经营风险缓释效应研究——基于风险分担与风险管理视角",
+        "authors": null,
+        "url": "http://www.jryj.org.cn/CN/abstract/abstract1678.shtml",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "金融研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-15",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:financial_research:8b23005b47569c5e",
+        "title": "ESG、纵向一体化与产业链尾部风险",
+        "authors": null,
+        "url": "http://www.jryj.org.cn/CN/abstract/abstract1679.shtml",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "金融研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-15",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:financial_research:359ee92db39b2682",
+        "title": "贷款年化利率明示政策和金融消费者保护——基于行为经济学的视角",
+        "authors": null,
+        "url": "http://www.jryj.org.cn/CN/abstract/abstract1680.shtml",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "金融研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-15",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:financial_research:74f9317beccd7123",
+        "title": "市场监管水平与技术创新——基于行政处罚数据的经验分析",
+        "authors": null,
+        "url": "http://www.jryj.org.cn/CN/abstract/abstract1681.shtml",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "金融研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-15",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:financial_research:c6fa54958d6105e8",
+        "title": "IPO申购资金冻结对固定收益市场冲击研究",
+        "authors": null,
+        "url": "http://www.jryj.org.cn/CN/abstract/abstract1682.shtml",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "金融研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-15",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:financial_research:382e5fceb7d76562",
+        "title": "技术变革下的基金能力——基金能适应量化交易的冲击吗？",
+        "authors": null,
+        "url": "http://www.jryj.org.cn/CN/abstract/abstract1683.shtml",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "金融研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-15",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      }
+    ],
     "chinese_historical_backfill_leads": []
   },
   "source_status": {
@@ -85,14 +356,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 478,
+      "records": 477,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 0,
+      "records": 30,
       "errors": []
     },
     "chinese_journals": {
@@ -101,17 +372,20 @@
       "queries_total": 9,
       "records": 83,
       "errors": [
-        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok"
+        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok",
+        "NCPSSD topic index: degraded (7/8)"
       ],
       "article_level_ok": 8,
       "article_level_total": 9,
       "rss_health": "degraded",
       "ncpssd_topic_index": {
-        "status": "ok",
-        "queries_ok": 8,
+        "status": "degraded",
+        "queries_ok": 7,
         "queries_total": 8,
-        "records": 20,
-        "errors": []
+        "records": 12,
+        "errors": [
+          "对外直接投资: TimeoutError: The read operation timed out"
+        ]
       }
     }
   },
@@ -401,7 +675,7 @@
     },
     {
       "journal": "金融研究",
-      "issue": "2026-10",
+      "issue": "2026-11",
       "last_known_issue": "2026-10",
       "status": "ok",
       "coverage_kind": "issue_bound_links",
@@ -413,7 +687,7 @@
         {
           "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
           "status": "parsed_rows",
-          "issue": "2026-10",
+          "issue": "2026-11",
           "row_count": 11
         }
       ],
@@ -512,44 +786,20 @@
   ],
   "prefilter_diagnostics": [
     {
+      "title": "Patient capital and the investment–financing maturity mismatch of firms: Evidence from government guidance funds in China",
+      "project": "P0",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-14",
+      "url": "https://doi.org/10.21203/rs.3.rs-10787167/v1"
+    },
+    {
       "title": "The Impact of Heterogeneous Patient Capital upon Corporate Breakthrough Innovation",
       "project": "P0",
       "score": 45,
       "source": "crossref",
       "event_at": "2026-12-12",
       "url": "https://doi.org/10.1016/j.eap.2026.12.031"
-    },
-    {
-      "title": "Supply Chain Resilience in the Era of Geopolitical Uncertainty: A Mixed-Methods Investigation of Strategic Responses to Global Disruptions",
-      "project": "P1",
-      "score": 60,
-      "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.63620/mkjscelo.2026.1027"
-    },
-    {
-      "title": "The impact of digital dynamic capabilities and smart logistics capabilities on supply chain resilience: The mediating role of decision intelligence",
-      "project": "P1",
-      "score": 55,
-      "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.5267/j.jpm.2026.12.002"
-    },
-    {
-      "title": "Accelerated development of high-strength steels with a focus on supply chain resilience and Global Warming Potential",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.1080/26889277.2026.2764444"
-    },
-    {
-      "title": "Artificial Intelligence Enabled SAP S/4HANA Integration and Supply Chain Resilience among Pharmaceutical Industry",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.65521/jah.v4i1s.283"
     },
     {
       "title": "Artificial intelligence and supply chain resilience in the automotive industry: a systematic literature-based analysis",
@@ -560,294 +810,113 @@
       "url": "https://doi.org/10.1108/lore-10-2025-0144"
     },
     {
-      "title": "Digital Supply Chain Integration and Its Impact on Supply Chain Resilience and Organisational Performance",
+      "title": "Supply Chain Resilience and Performance Requirement Disciplines: Vietnam’s Legal Challenges Under WTO Law and the Path Through Interpretative Evolution",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.63544/ijss.v5i6.353"
+      "event_at": "2026-12-14",
+      "url": "https://doi.org/10.3390/laws15060199"
     },
     {
-      "title": "How inter-organizational justice influences supply chain resilience: the moderating role of artificial intelligence capability",
+      "title": "The Impact of China's Degree of Opening-Up on Corporate Supply Chain Resilience",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-11",
-      "url": "https://doi.org/10.1108/imds-06-2026-1185"
+      "event_at": "2026-12-15",
+      "url": "https://doi.org/10.54254/2754-1169/2026.bh40235"
+    },
+    {
+      "title": "The Impact of Digital-Intelligent Transformation on Corporate Supply Chain Resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-15",
+      "url": "https://doi.org/10.54097/6ydh1j11"
+    },
+    {
+      "title": "Resource Nationalism, Geopolitical Alignment, and Strategic Value-Chain Upgrading: How Industrial Downstream Mandates Reshape Foreign Direct Investment and Firm Productivity",
+      "project": "P1",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-15",
+      "url": "https://doi.org/10.61996/economy.v4i2.162"
+    },
+    {
+      "title": "Multiobjective Optimization of Regional Supply Chain Reconfiguration for Chinese Multinational Firms under Geopolitical Shocks",
+      "project": "P1",
+      "score": 40,
+      "source": "crossref",
+      "event_at": "2026-12-15",
+      "url": "https://doi.org/10.54254/2755-2721/2027.po40148"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
     {
-      "generated_at": "2026-12-13T01:59:25.266012+00:00",
+      "generated_at": "2026-12-14T01:53:48.241243+00:00",
       "status": "degraded",
-      "since": "2026-12-10",
-      "scanned_candidates": 385,
-      "prefilter_pass_count": 13,
-      "data_commit": "e685ee21259784283a4de7bd15a598dc83259744",
+      "since": "2026-12-11",
+      "scanned_candidates": 346,
+      "prefilter_pass_count": 10,
+      "data_commit": "6fcbc8402919b82e4bdf4c6d353aefdb4d277477",
       "new_candidates": [
         {
-          "id": "doi:10.1016/j.eap.2026.12.031",
-          "title": "The Impact of Heterogeneous Patient Capital upon Corporate Breakthrough Innovation",
+          "id": "doi:10.5267/j.jpm.2026.12.002",
+          "title": "The impact of digital dynamic capabilities and smart logistics capabilities on supply chain resilience: The mediating role of decision intelligence",
           "authors": [
-            "Yanyu Fu",
-            "Changyi Zhao",
-            "Xuekun Suo",
-            "Kang Xu"
+            "Khaldoon Khawaldeh",
+            "Esraa Alawamleh",
+            "Majed Mohammad Al-rahahleh",
+            "Saba Alsatari",
+            "Saja Jamil Mohammad AlRawashdeh",
+            "Areej Hijazin"
           ],
-          "url": "https://doi.org/10.1016/j.eap.2026.12.031",
-          "doi": "10.1016/j.eap.2026.12.031",
+          "url": "https://doi.org/10.5267/j.jpm.2026.12.002",
+          "doi": "10.5267/j.jpm.2026.12.002",
           "source": "crossref",
           "sources": [
             "crossref"
           ],
-          "venue": "Economic Analysis and Policy",
+          "venue": "Journal of Project Management",
           "type": "journal-article",
-          "published_at": "2026-12-01",
-          "metadata_created_at": "2026-12-12",
-          "event_at": "2026-12-12",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P0",
-          "prefilter_score": 45,
-          "change": "new"
-        },
-        {
-          "id": "doi:10.1108/jmtm-11-2025-1109",
-          "title": "Geopolitical risk, blockchain technology application, customer concentration: from the perspective of manufacturing firms",
-          "authors": [
-            "Xiaoyu Zhang",
-            "Xinyi Wang",
-            "Yongchao Zhao",
-            "Chunhua Xin"
-          ],
-          "url": "https://doi.org/10.1108/jmtm-11-2025-1109",
-          "doi": "10.1108/jmtm-11-2025-1109",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Journal of Manufacturing Technology Management",
-          "type": "journal-article",
-          "published_at": "2026-12-14",
-          "metadata_created_at": "2026-12-10",
-          "event_at": "2026-12-10",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 45,
-          "change": "new"
-        }
-      ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-12T03:21:24.762501+00:00",
-      "status": "degraded",
-      "since": "2026-12-09",
-      "scanned_candidates": 390,
-      "prefilter_pass_count": 11,
-      "data_commit": "fe403134de00f2b8d8c9a28b66f6a4650e36e0e1",
-      "new_candidates": [
-        {
-          "id": "doi:10.63620/mkjscelo.2026.1027",
-          "title": "Supply Chain Resilience in the Era of Geopolitical Uncertainty: A Mixed-Methods Investigation of Strategic Responses to Global Disruptions",
-          "authors": [
-            "Shankar Subramanian Iyer"
-          ],
-          "url": "https://doi.org/10.63620/mkjscelo.2026.1027",
-          "doi": "10.63620/mkjscelo.2026.1027",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Journal of Supply Chain Engineering and Logistics Optimization",
-          "type": "journal-article",
-          "published_at": "2026-11-01",
+          "published_at": "2026-01-01",
           "metadata_created_at": "2026-12-11",
           "event_at": "2026-12-11",
           "event_type": "crossref_registration",
           "version": "",
           "project": "P1",
-          "prefilter_score": 60,
+          "prefilter_score": 55,
           "change": "new",
           "alternate_ids": [
-            "doi:10.63620/mkjscelo.2026.1027"
+            "doi:10.5267/j.jpm.2026.12.002"
           ]
         },
         {
-          "id": "doi:10.1080/26889277.2026.2764444",
-          "title": "Accelerated development of high-strength steels with a focus on supply chain resilience and Global Warming Potential",
+          "id": "doi:10.1108/lore-10-2025-0144",
+          "title": "Artificial intelligence and supply chain resilience in the automotive industry: a systematic literature-based analysis",
           "authors": [
-            "Bernd Schuscha",
-            "Dominik Brandl",
-            "Daniel Scheiber",
-            "Gerald Ressel",
-            "Hans-Peter Gänser",
-            "Werner Ecker"
+            "Oussama Ferraa",
+            "Badr Touzi"
           ],
-          "url": "https://doi.org/10.1080/26889277.2026.2764444",
-          "doi": "10.1080/26889277.2026.2764444",
+          "url": "https://doi.org/10.1108/lore-10-2025-0144",
+          "doi": "10.1108/lore-10-2025-0144",
           "source": "crossref",
           "sources": [
             "crossref"
           ],
-          "venue": "European Journal of Materials",
-          "type": "journal-article",
-          "published_at": "2026-12-11",
-          "metadata_created_at": "2026-12-11",
-          "event_at": "2026-12-11",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.1080/26889277.2026.2764444"
-          ]
-        },
-        {
-          "id": "doi:10.65521/jah.v4i1s.283",
-          "title": "Artificial Intelligence Enabled SAP S/4HANA Integration and Supply Chain Resilience among Pharmaceutical Industry",
-          "authors": [
-            "Nirmala Parixit Patel",
-            "Prakash Divakaran"
-          ],
-          "url": "https://doi.org/10.65521/jah.v4i1s.283",
-          "doi": "10.65521/jah.v4i1s.283",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Journal of Arts and Humanities",
-          "type": "journal-article",
-          "published_at": "2026-12-09",
-          "metadata_created_at": "2026-12-11",
-          "event_at": "2026-12-11",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.65521/jah.v4i1s.283"
-          ]
-        },
-        {
-          "id": "doi:10.63544/ijss.v5i6.353",
-          "title": "Digital Supply Chain Integration and Its Impact on Supply Chain Resilience and Organisational Performance",
-          "authors": [
-            "Danial Bashir",
-            "Junaid Javaid",
-            "Sami Ullah",
-            "Adeena Javaid Javaid"
-          ],
-          "url": "https://doi.org/10.63544/ijss.v5i6.353",
-          "doi": "10.63544/ijss.v5i6.353",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Inverge Journal of Social Sciences",
-          "type": "journal-article",
-          "published_at": "2026-12-09",
-          "metadata_created_at": "2026-12-11",
-          "event_at": "2026-12-11",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.63544/ijss.v5i6.353"
-          ]
-        },
-        {
-          "id": "doi:10.47747/ijbme.v7i4.3797",
-          "title": "Effect of Enterprise Risk Management on Supply Chain Resilience in the Batam Logistics Industry: The Role of Knowledge Management and Technology Adoption",
-          "authors": [
-            "Putri Damayanti",
-            "Nasar Buntu Laulita"
-          ],
-          "url": "https://doi.org/10.47747/ijbme.v7i4.3797",
-          "doi": "10.47747/ijbme.v7i4.3797",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "International Journal of Business, Management and Economics",
-          "type": "journal-article",
-          "published_at": "2026-11-16",
-          "metadata_created_at": "2026-12-10",
-          "event_at": "2026-12-10",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.47747/ijbme.v7i4.3797"
-          ]
-        },
-        {
-          "id": "doi:10.1108/imds-06-2026-1185",
-          "title": "How inter-organizational justice influences supply chain resilience: the moderating role of artificial intelligence capability",
-          "authors": [
-            "Yuanyuan Zhang",
-            "Xiayu Chen",
-            "Shaobo Wei",
-            "Meng Wang"
-          ],
-          "url": "https://doi.org/10.1108/imds-06-2026-1185",
-          "doi": "10.1108/imds-06-2026-1185",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Industrial Management &amp; Data Systems",
+          "venue": "Logistics Research",
           "type": "journal-article",
           "published_at": "2026-12-15",
-          "metadata_created_at": "2026-12-11",
-          "event_at": "2026-12-11",
+          "metadata_created_at": "2026-12-13",
+          "event_at": "2026-12-13",
           "event_type": "crossref_registration",
           "version": "",
           "project": "P1",
           "prefilter_score": 50,
           "change": "new",
           "alternate_ids": [
-            "doi:10.1108/imds-06-2026-1185"
-          ]
-        },
-        {
-          "id": "doi:10.63544/jbii.v5i12.316",
-          "title": "Strategic Agility and Supply Chain Resilience: Building Sustainable Competitive Advantage in an Uncertain Business Environment",
-          "authors": [
-            "Muhammad Muzamil Safdar",
-            "Adeel Shahzad",
-            "Rubab Gul",
-            "Amjid Khan",
-            "Muhammad Arslan"
-          ],
-          "url": "https://doi.org/10.63544/jbii.v5i12.316",
-          "doi": "10.63544/jbii.v5i12.316",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Journal of Business Insight and Innovation",
-          "type": "journal-article",
-          "published_at": "2026-12-06",
-          "metadata_created_at": "2026-12-11",
-          "event_at": "2026-12-11",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.63544/jbii.v5i12.316"
+            "doi:10.1108/lore-10-2025-0144"
           ]
         }
       ],

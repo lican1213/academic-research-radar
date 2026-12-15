@@ -59,9 +59,9 @@
       "自动化发展如何影响收入分配水平扩张和垂直进步的技术分解"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_success_at": "2026-12-15T07:38:20.397123+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_issue_observed_at": "2026-12-15T07:38:20.397123+00:00",
     "last_article_issue": "2026-10"
   },
   "china_industrial": {
@@ -114,9 +114,9 @@
       "隐私监管与数字经济核心企业经营绩效基于个人信息保护法实施的经验证据"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_success_at": "2026-12-15T07:38:20.397123+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_issue_observed_at": "2026-12-15T07:38:20.397123+00:00",
     "last_article_issue": "2026-09"
   },
   "management_world": {
@@ -201,7 +201,7 @@
     "baselined": true,
     "last_success_at": "2026-11-30T03:25:39.313491+00:00",
     "rss_baselined": true,
-    "last_issue_observed_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_issue_observed_at": "2026-12-15T07:38:20.397123+00:00",
     "last_article_issue": "2026-11"
   },
   "world_economy": {
@@ -243,9 +243,9 @@
       "线上流量冲击要素配置与文旅产业福利效应"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_success_at": "2026-12-15T07:38:20.397123+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_issue_observed_at": "2026-12-15T07:38:20.397123+00:00",
     "last_article_issue": "2026-12"
   },
   "finance_economics": {
@@ -334,9 +334,9 @@
       "预期信用损失模型与企业创新来自新金融工具准则实施的证据"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_success_at": "2026-12-15T07:38:20.397123+00:00",
     "rss_baselined": true,
-    "last_issue_observed_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_issue_observed_at": "2026-12-15T07:38:20.397123+00:00",
     "last_article_issue": "2026-10"
   },
   "quant_economics": {
@@ -415,14 +415,17 @@
       "需求结构升级创新动能转换与中国经济增长"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_success_at": "2026-12-15T07:38:20.397123+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_issue_observed_at": "2026-12-15T07:38:20.397123+00:00",
     "last_article_issue": "2026-11"
   },
   "financial_research": {
-    "issue": "2026-10",
+    "issue": "2026-11",
     "articles": [
+      "20世纪3040年代中国的固定汇率和汇率危机",
+      "esg纵向一体化与产业链尾部风险",
+      "ipo申购资金冻结对固定收益市场冲击研究",
       "url:www.jryj.org.cn/CN/abstract/abstract1662.shtml",
       "url:www.jryj.org.cn/CN/abstract/abstract1663.shtml",
       "url:www.jryj.org.cn/CN/abstract/abstract1664.shtml",
@@ -434,23 +437,42 @@
       "url:www.jryj.org.cn/CN/abstract/abstract1670.shtml",
       "url:www.jryj.org.cn/CN/abstract/abstract1671.shtml",
       "url:www.jryj.org.cn/CN/abstract/abstract1672.shtml",
+      "url:www.jryj.org.cn/CN/abstract/abstract1673.shtml",
+      "url:www.jryj.org.cn/CN/abstract/abstract1674.shtml",
+      "url:www.jryj.org.cn/CN/abstract/abstract1675.shtml",
+      "url:www.jryj.org.cn/CN/abstract/abstract1676.shtml",
+      "url:www.jryj.org.cn/CN/abstract/abstract1677.shtml",
+      "url:www.jryj.org.cn/CN/abstract/abstract1678.shtml",
+      "url:www.jryj.org.cn/CN/abstract/abstract1679.shtml",
+      "url:www.jryj.org.cn/CN/abstract/abstract1680.shtml",
+      "url:www.jryj.org.cn/CN/abstract/abstract1681.shtml",
+      "url:www.jryj.org.cn/CN/abstract/abstract1682.shtml",
+      "url:www.jryj.org.cn/CN/abstract/abstract1683.shtml",
       "中国企业价格加成和劳动收入份额基于非中性技术进步视角",
+      "人大债务监督法制化与地方政府债务风险释放",
       "企业主动披露违规的短期溢出效应研究来自同行企业信息披露改善的经验证据",
       "公共数据开放有助于破解银行业小微企业贷款三元悖论难题吗",
       "分化之谜绿色信贷纳入mpa考核如何影响工业企业风险承担能力",
+      "地方隐性债务扩张会影响货币政策传导效率吗基于地市数据与企业投资的实证研究",
       "地缘政治风险跨境供应链与中国企业债券信用利差",
       "外贸下乡自贸试验区农村劳动力增收效应的空间断点研究",
       "市场化退市改革中的价格压力机制研究基于一元退市磁吸效应的微观证据",
+      "市场监管水平与技术创新基于行政处罚数据的经验分析",
+      "技术变革下的基金能力基金能适应量化交易的冲击吗",
       "数据共享与企业创新来自用户数字足迹的证据",
+      "结构性分成激励与地方政府债务融资行为兼论中国宏观部门债务结构变化的财政动因",
+      "绿色债券的经营风险缓释效应研究基于风险分担与风险管理视角",
+      "职工基本养老保险缴费基数的代际流动效应理论与实证",
       "股权结构的流动性冲击敞口如何影响债券信用利差基于不确定性风险和治理效应视角的检验",
+      "贷款年化利率明示政策和金融消费者保护基于行为经济学的视角",
       "贸易冲突下企业提前布局战略性新兴产业的韧性效应基于美国对华出口管制的场景",
       "银行资产负债结构放贷能力与货币政策传导效果基于政府债券增持的视角"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_success_at": "2026-12-15T07:38:20.397123+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-14T01:53:48.241243+00:00",
-    "last_article_issue": "2026-10"
+    "last_issue_observed_at": "2026-12-15T07:38:20.397123+00:00",
+    "last_article_issue": "2026-11"
   },
   "international_trade": {
     "issue": "2026-11",
@@ -521,9 +543,9 @@
       "连接广度与通行深度贸易协定网络中心度对全球价值链参与韧性的影响"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_success_at": "2026-12-15T07:38:20.397123+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_issue_observed_at": "2026-12-15T07:38:20.397123+00:00",
     "last_article_issue": "2026-11"
   },
   "world_economy_studies": {
@@ -590,9 +612,9 @@
       "逆向知识转移与企业出口韧性基于母子公司专利文本语义匹配的经验证据"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_success_at": "2026-12-15T07:38:20.397123+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-14T01:53:48.241243+00:00",
+    "last_issue_observed_at": "2026-12-15T07:38:20.397123+00:00",
     "last_article_issue": "2026-11"
   }
 }

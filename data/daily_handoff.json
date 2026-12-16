@@ -1,180 +1,23 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-16T04:47:02.542428+00:00",
-  "window_start": "2026-12-14T04:47:02.542428+00:00",
-  "run_id": "49720676473",
-  "head_sha": "64d3bced16e3daa90dcf1500693a8cbbbe0154db",
+  "built_at": "2026-12-16T19:56:50.614350+00:00",
+  "window_start": "2026-12-14T19:56:50.614350+00:00",
+  "run_id": "49890289085",
+  "head_sha": "412408b405a509faa4c5cf4539774e853c053135",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-16T04:44:43Z",
-  "latest_blob_sha": "9cf2df1a65542e3dbfb80173209269c4ef42c83f",
+  "scan_started_at": "2026-12-16T19:55:08Z",
+  "latest_blob_sha": "45032c2f3189433fd5ada7465c35c5e3bdd48ae8",
   "current": {
-    "generated_at": "2026-12-16T04:44:43.755751+00:00",
+    "generated_at": "2026-12-16T19:55:08.664180+00:00",
     "status": "degraded",
     "since": "2026-12-13",
-    "scanned_candidates": 392,
-    "prefilter_pass_count": 13,
+    "scanned_candidates": 393,
+    "prefilter_pass_count": 11,
     "data_commit": null,
-    "new_candidates": [
-      {
-        "id": "doi:10.54097/k6096a77",
-        "title": "Digital Transformation and Supply Chain Resilience: Mechanisms Based on Supply–Demand Relationships, Innovation, and Green Supply Chains",
-        "authors": [
-          "Xinwen Li"
-        ],
-        "url": "https://doi.org/10.54097/k6096a77",
-        "doi": "10.54097/k6096a77",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Highlights in Business, Economics and Management",
-        "type": "journal-article",
-        "published_at": "2026-12-15",
-        "metadata_created_at": "2026-12-15",
-        "event_at": "2026-12-15",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.54097/k6096a77"
-        ]
-      },
-      {
-        "id": "doi:10.21872/annual2026_17830",
-        "title": "Enhancing Supply Chain Resilience through Reverse Engineering and Localized Manufacturing of Critical Industrial Components",
-        "authors": [
-          "LUIZ AUGUSTO ARBUGERI"
-        ],
-        "url": "https://doi.org/10.21872/annual2026_17830",
-        "doi": "10.21872/annual2026_17830",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "IISE Annual Conference &amp; Expo 2026",
-        "type": "proceedings-article",
-        "published_at": null,
-        "metadata_created_at": "2026-12-15",
-        "event_at": "2026-12-15",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.21872/annual2026_17830"
-        ]
-      },
-      {
-        "id": "doi:10.21872/annual2026_17362",
-        "title": "Evaluation of Supply Chain Resilience: A Literature Review of Research Trends and Emerging Challenges",
-        "authors": [
-          "MD Sarder",
-          "Nayeem Nahid"
-        ],
-        "url": "https://doi.org/10.21872/annual2026_17362",
-        "doi": "10.21872/annual2026_17362",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "IISE Annual Conference &amp; Expo 2026",
-        "type": "proceedings-article",
-        "published_at": null,
-        "metadata_created_at": "2026-12-15",
-        "event_at": "2026-12-15",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.21872/annual2026_17362"
-        ]
-      },
-      {
-        "id": "doi:10.51578/j.sitektransmar.v8i2.199",
-        "title": "Supply Chain Resilience In Facing Geopolitical Disruption: A Case Study Of Maritime Shipping Operations",
-        "authors": [
-          "Jarot Delta Susanto",
-          "Suparman",
-          "Afnina"
-        ],
-        "url": "https://doi.org/10.51578/j.sitektransmar.v8i2.199",
-        "doi": "10.51578/j.sitektransmar.v8i2.199",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Jurnal Sains Teknologi Transportasi Maritim",
-        "type": "journal-article",
-        "published_at": "2026-11-29",
-        "metadata_created_at": "2026-12-16",
-        "event_at": "2026-12-16",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.51578/j.sitektransmar.v8i2.199"
-        ]
-      },
-      {
-        "id": "doi:10.58532/nbennurv6b3522c15",
-        "title": "GEOPOLITICAL RISK, EXCHANGE RATE VOLATILITY, AND SUPPLY CHAIN FINANCIAL RISK: A CONCEPTUAL ANALYSIS",
-        "authors": [
-          "Javokhirbek Yuldashev",
-          "Dr. Nagala Shyam Venkata Nooka Raju"
-        ],
-        "url": "https://doi.org/10.58532/nbennurv6b3522c15",
-        "doi": "10.58532/nbennurv6b3522c15",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "IIP Series",
-        "type": "book-chapter",
-        "published_at": "2026-12-01",
-        "metadata_created_at": "2026-12-15",
-        "event_at": "2026-12-15",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 45,
-        "change": "new"
-      },
-      {
-        "id": "doi:10.1016/j.jengtecman.2026.102047",
-        "title": "Turning pressure into momentum: A supply chain perspective on focal firms’ technological blockades and partner firms’ breakthrough innovation",
-        "authors": [
-          "Dongliang Yuan",
-          "Yujing Zhang",
-          "Jiayi He"
-        ],
-        "url": "https://doi.org/10.1016/j.jengtecman.2026.102047",
-        "doi": "10.1016/j.jengtecman.2026.102047",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Journal of Engineering and Technology Management",
-        "type": "journal-article",
-        "published_at": "2027-01-01",
-        "metadata_created_at": "2026-12-16",
-        "event_at": "2026-12-16",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P2",
-        "prefilter_score": 42,
-        "change": "new"
-      }
-    ],
+    "new_candidates": [],
     "chinese_new_candidates": [],
     "chinese_historical_backfill_leads": []
   },
@@ -183,7 +26,7 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 478,
+      "records": 479,
       "errors": []
     },
     "arxiv": {
@@ -199,7 +42,7 @@
       "queries_total": 9,
       "records": 83,
       "errors": [
-        "管理世界: rss_only (catalog_regressed); RSS=ok"
+        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok"
       ],
       "article_level_ok": 8,
       "article_level_total": 9,
@@ -306,12 +149,15 @@
     },
     {
       "journal": "管理世界",
-      "issue": "2026-10",
+      "issue": "2026-11",
       "last_known_issue": "2026-11",
       "status": "rss_only",
+      "coverage_kind": "issue_only",
       "source_kind": "catalog",
-      "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
-      "reason": "catalog_regressed",
+      "url": "https://www.cqvip.com/journal/95499X/95499X",
+      "article_link_count": 0,
+      "issue_metadata_count": 0,
+      "reason": "issue_visible_but_articles_not_verified",
       "source_attempts": [
         {
           "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
@@ -320,8 +166,9 @@
         },
         {
           "url": "https://www.cqvip.com/journal/95499X/95499X",
-          "status": "failed",
-          "error": "ValueError: index_current_issue_not_verified"
+          "status": "verified_issue_only",
+          "issue": "2026-11",
+          "row_count": 0
         },
         {
           "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
@@ -343,7 +190,7 @@
         "source": "wanfang_rss",
         "latest_event": "2026-11-04",
         "latest_issue": "2026-11",
-        "current_issue_article_count": 0,
+        "current_issue_article_count": 6,
         "attempts": [
           {
             "source": "wanfang_rss",
@@ -636,19 +483,179 @@
       "source": "crossref",
       "event_at": "2026-12-15",
       "url": "https://doi.org/10.21872/annual2026_17830"
-    },
-    {
-      "title": "Evaluation of Supply Chain Resilience: A Literature Review of Research Trends and Emerging Challenges",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-15",
-      "url": "https://doi.org/10.21872/annual2026_17362"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-16T04:44:43.755751+00:00",
+      "status": "degraded",
+      "since": "2026-12-13",
+      "scanned_candidates": 392,
+      "prefilter_pass_count": 13,
+      "data_commit": "412408b405a509faa4c5cf4539774e853c053135",
+      "new_candidates": [
+        {
+          "id": "doi:10.54097/k6096a77",
+          "title": "Digital Transformation and Supply Chain Resilience: Mechanisms Based on Supply–Demand Relationships, Innovation, and Green Supply Chains",
+          "authors": [
+            "Xinwen Li"
+          ],
+          "url": "https://doi.org/10.54097/k6096a77",
+          "doi": "10.54097/k6096a77",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Highlights in Business, Economics and Management",
+          "type": "journal-article",
+          "published_at": "2026-12-15",
+          "metadata_created_at": "2026-12-15",
+          "event_at": "2026-12-15",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.54097/k6096a77"
+          ]
+        },
+        {
+          "id": "doi:10.21872/annual2026_17830",
+          "title": "Enhancing Supply Chain Resilience through Reverse Engineering and Localized Manufacturing of Critical Industrial Components",
+          "authors": [
+            "LUIZ AUGUSTO ARBUGERI"
+          ],
+          "url": "https://doi.org/10.21872/annual2026_17830",
+          "doi": "10.21872/annual2026_17830",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "IISE Annual Conference &amp; Expo 2026",
+          "type": "proceedings-article",
+          "published_at": null,
+          "metadata_created_at": "2026-12-15",
+          "event_at": "2026-12-15",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.21872/annual2026_17830"
+          ]
+        },
+        {
+          "id": "doi:10.21872/annual2026_17362",
+          "title": "Evaluation of Supply Chain Resilience: A Literature Review of Research Trends and Emerging Challenges",
+          "authors": [
+            "MD Sarder",
+            "Nayeem Nahid"
+          ],
+          "url": "https://doi.org/10.21872/annual2026_17362",
+          "doi": "10.21872/annual2026_17362",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "IISE Annual Conference &amp; Expo 2026",
+          "type": "proceedings-article",
+          "published_at": null,
+          "metadata_created_at": "2026-12-15",
+          "event_at": "2026-12-15",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.21872/annual2026_17362"
+          ]
+        },
+        {
+          "id": "doi:10.51578/j.sitektransmar.v8i2.199",
+          "title": "Supply Chain Resilience In Facing Geopolitical Disruption: A Case Study Of Maritime Shipping Operations",
+          "authors": [
+            "Jarot Delta Susanto",
+            "Suparman",
+            "Afnina"
+          ],
+          "url": "https://doi.org/10.51578/j.sitektransmar.v8i2.199",
+          "doi": "10.51578/j.sitektransmar.v8i2.199",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Jurnal Sains Teknologi Transportasi Maritim",
+          "type": "journal-article",
+          "published_at": "2026-11-29",
+          "metadata_created_at": "2026-12-16",
+          "event_at": "2026-12-16",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.51578/j.sitektransmar.v8i2.199"
+          ]
+        },
+        {
+          "id": "doi:10.58532/nbennurv6b3522c15",
+          "title": "GEOPOLITICAL RISK, EXCHANGE RATE VOLATILITY, AND SUPPLY CHAIN FINANCIAL RISK: A CONCEPTUAL ANALYSIS",
+          "authors": [
+            "Javokhirbek Yuldashev",
+            "Dr. Nagala Shyam Venkata Nooka Raju"
+          ],
+          "url": "https://doi.org/10.58532/nbennurv6b3522c15",
+          "doi": "10.58532/nbennurv6b3522c15",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "IIP Series",
+          "type": "book-chapter",
+          "published_at": "2026-12-01",
+          "metadata_created_at": "2026-12-15",
+          "event_at": "2026-12-15",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 45,
+          "change": "new"
+        },
+        {
+          "id": "doi:10.1016/j.jengtecman.2026.102047",
+          "title": "Turning pressure into momentum: A supply chain perspective on focal firms’ technological blockades and partner firms’ breakthrough innovation",
+          "authors": [
+            "Dongliang Yuan",
+            "Yujing Zhang",
+            "Jiayi He"
+          ],
+          "url": "https://doi.org/10.1016/j.jengtecman.2026.102047",
+          "doi": "10.1016/j.jengtecman.2026.102047",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Journal of Engineering and Technology Management",
+          "type": "journal-article",
+          "published_at": "2027-01-01",
+          "metadata_created_at": "2026-12-16",
+          "event_at": "2026-12-16",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P2",
+          "prefilter_score": 42,
+          "change": "new"
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-15T07:38:20.397123+00:00",
       "status": "degraded",

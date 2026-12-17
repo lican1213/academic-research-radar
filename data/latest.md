@@ -1,10 +1,10 @@
-# Academic Research Radar — 2026-12-17T02:21:56.392489+00:00
+# Academic Research Radar — 2026-12-17T16:31:35.353024+00:00
 
-**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 10
+**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 9
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 478 records
+- crossref: ok; 16/16 queries; 477 records
 - arxiv: ok; 4/4 queries; 32 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 9/9; optional RSS=degraded; 83 metadata rows
   - Error: 管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok
@@ -28,4 +28,5 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.
+- [Digital technologies and agri-food supply chain resilience: a socio-technical perspective on governance-moderated digital resilience under geopolitical disruptions](https://doi.org/10.3846/jbem.2026.29350) — P1, prefilter 50, crossref_registration 2026-12-17, new
+- [Capital market attention and corporate green innovation performance: evidence from institutional ownership and investor heterogeneity](https://doi.org/10.1080/23322039.2026.2779409) — P3, prefilter 42, crossref_registration 2026-12-17, new

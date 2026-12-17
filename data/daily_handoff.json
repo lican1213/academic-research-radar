@@ -1,23 +1,75 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-17T02:24:23.025699+00:00",
-  "window_start": "2026-12-15T02:24:23.025699+00:00",
-  "run_id": "49958596525",
-  "head_sha": "5f90c3a91fd7f0541ddb4e1f9c2ab0088b319025",
+  "built_at": "2026-12-17T16:34:05.048054+00:00",
+  "window_start": "2026-12-15T16:34:05.048054+00:00",
+  "run_id": "50101955442",
+  "head_sha": "fe3519d53e8cf2fc7f28948d57f14fd7dec4be74",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-17T02:21:55Z",
-  "latest_blob_sha": "91f450cbe868aee67fb43ff63942263c6f441fdf",
+  "scan_started_at": "2026-12-17T16:31:35Z",
+  "latest_blob_sha": "ef8bff59c413bb460b6612225d30ae18a049d7cc",
   "current": {
-    "generated_at": "2026-12-17T02:21:56.392489+00:00",
+    "generated_at": "2026-12-17T16:31:35.353024+00:00",
     "status": "degraded",
     "since": "2026-12-14",
-    "scanned_candidates": 390,
-    "prefilter_pass_count": 10,
+    "scanned_candidates": 385,
+    "prefilter_pass_count": 9,
     "data_commit": null,
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "doi:10.3846/jbem.2026.29350",
+        "title": "Digital technologies and agri-food supply chain resilience: a socio-technical perspective on governance-moderated digital resilience under geopolitical disruptions",
+        "authors": [
+          "Parisa Sabbagh",
+          "Mangirdas Morkūnas"
+        ],
+        "url": "https://doi.org/10.3846/jbem.2026.29350",
+        "doi": "10.3846/jbem.2026.29350",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Journal of Business Economics and Management",
+        "type": "journal-article",
+        "published_at": "2026-12-17",
+        "metadata_created_at": "2026-12-17",
+        "event_at": "2026-12-17",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new"
+      },
+      {
+        "id": "doi:10.1080/23322039.2026.2779409",
+        "title": "Capital market attention and corporate green innovation performance: evidence from institutional ownership and investor heterogeneity",
+        "authors": [
+          "Yang Zou",
+          "Zhihao Zhang"
+        ],
+        "url": "https://doi.org/10.1080/23322039.2026.2779409",
+        "doi": "10.1080/23322039.2026.2779409",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Cogent Economics &amp; Finance",
+        "type": "journal-article",
+        "published_at": "2026-12-17",
+        "metadata_created_at": "2026-12-17",
+        "event_at": "2026-12-17",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P3",
+        "prefilter_score": 42,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.1080/23322039.2026.2779409"
+        ]
+      }
+    ],
     "chinese_new_candidates": [],
     "chinese_historical_backfill_leads": []
   },
@@ -26,7 +78,7 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 478,
+      "records": 477,
       "errors": []
     },
     "arxiv": {
@@ -469,17 +521,28 @@
       "url": "https://doi.org/10.54097/k6096a77"
     },
     {
-      "title": "Enhancing Supply Chain Resilience through Reverse Engineering and Localized Manufacturing of Critical Industrial Components",
+      "title": "Digital technologies and agri-food supply chain resilience: a socio-technical perspective on governance-moderated digital resilience under geopolitical disruptions",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-15",
-      "url": "https://doi.org/10.21872/annual2026_17830"
+      "event_at": "2026-12-17",
+      "url": "https://doi.org/10.3846/jbem.2026.29350"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-17T02:21:56.392489+00:00",
+      "status": "degraded",
+      "since": "2026-12-14",
+      "scanned_candidates": 390,
+      "prefilter_pass_count": 10,
+      "data_commit": "fe3519d53e8cf2fc7f28948d57f14fd7dec4be74",
+      "new_candidates": [],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-16T19:55:08.664180+00:00",
       "status": "degraded",
@@ -657,347 +720,6 @@
         }
       ],
       "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-15T07:38:20.397123+00:00",
-      "status": "degraded",
-      "since": "2026-12-12",
-      "scanned_candidates": 405,
-      "prefilter_pass_count": 8,
-      "data_commit": "64d3bced16e3daa90dcf1500693a8cbbbe0154db",
-      "new_candidates": [
-        {
-          "id": "doi:10.21203/rs.3.rs-10787167/v1",
-          "title": "Patient capital and the investment–financing maturity mismatch of firms: Evidence from government guidance funds in China",
-          "authors": [
-            "Xuhui Ding",
-            "Haijiang Chen",
-            "Shubin Wang"
-          ],
-          "url": "https://doi.org/10.21203/rs.3.rs-10787167/v1",
-          "doi": "10.21203/rs.3.rs-10787167/v1",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "",
-          "type": "posted-content",
-          "published_at": "2026-12-14",
-          "metadata_created_at": "2026-12-14",
-          "event_at": "2026-12-14",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P0",
-          "prefilter_score": 45,
-          "change": "new"
-        },
-        {
-          "id": "doi:10.3390/laws15060199",
-          "title": "Supply Chain Resilience and Performance Requirement Disciplines: Vietnam’s Legal Challenges Under WTO Law and the Path Through Interpretative Evolution",
-          "authors": [
-            "Thi Mai Thuong Nguyen",
-            "Sumei Yu"
-          ],
-          "url": "https://doi.org/10.3390/laws15060199",
-          "doi": "10.3390/laws15060199",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Laws",
-          "type": "journal-article",
-          "published_at": "2026-12-13",
-          "metadata_created_at": "2026-12-14",
-          "event_at": "2026-12-14",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.3390/laws15060199"
-          ]
-        },
-        {
-          "id": "doi:10.54254/2754-1169/2026.bh40235",
-          "title": "The Impact of China's Degree of Opening-Up on Corporate Supply Chain Resilience",
-          "authors": [
-            "Shenxin Wang"
-          ],
-          "url": "https://doi.org/10.54254/2754-1169/2026.bh40235",
-          "doi": "10.54254/2754-1169/2026.bh40235",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Advances in Economics, Management and Political Sciences",
-          "type": "journal-article",
-          "published_at": "2026-12-15",
-          "metadata_created_at": "2026-12-15",
-          "event_at": "2026-12-15",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.54254/2754-1169/2026.bh40235"
-          ]
-        },
-        {
-          "id": "doi:10.54097/6ydh1j11",
-          "title": "The Impact of Digital-Intelligent Transformation on Corporate Supply Chain Resilience",
-          "authors": [
-            "Tengfei Wang",
-            "Zhiqiang Zhou"
-          ],
-          "url": "https://doi.org/10.54097/6ydh1j11",
-          "doi": "10.54097/6ydh1j11",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Frontiers in Business, Economics and Management",
-          "type": "journal-article",
-          "published_at": "2026-12-14",
-          "metadata_created_at": "2026-12-15",
-          "event_at": "2026-12-15",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.54097/6ydh1j11"
-          ]
-        },
-        {
-          "id": "doi:10.61996/economy.v4i2.162",
-          "title": "Resource Nationalism, Geopolitical Alignment, and Strategic Value-Chain Upgrading: How Industrial Downstream Mandates Reshape Foreign Direct Investment and Firm Productivity",
-          "authors": [
-            "Emir Abdullah",
-            "Jasmine Alieva"
-          ],
-          "url": "https://doi.org/10.61996/economy.v4i2.162",
-          "doi": "10.61996/economy.v4i2.162",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Enigma in Economics",
-          "type": "journal-article",
-          "published_at": "2026-12-01",
-          "metadata_created_at": "2026-12-15",
-          "event_at": "2026-12-15",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 45,
-          "change": "new"
-        },
-        {
-          "id": "doi:10.54254/2755-2721/2027.po40148",
-          "title": "Multiobjective Optimization of Regional Supply Chain Reconfiguration for Chinese Multinational Firms under Geopolitical Shocks",
-          "authors": [
-            "Yuwei Li"
-          ],
-          "url": "https://doi.org/10.54254/2755-2721/2027.po40148",
-          "doi": "10.54254/2755-2721/2027.po40148",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Applied and Computational Engineering",
-          "type": "journal-article",
-          "published_at": "2026-12-15",
-          "metadata_created_at": "2026-12-15",
-          "event_at": "2026-12-15",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 40,
-          "change": "new"
-        }
-      ],
-      "chinese_new_candidates": [
-        {
-          "id": "journal:financial_research:bb34e195265b942a",
-          "title": "人大债务监督法制化与地方政府债务风险释放",
-          "authors": null,
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1673.shtml",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "金融研究",
-          "issue": "2026-11",
-          "first_observed_at": "2026-12-15",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:financial_research:06cb21dcc216d17f",
-          "title": "结构性分成激励与地方政府债务融资行为——兼论中国宏观部门债务结构变化的财政动因",
-          "authors": null,
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1674.shtml",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "金融研究",
-          "issue": "2026-11",
-          "first_observed_at": "2026-12-15",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:financial_research:c9c3b55f03028849",
-          "title": "地方隐性债务扩张会影响货币政策传导效率吗？——基于地市数据与企业投资的实证研究",
-          "authors": null,
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1675.shtml",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "金融研究",
-          "issue": "2026-11",
-          "first_observed_at": "2026-12-15",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:financial_research:9371cbb011467590",
-          "title": "20世纪30—40年代中国的固定汇率和汇率危机",
-          "authors": null,
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1676.shtml",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "金融研究",
-          "issue": "2026-11",
-          "first_observed_at": "2026-12-15",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:financial_research:3042249e1673cab8",
-          "title": "职工基本养老保险缴费基数的代际流动效应:理论与实证",
-          "authors": null,
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1677.shtml",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "金融研究",
-          "issue": "2026-11",
-          "first_observed_at": "2026-12-15",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:financial_research:9fead2422572bc22",
-          "title": "绿色债券的经营风险缓释效应研究——基于风险分担与风险管理视角",
-          "authors": null,
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1678.shtml",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "金融研究",
-          "issue": "2026-11",
-          "first_observed_at": "2026-12-15",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:financial_research:8b23005b47569c5e",
-          "title": "ESG、纵向一体化与产业链尾部风险",
-          "authors": null,
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1679.shtml",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "金融研究",
-          "issue": "2026-11",
-          "first_observed_at": "2026-12-15",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:financial_research:359ee92db39b2682",
-          "title": "贷款年化利率明示政策和金融消费者保护——基于行为经济学的视角",
-          "authors": null,
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1680.shtml",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "金融研究",
-          "issue": "2026-11",
-          "first_observed_at": "2026-12-15",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:financial_research:74f9317beccd7123",
-          "title": "市场监管水平与技术创新——基于行政处罚数据的经验分析",
-          "authors": null,
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1681.shtml",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "金融研究",
-          "issue": "2026-11",
-          "first_observed_at": "2026-12-15",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:financial_research:c6fa54958d6105e8",
-          "title": "IPO申购资金冻结对固定收益市场冲击研究",
-          "authors": null,
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1682.shtml",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "金融研究",
-          "issue": "2026-11",
-          "first_observed_at": "2026-12-15",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        },
-        {
-          "id": "journal:financial_research:382e5fceb7d76562",
-          "title": "技术变革下的基金能力——基金能适应量化交易的冲击吗？",
-          "authors": null,
-          "url": "http://www.jryj.org.cn/CN/abstract/abstract1683.shtml",
-          "doi": null,
-          "source": "chinese_journal_toc",
-          "published_at": null,
-          "event_type": "first_seen_in_toc",
-          "journal": "金融研究",
-          "issue": "2026-11",
-          "first_observed_at": "2026-12-15",
-          "toc_online_at": null,
-          "date_verified": false,
-          "url_scope": "article_detail"
-        }
-      ],
       "chinese_historical_backfill_leads": []
     }
   ],

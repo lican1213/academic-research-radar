@@ -3189,5 +3189,53 @@
       "jiayihe",
       "yujingzhang"
     ]
+  },
+  "doi:10.3846/jbem.2026.29350": {
+    "fingerprint": "c2974a7a1910131bec05",
+    "title_norm": "digitaltechnologiesandagrifoodsupplychainresilienceasociotechnicalperspectiveongovernancemoderateddigitalresilienceundergeopoliticaldisruptions",
+    "version": "",
+    "doi": "10.3846/jbem.2026.29350",
+    "last_seen": "2026-12-17",
+    "emitted": true,
+    "author_keys": [
+      "mangirdasmorkūnas",
+      "parisasabbagh"
+    ]
+  },
+  "title:digitaltechnologiesandagrifoodsupplychainresilienceasociotechnicalperspectiveongovernancemoderateddigitalresilienceundergeopoliticaldisruptions": {
+    "fingerprint": "c2974a7a1910131bec05",
+    "title_norm": "digitaltechnologiesandagrifoodsupplychainresilienceasociotechnicalperspectiveongovernancemoderateddigitalresilienceundergeopoliticaldisruptions",
+    "version": "",
+    "doi": "10.3846/jbem.2026.29350",
+    "last_seen": "2026-12-17",
+    "emitted": true,
+    "author_keys": [
+      "mangirdasmorkūnas",
+      "parisasabbagh"
+    ]
+  },
+  "doi:10.1080/23322039.2026.2779409": {
+    "fingerprint": "7c5f7afa511c73db9311",
+    "title_norm": "capitalmarketattentionandcorporategreeninnovationperformanceevidencefrominstitutionalownershipandinvestorheterogeneity",
+    "version": "",
+    "doi": "10.1080/23322039.2026.2779409",
+    "last_seen": "2026-12-17",
+    "emitted": true,
+    "author_keys": [
+      "yangzou",
+      "zhihaozhang"
+    ]
+  },
+  "title:capitalmarketattentionandcorporategreeninnovationperformanceevidencefrominstitutionalownershipandinvestorheterogeneity": {
+    "fingerprint": "7c5f7afa511c73db9311",
+    "title_norm": "capitalmarketattentionandcorporategreeninnovationperformanceevidencefrominstitutionalownershipandinvestorheterogeneity",
+    "version": "",
+    "doi": "10.1080/23322039.2026.2779409",
+    "last_seen": "2026-12-17",
+    "emitted": true,
+    "author_keys": [
+      "yangzou",
+      "zhihaozhang"
+    ]
   }
 }

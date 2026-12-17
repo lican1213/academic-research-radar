@@ -1,10 +1,10 @@
-# Academic Research Radar — 2026-12-16T19:55:08.664180+00:00
+# Academic Research Radar — 2026-12-17T02:21:56.392489+00:00
 
-**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 11
+**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 10
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 479 records
+- crossref: ok; 16/16 queries; 478 records
 - arxiv: ok; 4/4 queries; 32 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 9/9; optional RSS=degraded; 83 metadata rows
   - Error: 管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok

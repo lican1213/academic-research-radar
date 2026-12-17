@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-16T19:56:50.614350+00:00",
-  "window_start": "2026-12-14T19:56:50.614350+00:00",
-  "run_id": "49890289085",
-  "head_sha": "412408b405a509faa4c5cf4539774e853c053135",
+  "built_at": "2026-12-17T02:24:23.025699+00:00",
+  "window_start": "2026-12-15T02:24:23.025699+00:00",
+  "run_id": "49958596525",
+  "head_sha": "5f90c3a91fd7f0541ddb4e1f9c2ab0088b319025",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-16T19:55:08Z",
-  "latest_blob_sha": "45032c2f3189433fd5ada7465c35c5e3bdd48ae8",
+  "scan_started_at": "2026-12-17T02:21:55Z",
+  "latest_blob_sha": "91f450cbe868aee67fb43ff63942263c6f441fdf",
   "current": {
-    "generated_at": "2026-12-16T19:55:08.664180+00:00",
+    "generated_at": "2026-12-17T02:21:56.392489+00:00",
     "status": "degraded",
-    "since": "2026-12-13",
-    "scanned_candidates": 393,
-    "prefilter_pass_count": 11,
+    "since": "2026-12-14",
+    "scanned_candidates": 390,
+    "prefilter_pass_count": 10,
     "data_commit": null,
     "new_candidates": [],
     "chinese_new_candidates": [],
@@ -26,7 +26,7 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 479,
+      "records": 478,
       "errors": []
     },
     "arxiv": {
@@ -461,14 +461,6 @@
       "url": "https://doi.org/10.21203/rs.3.rs-10787167/v1"
     },
     {
-      "title": "Artificial intelligence and supply chain resilience in the automotive industry: a systematic literature-based analysis",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-13",
-      "url": "https://doi.org/10.1108/lore-10-2025-0144"
-    },
-    {
       "title": "Digital Transformation and Supply Chain Resilience: Mechanisms Based on Supply–Demand Relationships, Innovation, and Green Supply Chains",
       "project": "P1",
       "score": 50,
@@ -488,6 +480,17 @@
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-16T19:55:08.664180+00:00",
+      "status": "degraded",
+      "since": "2026-12-13",
+      "scanned_candidates": 393,
+      "prefilter_pass_count": 11,
+      "data_commit": "5f90c3a91fd7f0541ddb4e1f9c2ab0088b319025",
+      "new_candidates": [],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-16T04:44:43.755751+00:00",
       "status": "degraded",

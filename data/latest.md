@@ -1,6 +1,6 @@
-# Academic Research Radar — 2026-12-17T16:31:35.353024+00:00
+# Academic Research Radar — 2026-12-18T01:29:02.114710+00:00
 
-**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 9
+**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 9
 
 This is metadata triage, not a verified reading or recommendation.
 
@@ -28,5 +28,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Digital technologies and agri-food supply chain resilience: a socio-technical perspective on governance-moderated digital resilience under geopolitical disruptions](https://doi.org/10.3846/jbem.2026.29350) — P1, prefilter 50, crossref_registration 2026-12-17, new
-- [Capital market attention and corporate green innovation performance: evidence from institutional ownership and investor heterogeneity](https://doi.org/10.1080/23322039.2026.2779409) — P3, prefilter 42, crossref_registration 2026-12-17, new
+- [Supply Chain Resilience. A Case Study in Global High-Tech Company](https://doi.org/10.1109/iccst69642.2026.11833548) — P1, prefilter 50, crossref_registration 2026-12-17, new

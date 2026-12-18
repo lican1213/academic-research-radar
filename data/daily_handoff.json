@@ -1,72 +1,48 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-17T16:34:05.048054+00:00",
-  "window_start": "2026-12-15T16:34:05.048054+00:00",
-  "run_id": "50101955442",
-  "head_sha": "fe3519d53e8cf2fc7f28948d57f14fd7dec4be74",
+  "built_at": "2026-12-18T01:31:43.978616+00:00",
+  "window_start": "2026-12-16T01:31:43.978616+00:00",
+  "run_id": "50201423741",
+  "head_sha": "1d4b884c586f55aac18df5972cb3e974d15344ef",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-17T16:31:35Z",
-  "latest_blob_sha": "ef8bff59c413bb460b6612225d30ae18a049d7cc",
+  "scan_started_at": "2026-12-18T01:29:01Z",
+  "latest_blob_sha": "e88274151aa4c243bc38906c8e1437979945fbdf",
   "current": {
-    "generated_at": "2026-12-17T16:31:35.353024+00:00",
+    "generated_at": "2026-12-18T01:29:02.114710+00:00",
     "status": "degraded",
-    "since": "2026-12-14",
-    "scanned_candidates": 385,
+    "since": "2026-12-15",
+    "scanned_candidates": 375,
     "prefilter_pass_count": 9,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.3846/jbem.2026.29350",
-        "title": "Digital technologies and agri-food supply chain resilience: a socio-technical perspective on governance-moderated digital resilience under geopolitical disruptions",
+        "id": "doi:10.1109/iccst69642.2026.11833548",
+        "title": "Supply Chain Resilience. A Case Study in Global High-Tech Company",
         "authors": [
-          "Parisa Sabbagh",
-          "Mangirdas Morkūnas"
+          "Jukka Ojasalo",
+          "Tomi Hardén"
         ],
-        "url": "https://doi.org/10.3846/jbem.2026.29350",
-        "doi": "10.3846/jbem.2026.29350",
+        "url": "https://doi.org/10.1109/iccst69642.2026.11833548",
+        "doi": "10.1109/iccst69642.2026.11833548",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Journal of Business Economics and Management",
-        "type": "journal-article",
-        "published_at": "2026-12-17",
+        "venue": "2026 IEEE International Carnahan Conference on Security Technology (ICCST)",
+        "type": "proceedings-article",
+        "published_at": "2026-10-01",
         "metadata_created_at": "2026-12-17",
         "event_at": "2026-12-17",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
         "prefilter_score": 50,
-        "change": "new"
-      },
-      {
-        "id": "doi:10.1080/23322039.2026.2779409",
-        "title": "Capital market attention and corporate green innovation performance: evidence from institutional ownership and investor heterogeneity",
-        "authors": [
-          "Yang Zou",
-          "Zhihao Zhang"
-        ],
-        "url": "https://doi.org/10.1080/23322039.2026.2779409",
-        "doi": "10.1080/23322039.2026.2779409",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Cogent Economics &amp; Finance",
-        "type": "journal-article",
-        "published_at": "2026-12-17",
-        "metadata_created_at": "2026-12-17",
-        "event_at": "2026-12-17",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P3",
-        "prefilter_score": 42,
         "change": "new",
         "alternate_ids": [
-          "doi:10.1080/23322039.2026.2779409"
+          "doi:10.1109/iccst69642.2026.11833548"
         ]
       }
     ],
@@ -505,14 +481,6 @@
   ],
   "prefilter_diagnostics": [
     {
-      "title": "Patient capital and the investment–financing maturity mismatch of firms: Evidence from government guidance funds in China",
-      "project": "P0",
-      "score": 45,
-      "source": "crossref",
-      "event_at": "2026-12-14",
-      "url": "https://doi.org/10.21203/rs.3.rs-10787167/v1"
-    },
-    {
       "title": "Digital Transformation and Supply Chain Resilience: Mechanisms Based on Supply–Demand Relationships, Innovation, and Green Supply Chains",
       "project": "P1",
       "score": 50,
@@ -532,6 +500,69 @@
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-17T16:31:35.353024+00:00",
+      "status": "degraded",
+      "since": "2026-12-14",
+      "scanned_candidates": 385,
+      "prefilter_pass_count": 9,
+      "data_commit": "1d4b884c586f55aac18df5972cb3e974d15344ef",
+      "new_candidates": [
+        {
+          "id": "doi:10.3846/jbem.2026.29350",
+          "title": "Digital technologies and agri-food supply chain resilience: a socio-technical perspective on governance-moderated digital resilience under geopolitical disruptions",
+          "authors": [
+            "Parisa Sabbagh",
+            "Mangirdas Morkūnas"
+          ],
+          "url": "https://doi.org/10.3846/jbem.2026.29350",
+          "doi": "10.3846/jbem.2026.29350",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Journal of Business Economics and Management",
+          "type": "journal-article",
+          "published_at": "2026-12-17",
+          "metadata_created_at": "2026-12-17",
+          "event_at": "2026-12-17",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new"
+        },
+        {
+          "id": "doi:10.1080/23322039.2026.2779409",
+          "title": "Capital market attention and corporate green innovation performance: evidence from institutional ownership and investor heterogeneity",
+          "authors": [
+            "Yang Zou",
+            "Zhihao Zhang"
+          ],
+          "url": "https://doi.org/10.1080/23322039.2026.2779409",
+          "doi": "10.1080/23322039.2026.2779409",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Cogent Economics &amp; Finance",
+          "type": "journal-article",
+          "published_at": "2026-12-17",
+          "metadata_created_at": "2026-12-17",
+          "event_at": "2026-12-17",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P3",
+          "prefilter_score": 42,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.1080/23322039.2026.2779409"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-17T02:21:56.392489+00:00",
       "status": "degraded",

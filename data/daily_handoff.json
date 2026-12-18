@@ -1,49 +1,97 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-18T01:31:43.978616+00:00",
-  "window_start": "2026-12-16T01:31:43.978616+00:00",
-  "run_id": "50201423741",
-  "head_sha": "1d4b884c586f55aac18df5972cb3e974d15344ef",
+  "built_at": "2026-12-18T16:17:40.868420+00:00",
+  "window_start": "2026-12-16T16:17:40.868420+00:00",
+  "run_id": "50335402815",
+  "head_sha": "a736f68532cba7fb26f8b89982507679569f4d1f",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-18T01:29:01Z",
-  "latest_blob_sha": "e88274151aa4c243bc38906c8e1437979945fbdf",
+  "scan_started_at": "2026-12-18T16:13:40Z",
+  "latest_blob_sha": "9320d29744106029240f787157fcd3d49a9c51f2",
   "current": {
-    "generated_at": "2026-12-18T01:29:02.114710+00:00",
+    "generated_at": "2026-12-18T16:13:40.229575+00:00",
     "status": "degraded",
     "since": "2026-12-15",
-    "scanned_candidates": 375,
-    "prefilter_pass_count": 9,
+    "scanned_candidates": 381,
+    "prefilter_pass_count": 10,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.1109/iccst69642.2026.11833548",
-        "title": "Supply Chain Resilience. A Case Study in Global High-Tech Company",
+        "id": "doi:10.65976/3106-1540.2026.08.017",
+        "title": "平陆运河赋能中国-东盟跨境供应链韧性的作用机制与实现路径",
         "authors": [
-          "Jukka Ojasalo",
-          "Tomi Hardén"
+          "欣欣 王",
+          "松银 闫",
+          "桂媛 黄"
         ],
-        "url": "https://doi.org/10.1109/iccst69642.2026.11833548",
-        "doi": "10.1109/iccst69642.2026.11833548",
+        "url": "https://doi.org/10.65976/3106-1540.2026.08.017",
+        "doi": "10.65976/3106-1540.2026.08.017",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "2026 IEEE International Carnahan Conference on Security Technology (ICCST)",
-        "type": "proceedings-article",
-        "published_at": "2026-10-01",
-        "metadata_created_at": "2026-12-17",
-        "event_at": "2026-12-17",
+        "venue": "现代发展研究",
+        "type": "journal-article",
+        "published_at": "2026-08-25",
+        "metadata_created_at": "2026-12-18",
+        "event_at": "2026-12-18",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
         "prefilter_score": 50,
         "change": "new",
         "alternate_ids": [
-          "doi:10.1109/iccst69642.2026.11833548"
+          "doi:10.65976/3106-1540.2026.08.017"
         ]
+      },
+      {
+        "id": "doi:10.2139/ssrn.7798921",
+        "title": "Chips on the Table: Export Controls, Critical Minerals, And the Global AI Rollout",
+        "authors": [
+          "David Radi"
+        ],
+        "url": "https://doi.org/10.2139/ssrn.7798921",
+        "doi": "10.2139/ssrn.7798921",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "",
+        "type": "posted-content",
+        "published_at": "2026-01-01",
+        "metadata_created_at": "2026-12-18",
+        "event_at": "2026-12-18",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 46,
+        "change": "new"
+      },
+      {
+        "id": "doi:10.1080/00036846.2026.2777983",
+        "title": "From relationship disruption to adaptive reconfiguration: U.S. export controls and Chinese firms’ supply chains",
+        "authors": [
+          "Hongyu Hou",
+          "Xuemin Bi"
+        ],
+        "url": "https://doi.org/10.1080/00036846.2026.2777983",
+        "doi": "10.1080/00036846.2026.2777983",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Applied Economics",
+        "type": "journal-article",
+        "published_at": "2026-12-18",
+        "metadata_created_at": "2026-12-18",
+        "event_at": "2026-12-18",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 46,
+        "change": "new"
       }
     ],
     "chinese_new_candidates": [],
@@ -61,26 +109,36 @@
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 32,
+      "records": 33,
       "errors": []
     },
     "chinese_journals": {
       "status": "degraded",
       "queries_ok": 9,
       "queries_total": 9,
-      "records": 83,
+      "records": 92,
       "errors": [
-        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok"
+        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok",
+        "NCPSSD topic index: failed (0/8)"
       ],
       "article_level_ok": 8,
       "article_level_total": 9,
       "rss_health": "degraded",
       "ncpssd_topic_index": {
-        "status": "ok",
-        "queries_ok": 8,
+        "status": "failed",
+        "queries_ok": 0,
         "queries_total": 8,
-        "records": 20,
-        "errors": []
+        "records": 0,
+        "errors": [
+          "耐心资本: TimeoutError: The read operation timed out",
+          "专利出海: TimeoutError: The read operation timed out",
+          "协同出海: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
+          "供应链韧性: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
+          "供应链关系: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
+          "对外直接投资: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
+          "专利文本: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
+          "人工智能: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout"
+        ]
       }
     }
   },
@@ -137,12 +195,13 @@
       "status": "ok",
       "coverage_kind": "issue_bound_links",
       "source_kind": "catalog",
-      "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-      "article_link_count": 9,
-      "issue_metadata_count": 9,
+      "url": "https://m.ncpssd.cn/journal/details?gch=93800A&langType=1&nav=1",
+      "article_link_count": 18,
+      "issue_metadata_count": 18,
+      "reason": "primary_source_unavailable; catalog_fallback",
       "snapshot_counts": {
-        "total": 9,
-        "current_issue": 9,
+        "total": 18,
+        "current_issue": 18,
         "historical_or_unbound": 0,
         "verified_links": 0,
         "verified_dates": 0
@@ -189,8 +248,8 @@
       "source_attempts": [
         {
           "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
-          "status": "stale_index",
-          "issue": "2026-10"
+          "status": "failed",
+          "error": "TimeoutError: The read operation timed out"
         },
         {
           "url": "https://www.cqvip.com/journal/95499X/95499X",
@@ -200,8 +259,8 @@
         },
         {
           "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
-          "status": "stale_index",
-          "issue": "2026-10"
+          "status": "failed",
+          "error": "TimeoutError: The read operation timed out"
         }
       ],
       "snapshot_counts": {
@@ -487,19 +546,50 @@
       "source": "crossref",
       "event_at": "2026-12-15",
       "url": "https://doi.org/10.54097/k6096a77"
-    },
-    {
-      "title": "Digital technologies and agri-food supply chain resilience: a socio-technical perspective on governance-moderated digital resilience under geopolitical disruptions",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-17",
-      "url": "https://doi.org/10.3846/jbem.2026.29350"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-18T01:29:02.114710+00:00",
+      "status": "degraded",
+      "since": "2026-12-15",
+      "scanned_candidates": 375,
+      "prefilter_pass_count": 9,
+      "data_commit": "a736f68532cba7fb26f8b89982507679569f4d1f",
+      "new_candidates": [
+        {
+          "id": "doi:10.1109/iccst69642.2026.11833548",
+          "title": "Supply Chain Resilience. A Case Study in Global High-Tech Company",
+          "authors": [
+            "Jukka Ojasalo",
+            "Tomi Hardén"
+          ],
+          "url": "https://doi.org/10.1109/iccst69642.2026.11833548",
+          "doi": "10.1109/iccst69642.2026.11833548",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "2026 IEEE International Carnahan Conference on Security Technology (ICCST)",
+          "type": "proceedings-article",
+          "published_at": "2026-10-01",
+          "metadata_created_at": "2026-12-17",
+          "event_at": "2026-12-17",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.1109/iccst69642.2026.11833548"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-17T16:31:35.353024+00:00",
       "status": "degraded",
@@ -582,174 +672,6 @@
       "prefilter_pass_count": 11,
       "data_commit": "5f90c3a91fd7f0541ddb4e1f9c2ab0088b319025",
       "new_candidates": [],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-16T04:44:43.755751+00:00",
-      "status": "degraded",
-      "since": "2026-12-13",
-      "scanned_candidates": 392,
-      "prefilter_pass_count": 13,
-      "data_commit": "412408b405a509faa4c5cf4539774e853c053135",
-      "new_candidates": [
-        {
-          "id": "doi:10.54097/k6096a77",
-          "title": "Digital Transformation and Supply Chain Resilience: Mechanisms Based on Supply–Demand Relationships, Innovation, and Green Supply Chains",
-          "authors": [
-            "Xinwen Li"
-          ],
-          "url": "https://doi.org/10.54097/k6096a77",
-          "doi": "10.54097/k6096a77",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Highlights in Business, Economics and Management",
-          "type": "journal-article",
-          "published_at": "2026-12-15",
-          "metadata_created_at": "2026-12-15",
-          "event_at": "2026-12-15",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.54097/k6096a77"
-          ]
-        },
-        {
-          "id": "doi:10.21872/annual2026_17830",
-          "title": "Enhancing Supply Chain Resilience through Reverse Engineering and Localized Manufacturing of Critical Industrial Components",
-          "authors": [
-            "LUIZ AUGUSTO ARBUGERI"
-          ],
-          "url": "https://doi.org/10.21872/annual2026_17830",
-          "doi": "10.21872/annual2026_17830",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "IISE Annual Conference &amp; Expo 2026",
-          "type": "proceedings-article",
-          "published_at": null,
-          "metadata_created_at": "2026-12-15",
-          "event_at": "2026-12-15",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.21872/annual2026_17830"
-          ]
-        },
-        {
-          "id": "doi:10.21872/annual2026_17362",
-          "title": "Evaluation of Supply Chain Resilience: A Literature Review of Research Trends and Emerging Challenges",
-          "authors": [
-            "MD Sarder",
-            "Nayeem Nahid"
-          ],
-          "url": "https://doi.org/10.21872/annual2026_17362",
-          "doi": "10.21872/annual2026_17362",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "IISE Annual Conference &amp; Expo 2026",
-          "type": "proceedings-article",
-          "published_at": null,
-          "metadata_created_at": "2026-12-15",
-          "event_at": "2026-12-15",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.21872/annual2026_17362"
-          ]
-        },
-        {
-          "id": "doi:10.51578/j.sitektransmar.v8i2.199",
-          "title": "Supply Chain Resilience In Facing Geopolitical Disruption: A Case Study Of Maritime Shipping Operations",
-          "authors": [
-            "Jarot Delta Susanto",
-            "Suparman",
-            "Afnina"
-          ],
-          "url": "https://doi.org/10.51578/j.sitektransmar.v8i2.199",
-          "doi": "10.51578/j.sitektransmar.v8i2.199",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Jurnal Sains Teknologi Transportasi Maritim",
-          "type": "journal-article",
-          "published_at": "2026-11-29",
-          "metadata_created_at": "2026-12-16",
-          "event_at": "2026-12-16",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.51578/j.sitektransmar.v8i2.199"
-          ]
-        },
-        {
-          "id": "doi:10.58532/nbennurv6b3522c15",
-          "title": "GEOPOLITICAL RISK, EXCHANGE RATE VOLATILITY, AND SUPPLY CHAIN FINANCIAL RISK: A CONCEPTUAL ANALYSIS",
-          "authors": [
-            "Javokhirbek Yuldashev",
-            "Dr. Nagala Shyam Venkata Nooka Raju"
-          ],
-          "url": "https://doi.org/10.58532/nbennurv6b3522c15",
-          "doi": "10.58532/nbennurv6b3522c15",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "IIP Series",
-          "type": "book-chapter",
-          "published_at": "2026-12-01",
-          "metadata_created_at": "2026-12-15",
-          "event_at": "2026-12-15",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 45,
-          "change": "new"
-        },
-        {
-          "id": "doi:10.1016/j.jengtecman.2026.102047",
-          "title": "Turning pressure into momentum: A supply chain perspective on focal firms’ technological blockades and partner firms’ breakthrough innovation",
-          "authors": [
-            "Dongliang Yuan",
-            "Yujing Zhang",
-            "Jiayi He"
-          ],
-          "url": "https://doi.org/10.1016/j.jengtecman.2026.102047",
-          "doi": "10.1016/j.jengtecman.2026.102047",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Journal of Engineering and Technology Management",
-          "type": "journal-article",
-          "published_at": "2027-01-01",
-          "metadata_created_at": "2026-12-16",
-          "event_at": "2026-12-16",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P2",
-          "prefilter_score": 42,
-          "change": "new"
-        }
-      ],
       "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }

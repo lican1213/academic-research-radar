@@ -3261,5 +3261,77 @@
       "jukkaojasalo",
       "tomihardén"
     ]
+  },
+  "doi:10.65976/3106-1540.2026.08.017": {
+    "fingerprint": "6cdc92e6a9fe0c20ae58",
+    "title_norm": "平陆运河赋能中国东盟跨境供应链韧性的作用机制与实现路径",
+    "version": "",
+    "doi": "10.65976/3106-1540.2026.08.017",
+    "last_seen": "2026-12-18",
+    "emitted": true,
+    "author_keys": [
+      "松银闫",
+      "桂媛黄",
+      "欣欣王"
+    ]
+  },
+  "title:平陆运河赋能中国东盟跨境供应链韧性的作用机制与实现路径": {
+    "fingerprint": "6cdc92e6a9fe0c20ae58",
+    "title_norm": "平陆运河赋能中国东盟跨境供应链韧性的作用机制与实现路径",
+    "version": "",
+    "doi": "10.65976/3106-1540.2026.08.017",
+    "last_seen": "2026-12-18",
+    "emitted": true,
+    "author_keys": [
+      "松银闫",
+      "桂媛黄",
+      "欣欣王"
+    ]
+  },
+  "doi:10.2139/ssrn.7798921": {
+    "fingerprint": "e8990362755aeae91ba3",
+    "title_norm": "chipsonthetableexportcontrolscriticalmineralsandtheglobalairollout",
+    "version": "",
+    "doi": "10.2139/ssrn.7798921",
+    "last_seen": "2026-12-18",
+    "emitted": true,
+    "author_keys": [
+      "davidradi"
+    ]
+  },
+  "title:chipsonthetableexportcontrolscriticalmineralsandtheglobalairollout": {
+    "fingerprint": "e8990362755aeae91ba3",
+    "title_norm": "chipsonthetableexportcontrolscriticalmineralsandtheglobalairollout",
+    "version": "",
+    "doi": "10.2139/ssrn.7798921",
+    "last_seen": "2026-12-18",
+    "emitted": true,
+    "author_keys": [
+      "davidradi"
+    ]
+  },
+  "doi:10.1080/00036846.2026.2777983": {
+    "fingerprint": "7e41e2ae485ac8ccfd36",
+    "title_norm": "fromrelationshipdisruptiontoadaptivereconfigurationusexportcontrolsandchinesefirmssupplychains",
+    "version": "",
+    "doi": "10.1080/00036846.2026.2777983",
+    "last_seen": "2026-12-18",
+    "emitted": true,
+    "author_keys": [
+      "hongyuhou",
+      "xueminbi"
+    ]
+  },
+  "title:fromrelationshipdisruptiontoadaptivereconfigurationusexportcontrolsandchinesefirmssupplychains": {
+    "fingerprint": "7e41e2ae485ac8ccfd36",
+    "title_norm": "fromrelationshipdisruptiontoadaptivereconfigurationusexportcontrolsandchinesefirmssupplychains",
+    "version": "",
+    "doi": "10.1080/00036846.2026.2777983",
+    "last_seen": "2026-12-18",
+    "emitted": true,
+    "author_keys": [
+      "hongyuhou",
+      "xueminbi"
+    ]
   }
 }

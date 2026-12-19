@@ -1,233 +1,49 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-19T01:17:54.567846+00:00",
-  "window_start": "2026-12-17T01:17:54.567846+00:00",
-  "run_id": "50423980300",
-  "head_sha": "77f63f53131a88fc35f198223ed23abd929c6fa1",
+  "built_at": "2026-12-19T15:29:30.519051+00:00",
+  "window_start": "2026-12-17T15:29:30.519051+00:00",
+  "run_id": "50504899707",
+  "head_sha": "dccc59fd8b09a2a0854ea51b72debfc8a6feb09c",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-19T01:15:45Z",
-  "latest_blob_sha": "b15b01c27fb5cb88f9741b42e563d2eda0dbf658",
+  "scan_started_at": "2026-12-19T15:27:46Z",
+  "latest_blob_sha": "8adf9c99c463defb0749e893d614f1736c4e31d5",
   "current": {
-    "generated_at": "2026-12-19T01:15:45.726854+00:00",
+    "generated_at": "2026-12-19T15:27:47.068369+00:00",
     "status": "degraded",
     "since": "2026-12-16",
-    "scanned_candidates": 366,
+    "scanned_candidates": 370,
     "prefilter_pass_count": 16,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.4337/9781035336685.00016",
-        "title": "Concluding remarks on The International Patent Practice Narrative",
+        "id": "doi:10.83914/doi-1561.26.22.017",
+        "title": "AI赋能新能源汽车供应链韧性提升的路径研究",
         "authors": [
-          "Wissam Aoun"
+          "董鹏龙",
+          "杨丽华",
+          "陈震午"
         ],
-        "url": "https://doi.org/10.4337/9781035336685.00016",
-        "doi": "10.4337/9781035336685.00016",
+        "url": "https://doi.org/10.83914/doi-1561.26.22.017",
+        "doi": "10.83914/doi-1561.26.22.017",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "The International Patent Practice Narrative",
-        "type": "book-chapter",
-        "published_at": "2026-12-08",
-        "metadata_created_at": "2026-12-18",
-        "event_at": "2026-12-18",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P0",
-        "prefilter_score": 54,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.4337/9781035336685.00016"
-        ]
-      },
-      {
-        "id": "doi:10.4337/9781035336685.00004",
-        "title": "Introduction to The International Patent Practice Narrative",
-        "authors": [
-          "Wissam Aoun"
-        ],
-        "url": "https://doi.org/10.4337/9781035336685.00004",
-        "doi": "10.4337/9781035336685.00004",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "The International Patent Practice Narrative",
-        "type": "book-chapter",
-        "published_at": "2026-12-08",
-        "metadata_created_at": "2026-12-18",
-        "event_at": "2026-12-18",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P0",
-        "prefilter_score": 54,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.4337/9781035336685.00004"
-        ]
-      },
-      {
-        "id": "doi:10.4337/9781035336685",
-        "title": "The International Patent Practice Narrative",
-        "authors": [
-          "Wissam Aoun"
-        ],
-        "url": "https://doi.org/10.4337/9781035336685",
-        "doi": "10.4337/9781035336685",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "",
-        "type": "monograph",
-        "published_at": "2026-12-08",
-        "metadata_created_at": "2026-12-18",
-        "event_at": "2026-12-18",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P0",
-        "prefilter_score": 54,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.4337/9781035336685"
-        ]
-      },
-      {
-        "id": "doi:10.4337/9781035336685.00010",
-        "title": "The legitimizing of professionalized “agency” in international patent practice part 1: patent law's writer",
-        "authors": [
-          "Wissam Aoun"
-        ],
-        "url": "https://doi.org/10.4337/9781035336685.00010",
-        "doi": "10.4337/9781035336685.00010",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "The International Patent Practice Narrative",
-        "type": "book-chapter",
-        "published_at": "2026-12-08",
-        "metadata_created_at": "2026-12-18",
-        "event_at": "2026-12-18",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P0",
-        "prefilter_score": 54,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.4337/9781035336685.00010"
-        ]
-      },
-      {
-        "id": "doi:10.4337/9781035336685.00011",
-        "title": "The legitimizing of professionalized “agency” in international patent practice part 2: patent law's reader",
-        "authors": [
-          "Wissam Aoun"
-        ],
-        "url": "https://doi.org/10.4337/9781035336685.00011",
-        "doi": "10.4337/9781035336685.00011",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "The International Patent Practice Narrative",
-        "type": "book-chapter",
-        "published_at": "2026-12-08",
-        "metadata_created_at": "2026-12-18",
-        "event_at": "2026-12-18",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P0",
-        "prefilter_score": 54,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.4337/9781035336685.00011"
-        ]
-      },
-      {
-        "id": "doi:10.1016/j.procs.2026.12.018",
-        "title": "AI-Enabled Decision Support for Supply Chain Resilience: Detecting Port Throughput Anomalies under Global Pressure",
-        "authors": [
-          "Patrick Brandtner",
-          "Franz Staberhofer"
-        ],
-        "url": "https://doi.org/10.1016/j.procs.2026.12.018",
-        "doi": "10.1016/j.procs.2026.12.018",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Procedia Computer Science",
+        "venue": "科学创新",
         "type": "journal-article",
-        "published_at": "2026-01-01",
-        "metadata_created_at": "2026-12-17",
-        "event_at": "2026-12-17",
+        "published_at": "2026-11-15",
+        "metadata_created_at": "2026-12-19",
+        "event_at": "2026-12-19",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
         "prefilter_score": 50,
         "change": "new",
         "alternate_ids": [
-          "doi:10.1016/j.procs.2026.12.018"
-        ]
-      },
-      {
-        "id": "doi:10.4018/979-8-2600-2183-5.ch004",
-        "title": "Digital Logistics Platforms as Enablers of Supply Chain Resilience",
-        "authors": [
-          "Umut Kazancı",
-          "Ilknur Yardımcı-Coşkun"
-        ],
-        "url": "https://doi.org/10.4018/979-8-2600-2183-5.ch004",
-        "doi": "10.4018/979-8-2600-2183-5.ch004",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Advanced Digital Platforms for Efficiency and Resilience in Logistics",
-        "type": "book-chapter",
-        "published_at": "2026-12-11",
-        "metadata_created_at": "2026-12-18",
-        "event_at": "2026-12-18",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.4018/979-8-2600-2183-5.ch004"
-        ]
-      },
-      {
-        "id": "doi:10.3390/su182413014",
-        "title": "Text-Based Index for Supply Chain Resilience Strategic Attention in NEV Industry: Construction and Empirical Evidence from China",
-        "authors": [
-          "Ruoxiao Wang",
-          "Ying Li",
-          "Jimei Qiao"
-        ],
-        "url": "https://doi.org/10.3390/su182413014",
-        "doi": "10.3390/su182413014",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Sustainability",
-        "type": "journal-article",
-        "published_at": "2026-12-18",
-        "metadata_created_at": "2026-12-18",
-        "event_at": "2026-12-18",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.3390/su182413014"
+          "doi:10.83914/doi-1561.26.22.017"
         ]
       }
     ],
@@ -718,6 +534,230 @@
   "history_gaps": [],
   "history": [
     {
+      "generated_at": "2026-12-19T01:15:45.726854+00:00",
+      "status": "degraded",
+      "since": "2026-12-16",
+      "scanned_candidates": 366,
+      "prefilter_pass_count": 16,
+      "data_commit": "dccc59fd8b09a2a0854ea51b72debfc8a6feb09c",
+      "new_candidates": [
+        {
+          "id": "doi:10.4337/9781035336685.00016",
+          "title": "Concluding remarks on The International Patent Practice Narrative",
+          "authors": [
+            "Wissam Aoun"
+          ],
+          "url": "https://doi.org/10.4337/9781035336685.00016",
+          "doi": "10.4337/9781035336685.00016",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "The International Patent Practice Narrative",
+          "type": "book-chapter",
+          "published_at": "2026-12-08",
+          "metadata_created_at": "2026-12-18",
+          "event_at": "2026-12-18",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P0",
+          "prefilter_score": 54,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.4337/9781035336685.00016"
+          ]
+        },
+        {
+          "id": "doi:10.4337/9781035336685.00004",
+          "title": "Introduction to The International Patent Practice Narrative",
+          "authors": [
+            "Wissam Aoun"
+          ],
+          "url": "https://doi.org/10.4337/9781035336685.00004",
+          "doi": "10.4337/9781035336685.00004",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "The International Patent Practice Narrative",
+          "type": "book-chapter",
+          "published_at": "2026-12-08",
+          "metadata_created_at": "2026-12-18",
+          "event_at": "2026-12-18",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P0",
+          "prefilter_score": 54,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.4337/9781035336685.00004"
+          ]
+        },
+        {
+          "id": "doi:10.4337/9781035336685",
+          "title": "The International Patent Practice Narrative",
+          "authors": [
+            "Wissam Aoun"
+          ],
+          "url": "https://doi.org/10.4337/9781035336685",
+          "doi": "10.4337/9781035336685",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "",
+          "type": "monograph",
+          "published_at": "2026-12-08",
+          "metadata_created_at": "2026-12-18",
+          "event_at": "2026-12-18",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P0",
+          "prefilter_score": 54,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.4337/9781035336685"
+          ]
+        },
+        {
+          "id": "doi:10.4337/9781035336685.00010",
+          "title": "The legitimizing of professionalized “agency” in international patent practice part 1: patent law's writer",
+          "authors": [
+            "Wissam Aoun"
+          ],
+          "url": "https://doi.org/10.4337/9781035336685.00010",
+          "doi": "10.4337/9781035336685.00010",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "The International Patent Practice Narrative",
+          "type": "book-chapter",
+          "published_at": "2026-12-08",
+          "metadata_created_at": "2026-12-18",
+          "event_at": "2026-12-18",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P0",
+          "prefilter_score": 54,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.4337/9781035336685.00010"
+          ]
+        },
+        {
+          "id": "doi:10.4337/9781035336685.00011",
+          "title": "The legitimizing of professionalized “agency” in international patent practice part 2: patent law's reader",
+          "authors": [
+            "Wissam Aoun"
+          ],
+          "url": "https://doi.org/10.4337/9781035336685.00011",
+          "doi": "10.4337/9781035336685.00011",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "The International Patent Practice Narrative",
+          "type": "book-chapter",
+          "published_at": "2026-12-08",
+          "metadata_created_at": "2026-12-18",
+          "event_at": "2026-12-18",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P0",
+          "prefilter_score": 54,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.4337/9781035336685.00011"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.procs.2026.12.018",
+          "title": "AI-Enabled Decision Support for Supply Chain Resilience: Detecting Port Throughput Anomalies under Global Pressure",
+          "authors": [
+            "Patrick Brandtner",
+            "Franz Staberhofer"
+          ],
+          "url": "https://doi.org/10.1016/j.procs.2026.12.018",
+          "doi": "10.1016/j.procs.2026.12.018",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Procedia Computer Science",
+          "type": "journal-article",
+          "published_at": "2026-01-01",
+          "metadata_created_at": "2026-12-17",
+          "event_at": "2026-12-17",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.1016/j.procs.2026.12.018"
+          ]
+        },
+        {
+          "id": "doi:10.4018/979-8-2600-2183-5.ch004",
+          "title": "Digital Logistics Platforms as Enablers of Supply Chain Resilience",
+          "authors": [
+            "Umut Kazancı",
+            "Ilknur Yardımcı-Coşkun"
+          ],
+          "url": "https://doi.org/10.4018/979-8-2600-2183-5.ch004",
+          "doi": "10.4018/979-8-2600-2183-5.ch004",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Advanced Digital Platforms for Efficiency and Resilience in Logistics",
+          "type": "book-chapter",
+          "published_at": "2026-12-11",
+          "metadata_created_at": "2026-12-18",
+          "event_at": "2026-12-18",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.4018/979-8-2600-2183-5.ch004"
+          ]
+        },
+        {
+          "id": "doi:10.3390/su182413014",
+          "title": "Text-Based Index for Supply Chain Resilience Strategic Attention in NEV Industry: Construction and Empirical Evidence from China",
+          "authors": [
+            "Ruoxiao Wang",
+            "Ying Li",
+            "Jimei Qiao"
+          ],
+          "url": "https://doi.org/10.3390/su182413014",
+          "doi": "10.3390/su182413014",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Sustainability",
+          "type": "journal-article",
+          "published_at": "2026-12-18",
+          "metadata_created_at": "2026-12-18",
+          "event_at": "2026-12-18",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.3390/su182413014"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
+    {
       "generated_at": "2026-12-18T16:13:40.229575+00:00",
       "status": "degraded",
       "since": "2026-12-15",
@@ -903,17 +943,6 @@
           ]
         }
       ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-17T02:21:56.392489+00:00",
-      "status": "degraded",
-      "since": "2026-12-14",
-      "scanned_candidates": 390,
-      "prefilter_pass_count": 10,
-      "data_commit": "fe3519d53e8cf2fc7f28948d57f14fd7dec4be74",
-      "new_candidates": [],
       "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }

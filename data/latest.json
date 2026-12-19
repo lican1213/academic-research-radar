@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:15:45.726854+00:00",
+  "generated_at": "2026-12-19T15:27:47.068369+00:00",
   "status": "degraded",
   "since": "2026-12-16",
   "source_status": {
@@ -44,7 +44,7 @@
           "journal": "经济研究",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-          "checked_at": "2026-12-19T01:15:45.726854+00:00",
+          "checked_at": "2026-12-19T15:27:47.068369+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -241,7 +241,7 @@
           "journal": "中国工业经济",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-          "checked_at": "2026-12-19T01:15:45.726854+00:00",
+          "checked_at": "2026-12-19T15:27:47.068369+00:00",
           "status": "ok",
           "issue": "2026-09",
           "issue_date": null,
@@ -410,7 +410,7 @@
           "journal": "管理世界",
           "source_kind": "catalog",
           "url": "https://www.cqvip.com/journal/95499X/95499X",
-          "checked_at": "2026-12-19T01:15:45.726854+00:00",
+          "checked_at": "2026-12-19T15:27:47.068369+00:00",
           "status": "rss_only",
           "issue": "2026-11",
           "issue_date": null,
@@ -468,7 +468,7 @@
           "journal": "世界经济",
           "source_kind": "publisher",
           "url": "https://sjjj.magtech.com.cn/CN/home",
-          "checked_at": "2026-12-19T01:15:45.726854+00:00",
+          "checked_at": "2026-12-19T15:27:47.068369+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": "2026-12-10",
@@ -595,7 +595,7 @@
           "journal": "数量经济技术经济研究",
           "source_kind": "publisher",
           "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-          "checked_at": "2026-12-19T01:15:45.726854+00:00",
+          "checked_at": "2026-12-19T15:27:47.068369+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -746,7 +746,7 @@
           "journal": "财经研究",
           "source_kind": "publisher",
           "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-          "checked_at": "2026-12-19T01:15:45.726854+00:00",
+          "checked_at": "2026-12-19T15:27:47.068369+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -926,7 +926,7 @@
           "journal": "金融研究",
           "source_kind": "publisher",
           "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-          "checked_at": "2026-12-19T01:15:45.726854+00:00",
+          "checked_at": "2026-12-19T15:27:47.068369+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": "2026-11-25",
@@ -1099,7 +1099,7 @@
           "journal": "国际贸易问题",
           "source_kind": "publisher",
           "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-19T01:15:45.726854+00:00",
+          "checked_at": "2026-12-19T15:27:47.068369+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1251,7 +1251,7 @@
           "journal": "世界经济研究",
           "source_kind": "publisher",
           "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-19T01:15:45.726854+00:00",
+          "checked_at": "2026-12-19T15:27:47.068369+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1397,7 +1397,7 @@
       }
     }
   },
-  "scanned_candidates": 366,
+  "scanned_candidates": 370,
   "prefilter_pass_count": 16,
   "prefilter_diagnostics": [
     {
@@ -1451,222 +1451,31 @@
   ],
   "new_candidates": [
     {
-      "id": "doi:10.4337/9781035336685.00016",
-      "title": "Concluding remarks on The International Patent Practice Narrative",
+      "id": "doi:10.83914/doi-1561.26.22.017",
+      "title": "AI赋能新能源汽车供应链韧性提升的路径研究",
       "authors": [
-        "Wissam Aoun"
+        "董鹏龙",
+        "杨丽华",
+        "陈震午"
       ],
-      "url": "https://doi.org/10.4337/9781035336685.00016",
-      "doi": "10.4337/9781035336685.00016",
+      "url": "https://doi.org/10.83914/doi-1561.26.22.017",
+      "doi": "10.83914/doi-1561.26.22.017",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "The International Patent Practice Narrative",
-      "type": "book-chapter",
-      "published_at": "2026-12-08",
-      "metadata_created_at": "2026-12-18",
-      "event_at": "2026-12-18",
-      "event_type": "crossref_registration",
-      "version": "",
-      "project": "P0",
-      "eligible": true,
-      "prefilter_score": 54,
-      "alternate_ids": [
-        "doi:10.4337/9781035336685.00016"
-      ],
-      "change": "new"
-    },
-    {
-      "id": "doi:10.4337/9781035336685.00004",
-      "title": "Introduction to The International Patent Practice Narrative",
-      "authors": [
-        "Wissam Aoun"
-      ],
-      "url": "https://doi.org/10.4337/9781035336685.00004",
-      "doi": "10.4337/9781035336685.00004",
-      "source": "crossref",
-      "sources": [
-        "crossref"
-      ],
-      "venue": "The International Patent Practice Narrative",
-      "type": "book-chapter",
-      "published_at": "2026-12-08",
-      "metadata_created_at": "2026-12-18",
-      "event_at": "2026-12-18",
-      "event_type": "crossref_registration",
-      "version": "",
-      "project": "P0",
-      "eligible": true,
-      "prefilter_score": 54,
-      "alternate_ids": [
-        "doi:10.4337/9781035336685.00004"
-      ],
-      "change": "new"
-    },
-    {
-      "id": "doi:10.4337/9781035336685",
-      "title": "The International Patent Practice Narrative",
-      "authors": [
-        "Wissam Aoun"
-      ],
-      "url": "https://doi.org/10.4337/9781035336685",
-      "doi": "10.4337/9781035336685",
-      "source": "crossref",
-      "sources": [
-        "crossref"
-      ],
-      "venue": "",
-      "type": "monograph",
-      "published_at": "2026-12-08",
-      "metadata_created_at": "2026-12-18",
-      "event_at": "2026-12-18",
-      "event_type": "crossref_registration",
-      "version": "",
-      "project": "P0",
-      "eligible": true,
-      "prefilter_score": 54,
-      "alternate_ids": [
-        "doi:10.4337/9781035336685"
-      ],
-      "change": "new"
-    },
-    {
-      "id": "doi:10.4337/9781035336685.00010",
-      "title": "The legitimizing of professionalized “agency” in international patent practice part 1: patent law's writer",
-      "authors": [
-        "Wissam Aoun"
-      ],
-      "url": "https://doi.org/10.4337/9781035336685.00010",
-      "doi": "10.4337/9781035336685.00010",
-      "source": "crossref",
-      "sources": [
-        "crossref"
-      ],
-      "venue": "The International Patent Practice Narrative",
-      "type": "book-chapter",
-      "published_at": "2026-12-08",
-      "metadata_created_at": "2026-12-18",
-      "event_at": "2026-12-18",
-      "event_type": "crossref_registration",
-      "version": "",
-      "project": "P0",
-      "eligible": true,
-      "prefilter_score": 54,
-      "alternate_ids": [
-        "doi:10.4337/9781035336685.00010"
-      ],
-      "change": "new"
-    },
-    {
-      "id": "doi:10.4337/9781035336685.00011",
-      "title": "The legitimizing of professionalized “agency” in international patent practice part 2: patent law's reader",
-      "authors": [
-        "Wissam Aoun"
-      ],
-      "url": "https://doi.org/10.4337/9781035336685.00011",
-      "doi": "10.4337/9781035336685.00011",
-      "source": "crossref",
-      "sources": [
-        "crossref"
-      ],
-      "venue": "The International Patent Practice Narrative",
-      "type": "book-chapter",
-      "published_at": "2026-12-08",
-      "metadata_created_at": "2026-12-18",
-      "event_at": "2026-12-18",
-      "event_type": "crossref_registration",
-      "version": "",
-      "project": "P0",
-      "eligible": true,
-      "prefilter_score": 54,
-      "alternate_ids": [
-        "doi:10.4337/9781035336685.00011"
-      ],
-      "change": "new"
-    },
-    {
-      "id": "doi:10.1016/j.procs.2026.12.018",
-      "title": "AI-Enabled Decision Support for Supply Chain Resilience: Detecting Port Throughput Anomalies under Global Pressure",
-      "authors": [
-        "Patrick Brandtner",
-        "Franz Staberhofer"
-      ],
-      "url": "https://doi.org/10.1016/j.procs.2026.12.018",
-      "doi": "10.1016/j.procs.2026.12.018",
-      "source": "crossref",
-      "sources": [
-        "crossref"
-      ],
-      "venue": "Procedia Computer Science",
+      "venue": "科学创新",
       "type": "journal-article",
-      "published_at": "2026-01-01",
-      "metadata_created_at": "2026-12-17",
-      "event_at": "2026-12-17",
+      "published_at": "2026-11-15",
+      "metadata_created_at": "2026-12-19",
+      "event_at": "2026-12-19",
       "event_type": "crossref_registration",
       "version": "",
       "project": "P1",
       "eligible": true,
       "prefilter_score": 50,
       "alternate_ids": [
-        "doi:10.1016/j.procs.2026.12.018"
-      ],
-      "change": "new"
-    },
-    {
-      "id": "doi:10.4018/979-8-2600-2183-5.ch004",
-      "title": "Digital Logistics Platforms as Enablers of Supply Chain Resilience",
-      "authors": [
-        "Umut Kazancı",
-        "Ilknur Yardımcı-Coşkun"
-      ],
-      "url": "https://doi.org/10.4018/979-8-2600-2183-5.ch004",
-      "doi": "10.4018/979-8-2600-2183-5.ch004",
-      "source": "crossref",
-      "sources": [
-        "crossref"
-      ],
-      "venue": "Advanced Digital Platforms for Efficiency and Resilience in Logistics",
-      "type": "book-chapter",
-      "published_at": "2026-12-11",
-      "metadata_created_at": "2026-12-18",
-      "event_at": "2026-12-18",
-      "event_type": "crossref_registration",
-      "version": "",
-      "project": "P1",
-      "eligible": true,
-      "prefilter_score": 50,
-      "alternate_ids": [
-        "doi:10.4018/979-8-2600-2183-5.ch004"
-      ],
-      "change": "new"
-    },
-    {
-      "id": "doi:10.3390/su182413014",
-      "title": "Text-Based Index for Supply Chain Resilience Strategic Attention in NEV Industry: Construction and Empirical Evidence from China",
-      "authors": [
-        "Ruoxiao Wang",
-        "Ying Li",
-        "Jimei Qiao"
-      ],
-      "url": "https://doi.org/10.3390/su182413014",
-      "doi": "10.3390/su182413014",
-      "source": "crossref",
-      "sources": [
-        "crossref"
-      ],
-      "venue": "Sustainability",
-      "type": "journal-article",
-      "published_at": "2026-12-18",
-      "metadata_created_at": "2026-12-18",
-      "event_at": "2026-12-18",
-      "event_type": "crossref_registration",
-      "version": "",
-      "project": "P1",
-      "eligible": true,
-      "prefilter_score": 50,
-      "alternate_ids": [
-        "doi:10.3390/su182413014"
+        "doi:10.83914/doi-1561.26.22.017"
       ],
       "change": "new"
     }
@@ -1677,7 +1486,7 @@
       "journal": "经济研究",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-      "checked_at": "2026-12-19T01:15:45.726854+00:00",
+      "checked_at": "2026-12-19T15:27:47.068369+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -1874,7 +1683,7 @@
       "journal": "中国工业经济",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-      "checked_at": "2026-12-19T01:15:45.726854+00:00",
+      "checked_at": "2026-12-19T15:27:47.068369+00:00",
       "status": "ok",
       "issue": "2026-09",
       "issue_date": null,
@@ -2043,7 +1852,7 @@
       "journal": "管理世界",
       "source_kind": "catalog",
       "url": "https://www.cqvip.com/journal/95499X/95499X",
-      "checked_at": "2026-12-19T01:15:45.726854+00:00",
+      "checked_at": "2026-12-19T15:27:47.068369+00:00",
       "status": "rss_only",
       "issue": "2026-11",
       "issue_date": null,
@@ -2101,7 +1910,7 @@
       "journal": "世界经济",
       "source_kind": "publisher",
       "url": "https://sjjj.magtech.com.cn/CN/home",
-      "checked_at": "2026-12-19T01:15:45.726854+00:00",
+      "checked_at": "2026-12-19T15:27:47.068369+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": "2026-12-10",
@@ -2228,7 +2037,7 @@
       "journal": "数量经济技术经济研究",
       "source_kind": "publisher",
       "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-      "checked_at": "2026-12-19T01:15:45.726854+00:00",
+      "checked_at": "2026-12-19T15:27:47.068369+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2379,7 +2188,7 @@
       "journal": "财经研究",
       "source_kind": "publisher",
       "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-      "checked_at": "2026-12-19T01:15:45.726854+00:00",
+      "checked_at": "2026-12-19T15:27:47.068369+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -2559,7 +2368,7 @@
       "journal": "金融研究",
       "source_kind": "publisher",
       "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-      "checked_at": "2026-12-19T01:15:45.726854+00:00",
+      "checked_at": "2026-12-19T15:27:47.068369+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": "2026-11-25",
@@ -2732,7 +2541,7 @@
       "journal": "国际贸易问题",
       "source_kind": "publisher",
       "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-19T01:15:45.726854+00:00",
+      "checked_at": "2026-12-19T15:27:47.068369+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2884,7 +2693,7 @@
       "journal": "世界经济研究",
       "source_kind": "publisher",
       "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-19T01:15:45.726854+00:00",
+      "checked_at": "2026-12-19T15:27:47.068369+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,

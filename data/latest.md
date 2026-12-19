@@ -1,6 +1,6 @@
-# Academic Research Radar — 2026-12-19T01:15:45.726854+00:00
+# Academic Research Radar — 2026-12-19T15:27:47.068369+00:00
 
-**Status:** degraded; **New or changed candidates:** 8; **Metadata prefilter passes:** 16
+**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 16
 
 This is metadata triage, not a verified reading or recommendation.
 
@@ -28,11 +28,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Concluding remarks on The International Patent Practice Narrative](https://doi.org/10.4337/9781035336685.00016) — P0, prefilter 54, crossref_registration 2026-12-18, new
-- [Introduction to The International Patent Practice Narrative](https://doi.org/10.4337/9781035336685.00004) — P0, prefilter 54, crossref_registration 2026-12-18, new
-- [The International Patent Practice Narrative](https://doi.org/10.4337/9781035336685) — P0, prefilter 54, crossref_registration 2026-12-18, new
-- [The legitimizing of professionalized “agency” in international patent practice part 1: patent law's writer](https://doi.org/10.4337/9781035336685.00010) — P0, prefilter 54, crossref_registration 2026-12-18, new
-- [The legitimizing of professionalized “agency” in international patent practice part 2: patent law's reader](https://doi.org/10.4337/9781035336685.00011) — P0, prefilter 54, crossref_registration 2026-12-18, new
-- [AI-Enabled Decision Support for Supply Chain Resilience: Detecting Port Throughput Anomalies under Global Pressure](https://doi.org/10.1016/j.procs.2026.12.018) — P1, prefilter 50, crossref_registration 2026-12-17, new
-- [Digital Logistics Platforms as Enablers of Supply Chain Resilience](https://doi.org/10.4018/979-8-2600-2183-5.ch004) — P1, prefilter 50, crossref_registration 2026-12-18, new
-- [Text-Based Index for Supply Chain Resilience Strategic Attention in NEV Industry: Construction and Empirical Evidence from China](https://doi.org/10.3390/su182413014) — P1, prefilter 50, crossref_registration 2026-12-18, new
+- [AI赋能新能源汽车供应链韧性提升的路径研究](https://doi.org/10.83914/doi-1561.26.22.017) — P1, prefilter 50, crossref_registration 2026-12-19, new

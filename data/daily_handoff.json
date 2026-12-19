@@ -1,40 +1,196 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-18T16:17:40.868420+00:00",
-  "window_start": "2026-12-16T16:17:40.868420+00:00",
-  "run_id": "50335402815",
-  "head_sha": "a736f68532cba7fb26f8b89982507679569f4d1f",
+  "built_at": "2026-12-19T01:17:54.567846+00:00",
+  "window_start": "2026-12-17T01:17:54.567846+00:00",
+  "run_id": "50423980300",
+  "head_sha": "77f63f53131a88fc35f198223ed23abd929c6fa1",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-18T16:13:40Z",
-  "latest_blob_sha": "9320d29744106029240f787157fcd3d49a9c51f2",
+  "scan_started_at": "2026-12-19T01:15:45Z",
+  "latest_blob_sha": "b15b01c27fb5cb88f9741b42e563d2eda0dbf658",
   "current": {
-    "generated_at": "2026-12-18T16:13:40.229575+00:00",
+    "generated_at": "2026-12-19T01:15:45.726854+00:00",
     "status": "degraded",
-    "since": "2026-12-15",
-    "scanned_candidates": 381,
-    "prefilter_pass_count": 10,
+    "since": "2026-12-16",
+    "scanned_candidates": 366,
+    "prefilter_pass_count": 16,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.65976/3106-1540.2026.08.017",
-        "title": "平陆运河赋能中国-东盟跨境供应链韧性的作用机制与实现路径",
+        "id": "doi:10.4337/9781035336685.00016",
+        "title": "Concluding remarks on The International Patent Practice Narrative",
         "authors": [
-          "欣欣 王",
-          "松银 闫",
-          "桂媛 黄"
+          "Wissam Aoun"
         ],
-        "url": "https://doi.org/10.65976/3106-1540.2026.08.017",
-        "doi": "10.65976/3106-1540.2026.08.017",
+        "url": "https://doi.org/10.4337/9781035336685.00016",
+        "doi": "10.4337/9781035336685.00016",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "现代发展研究",
+        "venue": "The International Patent Practice Narrative",
+        "type": "book-chapter",
+        "published_at": "2026-12-08",
+        "metadata_created_at": "2026-12-18",
+        "event_at": "2026-12-18",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P0",
+        "prefilter_score": 54,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.4337/9781035336685.00016"
+        ]
+      },
+      {
+        "id": "doi:10.4337/9781035336685.00004",
+        "title": "Introduction to The International Patent Practice Narrative",
+        "authors": [
+          "Wissam Aoun"
+        ],
+        "url": "https://doi.org/10.4337/9781035336685.00004",
+        "doi": "10.4337/9781035336685.00004",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "The International Patent Practice Narrative",
+        "type": "book-chapter",
+        "published_at": "2026-12-08",
+        "metadata_created_at": "2026-12-18",
+        "event_at": "2026-12-18",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P0",
+        "prefilter_score": 54,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.4337/9781035336685.00004"
+        ]
+      },
+      {
+        "id": "doi:10.4337/9781035336685",
+        "title": "The International Patent Practice Narrative",
+        "authors": [
+          "Wissam Aoun"
+        ],
+        "url": "https://doi.org/10.4337/9781035336685",
+        "doi": "10.4337/9781035336685",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "",
+        "type": "monograph",
+        "published_at": "2026-12-08",
+        "metadata_created_at": "2026-12-18",
+        "event_at": "2026-12-18",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P0",
+        "prefilter_score": 54,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.4337/9781035336685"
+        ]
+      },
+      {
+        "id": "doi:10.4337/9781035336685.00010",
+        "title": "The legitimizing of professionalized “agency” in international patent practice part 1: patent law's writer",
+        "authors": [
+          "Wissam Aoun"
+        ],
+        "url": "https://doi.org/10.4337/9781035336685.00010",
+        "doi": "10.4337/9781035336685.00010",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "The International Patent Practice Narrative",
+        "type": "book-chapter",
+        "published_at": "2026-12-08",
+        "metadata_created_at": "2026-12-18",
+        "event_at": "2026-12-18",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P0",
+        "prefilter_score": 54,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.4337/9781035336685.00010"
+        ]
+      },
+      {
+        "id": "doi:10.4337/9781035336685.00011",
+        "title": "The legitimizing of professionalized “agency” in international patent practice part 2: patent law's reader",
+        "authors": [
+          "Wissam Aoun"
+        ],
+        "url": "https://doi.org/10.4337/9781035336685.00011",
+        "doi": "10.4337/9781035336685.00011",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "The International Patent Practice Narrative",
+        "type": "book-chapter",
+        "published_at": "2026-12-08",
+        "metadata_created_at": "2026-12-18",
+        "event_at": "2026-12-18",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P0",
+        "prefilter_score": 54,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.4337/9781035336685.00011"
+        ]
+      },
+      {
+        "id": "doi:10.1016/j.procs.2026.12.018",
+        "title": "AI-Enabled Decision Support for Supply Chain Resilience: Detecting Port Throughput Anomalies under Global Pressure",
+        "authors": [
+          "Patrick Brandtner",
+          "Franz Staberhofer"
+        ],
+        "url": "https://doi.org/10.1016/j.procs.2026.12.018",
+        "doi": "10.1016/j.procs.2026.12.018",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Procedia Computer Science",
         "type": "journal-article",
-        "published_at": "2026-08-25",
+        "published_at": "2026-01-01",
+        "metadata_created_at": "2026-12-17",
+        "event_at": "2026-12-17",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.1016/j.procs.2026.12.018"
+        ]
+      },
+      {
+        "id": "doi:10.4018/979-8-2600-2183-5.ch004",
+        "title": "Digital Logistics Platforms as Enablers of Supply Chain Resilience",
+        "authors": [
+          "Umut Kazancı",
+          "Ilknur Yardımcı-Coşkun"
+        ],
+        "url": "https://doi.org/10.4018/979-8-2600-2183-5.ch004",
+        "doi": "10.4018/979-8-2600-2183-5.ch004",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Advanced Digital Platforms for Efficiency and Resilience in Logistics",
+        "type": "book-chapter",
+        "published_at": "2026-12-11",
         "metadata_created_at": "2026-12-18",
         "event_at": "2026-12-18",
         "event_type": "crossref_registration",
@@ -43,46 +199,24 @@
         "prefilter_score": 50,
         "change": "new",
         "alternate_ids": [
-          "doi:10.65976/3106-1540.2026.08.017"
+          "doi:10.4018/979-8-2600-2183-5.ch004"
         ]
       },
       {
-        "id": "doi:10.2139/ssrn.7798921",
-        "title": "Chips on the Table: Export Controls, Critical Minerals, And the Global AI Rollout",
+        "id": "doi:10.3390/su182413014",
+        "title": "Text-Based Index for Supply Chain Resilience Strategic Attention in NEV Industry: Construction and Empirical Evidence from China",
         "authors": [
-          "David Radi"
+          "Ruoxiao Wang",
+          "Ying Li",
+          "Jimei Qiao"
         ],
-        "url": "https://doi.org/10.2139/ssrn.7798921",
-        "doi": "10.2139/ssrn.7798921",
+        "url": "https://doi.org/10.3390/su182413014",
+        "doi": "10.3390/su182413014",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "",
-        "type": "posted-content",
-        "published_at": "2026-01-01",
-        "metadata_created_at": "2026-12-18",
-        "event_at": "2026-12-18",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 46,
-        "change": "new"
-      },
-      {
-        "id": "doi:10.1080/00036846.2026.2777983",
-        "title": "From relationship disruption to adaptive reconfiguration: U.S. export controls and Chinese firms’ supply chains",
-        "authors": [
-          "Hongyu Hou",
-          "Xuemin Bi"
-        ],
-        "url": "https://doi.org/10.1080/00036846.2026.2777983",
-        "doi": "10.1080/00036846.2026.2777983",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Applied Economics",
+        "venue": "Sustainability",
         "type": "journal-article",
         "published_at": "2026-12-18",
         "metadata_created_at": "2026-12-18",
@@ -90,8 +224,11 @@
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
-        "prefilter_score": 46,
-        "change": "new"
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.3390/su182413014"
+        ]
       }
     ],
     "chinese_new_candidates": [],
@@ -109,36 +246,26 @@
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 33,
+      "records": 31,
       "errors": []
     },
     "chinese_journals": {
       "status": "degraded",
       "queries_ok": 9,
       "queries_total": 9,
-      "records": 92,
+      "records": 83,
       "errors": [
-        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok",
-        "NCPSSD topic index: failed (0/8)"
+        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok"
       ],
       "article_level_ok": 8,
       "article_level_total": 9,
       "rss_health": "degraded",
       "ncpssd_topic_index": {
-        "status": "failed",
-        "queries_ok": 0,
+        "status": "ok",
+        "queries_ok": 8,
         "queries_total": 8,
-        "records": 0,
-        "errors": [
-          "耐心资本: TimeoutError: The read operation timed out",
-          "专利出海: TimeoutError: The read operation timed out",
-          "协同出海: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
-          "供应链韧性: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
-          "供应链关系: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
-          "对外直接投资: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
-          "专利文本: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
-          "人工智能: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout"
-        ]
+        "records": 20,
+        "errors": []
       }
     }
   },
@@ -195,13 +322,12 @@
       "status": "ok",
       "coverage_kind": "issue_bound_links",
       "source_kind": "catalog",
-      "url": "https://m.ncpssd.cn/journal/details?gch=93800A&langType=1&nav=1",
-      "article_link_count": 18,
-      "issue_metadata_count": 18,
-      "reason": "primary_source_unavailable; catalog_fallback",
+      "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
+      "article_link_count": 9,
+      "issue_metadata_count": 9,
       "snapshot_counts": {
-        "total": 18,
-        "current_issue": 18,
+        "total": 9,
+        "current_issue": 9,
         "historical_or_unbound": 0,
         "verified_links": 0,
         "verified_dates": 0
@@ -248,8 +374,8 @@
       "source_attempts": [
         {
           "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
-          "status": "failed",
-          "error": "TimeoutError: The read operation timed out"
+          "status": "stale_index",
+          "issue": "2026-10"
         },
         {
           "url": "https://www.cqvip.com/journal/95499X/95499X",
@@ -259,8 +385,8 @@
         },
         {
           "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
-          "status": "failed",
-          "error": "TimeoutError: The read operation timed out"
+          "status": "stale_index",
+          "issue": "2026-10"
         }
       ],
       "snapshot_counts": {
@@ -540,17 +666,144 @@
   ],
   "prefilter_diagnostics": [
     {
-      "title": "Digital Transformation and Supply Chain Resilience: Mechanisms Based on Supply–Demand Relationships, Innovation, and Green Supply Chains",
+      "title": "Concluding remarks on The International Patent Practice Narrative",
+      "project": "P0",
+      "score": 54,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.4337/9781035336685.00016"
+    },
+    {
+      "title": "Introduction to The International Patent Practice Narrative",
+      "project": "P0",
+      "score": 54,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.4337/9781035336685.00004"
+    },
+    {
+      "title": "The International Patent Practice Narrative",
+      "project": "P0",
+      "score": 54,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.4337/9781035336685"
+    },
+    {
+      "title": "The legitimizing of professionalized “agency” in international patent practice part 1: patent law's writer",
+      "project": "P0",
+      "score": 54,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.4337/9781035336685.00010"
+    },
+    {
+      "title": "The legitimizing of professionalized “agency” in international patent practice part 2: patent law's reader",
+      "project": "P0",
+      "score": 54,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.4337/9781035336685.00011"
+    },
+    {
+      "title": "AI-Enabled Decision Support for Supply Chain Resilience: Detecting Port Throughput Anomalies under Global Pressure",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-15",
-      "url": "https://doi.org/10.54097/k6096a77"
+      "event_at": "2026-12-17",
+      "url": "https://doi.org/10.1016/j.procs.2026.12.018"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-18T16:13:40.229575+00:00",
+      "status": "degraded",
+      "since": "2026-12-15",
+      "scanned_candidates": 381,
+      "prefilter_pass_count": 10,
+      "data_commit": "77f63f53131a88fc35f198223ed23abd929c6fa1",
+      "new_candidates": [
+        {
+          "id": "doi:10.65976/3106-1540.2026.08.017",
+          "title": "平陆运河赋能中国-东盟跨境供应链韧性的作用机制与实现路径",
+          "authors": [
+            "欣欣 王",
+            "松银 闫",
+            "桂媛 黄"
+          ],
+          "url": "https://doi.org/10.65976/3106-1540.2026.08.017",
+          "doi": "10.65976/3106-1540.2026.08.017",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "现代发展研究",
+          "type": "journal-article",
+          "published_at": "2026-08-25",
+          "metadata_created_at": "2026-12-18",
+          "event_at": "2026-12-18",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.65976/3106-1540.2026.08.017"
+          ]
+        },
+        {
+          "id": "doi:10.2139/ssrn.7798921",
+          "title": "Chips on the Table: Export Controls, Critical Minerals, And the Global AI Rollout",
+          "authors": [
+            "David Radi"
+          ],
+          "url": "https://doi.org/10.2139/ssrn.7798921",
+          "doi": "10.2139/ssrn.7798921",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "",
+          "type": "posted-content",
+          "published_at": "2026-01-01",
+          "metadata_created_at": "2026-12-18",
+          "event_at": "2026-12-18",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 46,
+          "change": "new"
+        },
+        {
+          "id": "doi:10.1080/00036846.2026.2777983",
+          "title": "From relationship disruption to adaptive reconfiguration: U.S. export controls and Chinese firms’ supply chains",
+          "authors": [
+            "Hongyu Hou",
+            "Xuemin Bi"
+          ],
+          "url": "https://doi.org/10.1080/00036846.2026.2777983",
+          "doi": "10.1080/00036846.2026.2777983",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Applied Economics",
+          "type": "journal-article",
+          "published_at": "2026-12-18",
+          "metadata_created_at": "2026-12-18",
+          "event_at": "2026-12-18",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 46,
+          "change": "new"
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-18T01:29:02.114710+00:00",
       "status": "degraded",
@@ -660,17 +913,6 @@
       "scanned_candidates": 390,
       "prefilter_pass_count": 10,
       "data_commit": "fe3519d53e8cf2fc7f28948d57f14fd7dec4be74",
-      "new_candidates": [],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-16T19:55:08.664180+00:00",
-      "status": "degraded",
-      "since": "2026-12-13",
-      "scanned_candidates": 393,
-      "prefilter_pass_count": 11,
-      "data_commit": "5f90c3a91fd7f0541ddb4e1f9c2ab0088b319025",
       "new_candidates": [],
       "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []

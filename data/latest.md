@@ -1,28 +1,19 @@
-# Academic Research Radar — 2026-12-18T16:13:40.229575+00:00
+# Academic Research Radar — 2026-12-19T01:15:45.726854+00:00
 
-**Status:** degraded; **New or changed candidates:** 3; **Metadata prefilter passes:** 10
+**Status:** degraded; **New or changed candidates:** 8; **Metadata prefilter passes:** 16
 
 This is metadata triage, not a verified reading or recommendation.
 
 - crossref: ok; 16/16 queries; 477 records
-- arxiv: ok; 4/4 queries; 33 records
-- chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 9/9; optional RSS=degraded; 92 metadata rows
+- arxiv: ok; 4/4 queries; 31 records
+- chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 9/9; optional RSS=degraded; 83 metadata rows
   - Error: 管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok
-  - Error: NCPSSD topic index: failed (0/8)
-- NCPSSD topic index: failed; 0/8 queries; 0 records
-  - Error: 耐心资本: TimeoutError: The read operation timed out
-  - Error: 专利出海: TimeoutError: The read operation timed out
-  - Error: 协同出海: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout
-  - Error: 供应链韧性: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout
-  - Error: 供应链关系: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout
-  - Error: 对外直接投资: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout
-  - Error: 专利文本: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout
-  - Error: 人工智能: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout
+- NCPSSD topic index: ok; 8/8 queries; 20 records
 
 ## 中文重点期刊逐刊监测（公开目录和RSS，非文章审读）
 
 - [经济研究](https://ncpssd.org/journal/details.aspx?gch=95645X): ok; 来源=catalog; 期次=2026-10; 可解析记录=11; 直接文章链接=11; 期次归属有证据=11; 覆盖类型=issue_bound_links; ; RSS=stale, RSS文章=20, RSS最新事件=2026-09-19
-- [中国工业经济](https://m.ncpssd.cn/journal/details?gch=93800A&langType=1&nav=1): ok; 来源=catalog; 期次=2026-09; 可解析记录=18; 直接文章链接=18; 期次归属有证据=18; 覆盖类型=issue_bound_links; primary_source_unavailable; catalog_fallback; RSS=stale, RSS文章=20, RSS最新事件=2026-09-29
+- [中国工业经济](https://ncpssd.org/journal/details.aspx?gch=93800A): ok; 来源=catalog; 期次=2026-09; 可解析记录=9; 直接文章链接=9; 期次归属有证据=9; 覆盖类型=issue_bound_links; ; RSS=stale, RSS文章=20, RSS最新事件=2026-09-29
 - [管理世界](https://www.cqvip.com/journal/95499X/95499X): rss_only; 来源=catalog; 期次=2026-11; 可解析记录=0; 直接文章链接=0; 期次归属有证据=0; 覆盖类型=issue_only; issue_visible_but_articles_not_verified; RSS=ok, RSS文章=6, RSS最新事件=2026-11-04
 - [世界经济](https://sjjj.magtech.com.cn/CN/home): ok; 来源=publisher; 期次=2026-12; 可解析记录=7; 直接文章链接=7; 期次归属有证据=7; 覆盖类型=issue_bound_links; ; RSS=stale, RSS文章=17, RSS最新事件=2025-05-09
 - [数量经济技术经济研究](https://www.jqte.net/sljjjsjjyj/ch/index.aspx): ok; 来源=publisher; 期次=2026-11; 可解析记录=9; 直接文章链接=9; 期次归属有证据=9; 覆盖类型=issue_bound_links; ; RSS=stale, RSS文章=20, RSS最新事件=2026-10-14
@@ -37,6 +28,11 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [平陆运河赋能中国-东盟跨境供应链韧性的作用机制与实现路径](https://doi.org/10.65976/3106-1540.2026.08.017) — P1, prefilter 50, crossref_registration 2026-12-18, new
-- [Chips on the Table: Export Controls, Critical Minerals, And the Global AI Rollout](https://doi.org/10.2139/ssrn.7798921) — P1, prefilter 46, crossref_registration 2026-12-18, new
-- [From relationship disruption to adaptive reconfiguration: U.S. export controls and Chinese firms’ supply chains](https://doi.org/10.1080/00036846.2026.2777983) — P1, prefilter 46, crossref_registration 2026-12-18, new
+- [Concluding remarks on The International Patent Practice Narrative](https://doi.org/10.4337/9781035336685.00016) — P0, prefilter 54, crossref_registration 2026-12-18, new
+- [Introduction to The International Patent Practice Narrative](https://doi.org/10.4337/9781035336685.00004) — P0, prefilter 54, crossref_registration 2026-12-18, new
+- [The International Patent Practice Narrative](https://doi.org/10.4337/9781035336685) — P0, prefilter 54, crossref_registration 2026-12-18, new
+- [The legitimizing of professionalized “agency” in international patent practice part 1: patent law's writer](https://doi.org/10.4337/9781035336685.00010) — P0, prefilter 54, crossref_registration 2026-12-18, new
+- [The legitimizing of professionalized “agency” in international patent practice part 2: patent law's reader](https://doi.org/10.4337/9781035336685.00011) — P0, prefilter 54, crossref_registration 2026-12-18, new
+- [AI-Enabled Decision Support for Supply Chain Resilience: Detecting Port Throughput Anomalies under Global Pressure](https://doi.org/10.1016/j.procs.2026.12.018) — P1, prefilter 50, crossref_registration 2026-12-17, new
+- [Digital Logistics Platforms as Enablers of Supply Chain Resilience](https://doi.org/10.4018/979-8-2600-2183-5.ch004) — P1, prefilter 50, crossref_registration 2026-12-18, new
+- [Text-Based Index for Supply Chain Resilience Strategic Attention in NEV Industry: Construction and Empirical Evidence from China](https://doi.org/10.3390/su182413014) — P1, prefilter 50, crossref_registration 2026-12-18, new

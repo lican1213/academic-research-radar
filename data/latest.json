@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T16:13:40.229575+00:00",
+  "generated_at": "2026-12-19T01:15:45.726854+00:00",
   "status": "degraded",
-  "since": "2026-12-15",
+  "since": "2026-12-16",
   "source_status": {
     "crossref": {
       "status": "ok",
@@ -14,7 +14,7 @@
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 33,
+      "records": 31,
       "errors": []
     },
     "chinese_journals": {
@@ -35,17 +35,16 @@
         "世界经济",
         "数量经济技术经济研究"
       ],
-      "records": 92,
+      "records": 83,
       "errors": [
-        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok",
-        "NCPSSD topic index: failed (0/8)"
+        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok"
       ],
       "journals": {
         "economic_research": {
           "journal": "经济研究",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-          "checked_at": "2026-12-18T16:13:40.229575+00:00",
+          "checked_at": "2026-12-19T01:15:45.726854+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -241,20 +240,22 @@
         "china_industrial": {
           "journal": "中国工业经济",
           "source_kind": "catalog",
-          "url": "https://m.ncpssd.cn/journal/details?gch=93800A&langType=1&nav=1",
-          "checked_at": "2026-12-18T16:13:40.229575+00:00",
+          "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
+          "checked_at": "2026-12-19T01:15:45.726854+00:00",
           "status": "ok",
           "issue": "2026-09",
           "issue_date": null,
-          "article_count": 18,
+          "article_count": 9,
           "last_known_issue": "2026-09",
           "article_snapshot": [
             {
               "title": "加快构建新发展格局：时代命题、理论贡献与科学实践",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
+              "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
               "url_scope": "article_detail",
+              "issue": "2026-09",
+              "authors": "张友国[1,2]",
+              "pages": "5-26",
+              "toc_online_at": null,
               "doi": null,
               "published_at": null,
               "date_verified": false,
@@ -263,10 +264,12 @@
             },
             {
               "title": "财政风险补偿与知识产权质押融资——来自银行分支机构的证据",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
+              "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
               "url_scope": "article_detail",
+              "issue": "2026-09",
+              "authors": "王姝勋[1];杜鹏程[2];李威[2]",
+              "pages": "27-48",
+              "toc_online_at": null,
               "doi": null,
               "published_at": null,
               "date_verified": false,
@@ -275,10 +278,12 @@
             },
             {
               "title": "跨境电商平台与国内就业——基于企业和地区双重视角的考察",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
+              "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
               "url_scope": "article_detail",
+              "issue": "2026-09",
+              "authors": "魏浩[1];卢紫薇[2]",
+              "pages": "49-72",
+              "toc_online_at": null,
               "doi": null,
               "published_at": null,
               "date_verified": false,
@@ -287,10 +292,12 @@
             },
             {
               "title": "新型产业政策何以提升企业生产率——来自产业链链长制的证据",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
+              "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
               "url_scope": "article_detail",
+              "issue": "2026-09",
+              "authors": "唐跃桓[1];黎静霖[2]",
+              "pages": "73-95",
+              "toc_online_at": null,
               "doi": null,
               "published_at": null,
               "date_verified": false,
@@ -299,10 +306,12 @@
             },
             {
               "title": "全球价值链数字化的贸易利益分配效应",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
+              "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
               "url_scope": "article_detail",
+              "issue": "2026-09",
+              "authors": "钱学锋[1];路佳佳[1]",
+              "pages": "96-118",
+              "toc_online_at": null,
               "doi": null,
               "published_at": null,
               "date_verified": false,
@@ -311,10 +320,12 @@
             },
             {
               "title": "国际标准对接如何推动中国企业技术出海",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
+              "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
               "url_scope": "article_detail",
+              "issue": "2026-09",
+              "authors": "冯帆[1];马皓巍[1]",
+              "pages": "119-140",
+              "toc_online_at": null,
               "doi": null,
               "published_at": null,
               "date_verified": false,
@@ -323,10 +334,12 @@
             },
             {
               "title": "隐私监管与数字经济核心企业经营绩效——基于《个人信息保护法》实施的经验证据",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
+              "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
               "url_scope": "article_detail",
+              "issue": "2026-09",
+              "authors": "谭诗羽[1];于舒奕[2];杨苏楠[3]",
+              "pages": "141-164",
+              "toc_online_at": null,
               "doi": null,
               "published_at": null,
               "date_verified": false,
@@ -335,10 +348,12 @@
             },
             {
               "title": "减税激励对关键核心技术创新的异质性影响效应",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
+              "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
               "url_scope": "article_detail",
+              "issue": "2026-09",
+              "authors": "卢盛峰[1];魏一铭[2];李成[3]",
+              "pages": "165-188",
+              "toc_online_at": null,
               "doi": null,
               "published_at": null,
               "date_verified": false,
@@ -347,118 +362,12 @@
             },
             {
               "title": "重大技术装备自主创新的路径与机制——基于“璇玑”系统的探索性案例研究",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
+              "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
               "url_scope": "article_detail",
-              "doi": null,
-              "published_at": null,
-              "date_verified": false,
-              "link_verified": false,
-              "role": "current_issue"
-            },
-            {
-              "title": "加快构建新发展格局：时代命题、理论贡献与科学实践",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009001&type=journalArticle&nav=1&langType=1",
-              "toc_online_at": null,
               "issue": "2026-09",
-              "url_scope": "article_detail",
-              "doi": null,
-              "published_at": null,
-              "date_verified": false,
-              "link_verified": false,
-              "role": "current_issue"
-            },
-            {
-              "title": "财政风险补偿与知识产权质押融资——来自银行分支机构的证据",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009002&type=journalArticle&nav=1&langType=1",
+              "authors": "许晖[1];卢一斌[1];龙杨[2]",
+              "pages": "189-212",
               "toc_online_at": null,
-              "issue": "2026-09",
-              "url_scope": "article_detail",
-              "doi": null,
-              "published_at": null,
-              "date_verified": false,
-              "link_verified": false,
-              "role": "current_issue"
-            },
-            {
-              "title": "跨境电商平台与国内就业——基于企业和地区双重视角的考察",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009003&type=journalArticle&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
-              "url_scope": "article_detail",
-              "doi": null,
-              "published_at": null,
-              "date_verified": false,
-              "link_verified": false,
-              "role": "current_issue"
-            },
-            {
-              "title": "新型产业政策何以提升企业生产率——来自产业链链长制的证据",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009004&type=journalArticle&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
-              "url_scope": "article_detail",
-              "doi": null,
-              "published_at": null,
-              "date_verified": false,
-              "link_verified": false,
-              "role": "current_issue"
-            },
-            {
-              "title": "全球价值链数字化的贸易利益分配效应",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009005&type=journalArticle&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
-              "url_scope": "article_detail",
-              "doi": null,
-              "published_at": null,
-              "date_verified": false,
-              "link_verified": false,
-              "role": "current_issue"
-            },
-            {
-              "title": "国际标准对接如何推动中国企业技术出海",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009006&type=journalArticle&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
-              "url_scope": "article_detail",
-              "doi": null,
-              "published_at": null,
-              "date_verified": false,
-              "link_verified": false,
-              "role": "current_issue"
-            },
-            {
-              "title": "隐私监管与数字经济核心企业经营绩效——基于《个人信息保护法》实施的经验证据",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009007&type=journalArticle&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
-              "url_scope": "article_detail",
-              "doi": null,
-              "published_at": null,
-              "date_verified": false,
-              "link_verified": false,
-              "role": "current_issue"
-            },
-            {
-              "title": "减税激励对关键核心技术创新的异质性影响效应",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009008&type=journalArticle&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
-              "url_scope": "article_detail",
-              "doi": null,
-              "published_at": null,
-              "date_verified": false,
-              "link_verified": false,
-              "role": "current_issue"
-            },
-            {
-              "title": "重大技术装备自主创新的路径与机制——基于“璇玑”系统的探索性案例研究",
-              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009009&type=journalArticle&nav=1&langType=1",
-              "toc_online_at": null,
-              "issue": "2026-09",
-              "url_scope": "article_detail",
               "doi": null,
               "published_at": null,
               "date_verified": false,
@@ -466,12 +375,9 @@
               "role": "current_issue"
             }
           ],
-          "primary_url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-          "primary_failure": "TimeoutError: The read operation timed out",
-          "article_link_count": 18,
-          "issue_metadata_count": 18,
+          "article_link_count": 9,
+          "issue_metadata_count": 9,
           "coverage_kind": "issue_bound_links",
-          "reason": "primary_source_unavailable; catalog_fallback",
           "rss": {
             "source": "wanfang_rss",
             "url": "https://apps.wanfangdata.com.cn/perios/rss/zggyjj",
@@ -504,7 +410,7 @@
           "journal": "管理世界",
           "source_kind": "catalog",
           "url": "https://www.cqvip.com/journal/95499X/95499X",
-          "checked_at": "2026-12-18T16:13:40.229575+00:00",
+          "checked_at": "2026-12-19T01:15:45.726854+00:00",
           "status": "rss_only",
           "issue": "2026-11",
           "issue_date": null,
@@ -514,8 +420,8 @@
           "source_attempts": [
             {
               "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
-              "status": "failed",
-              "error": "TimeoutError: The read operation timed out"
+              "status": "stale_index",
+              "issue": "2026-10"
             },
             {
               "url": "https://www.cqvip.com/journal/95499X/95499X",
@@ -525,8 +431,8 @@
             },
             {
               "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
-              "status": "failed",
-              "error": "TimeoutError: The read operation timed out"
+              "status": "stale_index",
+              "issue": "2026-10"
             }
           ],
           "primary_url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
@@ -562,7 +468,7 @@
           "journal": "世界经济",
           "source_kind": "publisher",
           "url": "https://sjjj.magtech.com.cn/CN/home",
-          "checked_at": "2026-12-18T16:13:40.229575+00:00",
+          "checked_at": "2026-12-19T01:15:45.726854+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": "2026-12-10",
@@ -689,7 +595,7 @@
           "journal": "数量经济技术经济研究",
           "source_kind": "publisher",
           "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-          "checked_at": "2026-12-18T16:13:40.229575+00:00",
+          "checked_at": "2026-12-19T01:15:45.726854+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -840,7 +746,7 @@
           "journal": "财经研究",
           "source_kind": "publisher",
           "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-          "checked_at": "2026-12-18T16:13:40.229575+00:00",
+          "checked_at": "2026-12-19T01:15:45.726854+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -1020,7 +926,7 @@
           "journal": "金融研究",
           "source_kind": "publisher",
           "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-          "checked_at": "2026-12-18T16:13:40.229575+00:00",
+          "checked_at": "2026-12-19T01:15:45.726854+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": "2026-11-25",
@@ -1193,7 +1099,7 @@
           "journal": "国际贸易问题",
           "source_kind": "publisher",
           "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-18T16:13:40.229575+00:00",
+          "checked_at": "2026-12-19T01:15:45.726854+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1345,7 +1251,7 @@
           "journal": "世界经济研究",
           "source_kind": "publisher",
           "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-18T16:13:40.229575+00:00",
+          "checked_at": "2026-12-19T01:15:45.726854+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1483,53 +1389,246 @@
         }
       },
       "ncpssd_topic_index": {
-        "status": "failed",
-        "queries_ok": 0,
+        "status": "ok",
+        "queries_ok": 8,
         "queries_total": 8,
-        "records": 0,
-        "errors": [
-          "耐心资本: TimeoutError: The read operation timed out",
-          "专利出海: TimeoutError: The read operation timed out",
-          "协同出海: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
-          "供应链韧性: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
-          "供应链关系: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
-          "对外直接投资: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
-          "专利文本: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
-          "人工智能: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout"
-        ]
+        "records": 20,
+        "errors": []
       }
     }
   },
-  "scanned_candidates": 381,
-  "prefilter_pass_count": 10,
+  "scanned_candidates": 366,
+  "prefilter_pass_count": 16,
   "prefilter_diagnostics": [
     {
-      "title": "Digital Transformation and Supply Chain Resilience: Mechanisms Based on Supply–Demand Relationships, Innovation, and Green Supply Chains",
+      "title": "Concluding remarks on The International Patent Practice Narrative",
+      "project": "P0",
+      "score": 54,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.4337/9781035336685.00016"
+    },
+    {
+      "title": "Introduction to The International Patent Practice Narrative",
+      "project": "P0",
+      "score": 54,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.4337/9781035336685.00004"
+    },
+    {
+      "title": "The International Patent Practice Narrative",
+      "project": "P0",
+      "score": 54,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.4337/9781035336685"
+    },
+    {
+      "title": "The legitimizing of professionalized “agency” in international patent practice part 1: patent law's writer",
+      "project": "P0",
+      "score": 54,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.4337/9781035336685.00010"
+    },
+    {
+      "title": "The legitimizing of professionalized “agency” in international patent practice part 2: patent law's reader",
+      "project": "P0",
+      "score": 54,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.4337/9781035336685.00011"
+    },
+    {
+      "title": "AI-Enabled Decision Support for Supply Chain Resilience: Detecting Port Throughput Anomalies under Global Pressure",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-15",
-      "url": "https://doi.org/10.54097/k6096a77"
+      "event_at": "2026-12-17",
+      "url": "https://doi.org/10.1016/j.procs.2026.12.018"
     }
   ],
   "new_candidates": [
     {
-      "id": "doi:10.65976/3106-1540.2026.08.017",
-      "title": "平陆运河赋能中国-东盟跨境供应链韧性的作用机制与实现路径",
+      "id": "doi:10.4337/9781035336685.00016",
+      "title": "Concluding remarks on The International Patent Practice Narrative",
       "authors": [
-        "欣欣 王",
-        "松银 闫",
-        "桂媛 黄"
+        "Wissam Aoun"
       ],
-      "url": "https://doi.org/10.65976/3106-1540.2026.08.017",
-      "doi": "10.65976/3106-1540.2026.08.017",
+      "url": "https://doi.org/10.4337/9781035336685.00016",
+      "doi": "10.4337/9781035336685.00016",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "现代发展研究",
+      "venue": "The International Patent Practice Narrative",
+      "type": "book-chapter",
+      "published_at": "2026-12-08",
+      "metadata_created_at": "2026-12-18",
+      "event_at": "2026-12-18",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P0",
+      "eligible": true,
+      "prefilter_score": 54,
+      "alternate_ids": [
+        "doi:10.4337/9781035336685.00016"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.4337/9781035336685.00004",
+      "title": "Introduction to The International Patent Practice Narrative",
+      "authors": [
+        "Wissam Aoun"
+      ],
+      "url": "https://doi.org/10.4337/9781035336685.00004",
+      "doi": "10.4337/9781035336685.00004",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "The International Patent Practice Narrative",
+      "type": "book-chapter",
+      "published_at": "2026-12-08",
+      "metadata_created_at": "2026-12-18",
+      "event_at": "2026-12-18",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P0",
+      "eligible": true,
+      "prefilter_score": 54,
+      "alternate_ids": [
+        "doi:10.4337/9781035336685.00004"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.4337/9781035336685",
+      "title": "The International Patent Practice Narrative",
+      "authors": [
+        "Wissam Aoun"
+      ],
+      "url": "https://doi.org/10.4337/9781035336685",
+      "doi": "10.4337/9781035336685",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "",
+      "type": "monograph",
+      "published_at": "2026-12-08",
+      "metadata_created_at": "2026-12-18",
+      "event_at": "2026-12-18",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P0",
+      "eligible": true,
+      "prefilter_score": 54,
+      "alternate_ids": [
+        "doi:10.4337/9781035336685"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.4337/9781035336685.00010",
+      "title": "The legitimizing of professionalized “agency” in international patent practice part 1: patent law's writer",
+      "authors": [
+        "Wissam Aoun"
+      ],
+      "url": "https://doi.org/10.4337/9781035336685.00010",
+      "doi": "10.4337/9781035336685.00010",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "The International Patent Practice Narrative",
+      "type": "book-chapter",
+      "published_at": "2026-12-08",
+      "metadata_created_at": "2026-12-18",
+      "event_at": "2026-12-18",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P0",
+      "eligible": true,
+      "prefilter_score": 54,
+      "alternate_ids": [
+        "doi:10.4337/9781035336685.00010"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.4337/9781035336685.00011",
+      "title": "The legitimizing of professionalized “agency” in international patent practice part 2: patent law's reader",
+      "authors": [
+        "Wissam Aoun"
+      ],
+      "url": "https://doi.org/10.4337/9781035336685.00011",
+      "doi": "10.4337/9781035336685.00011",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "The International Patent Practice Narrative",
+      "type": "book-chapter",
+      "published_at": "2026-12-08",
+      "metadata_created_at": "2026-12-18",
+      "event_at": "2026-12-18",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P0",
+      "eligible": true,
+      "prefilter_score": 54,
+      "alternate_ids": [
+        "doi:10.4337/9781035336685.00011"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.1016/j.procs.2026.12.018",
+      "title": "AI-Enabled Decision Support for Supply Chain Resilience: Detecting Port Throughput Anomalies under Global Pressure",
+      "authors": [
+        "Patrick Brandtner",
+        "Franz Staberhofer"
+      ],
+      "url": "https://doi.org/10.1016/j.procs.2026.12.018",
+      "doi": "10.1016/j.procs.2026.12.018",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Procedia Computer Science",
       "type": "journal-article",
-      "published_at": "2026-08-25",
+      "published_at": "2026-01-01",
+      "metadata_created_at": "2026-12-17",
+      "event_at": "2026-12-17",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.1016/j.procs.2026.12.018"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.4018/979-8-2600-2183-5.ch004",
+      "title": "Digital Logistics Platforms as Enablers of Supply Chain Resilience",
+      "authors": [
+        "Umut Kazancı",
+        "Ilknur Yardımcı-Coşkun"
+      ],
+      "url": "https://doi.org/10.4018/979-8-2600-2183-5.ch004",
+      "doi": "10.4018/979-8-2600-2183-5.ch004",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Advanced Digital Platforms for Efficiency and Resilience in Logistics",
+      "type": "book-chapter",
+      "published_at": "2026-12-11",
       "metadata_created_at": "2026-12-18",
       "event_at": "2026-12-18",
       "event_type": "crossref_registration",
@@ -1538,48 +1637,25 @@
       "eligible": true,
       "prefilter_score": 50,
       "alternate_ids": [
-        "doi:10.65976/3106-1540.2026.08.017"
+        "doi:10.4018/979-8-2600-2183-5.ch004"
       ],
       "change": "new"
     },
     {
-      "id": "doi:10.2139/ssrn.7798921",
-      "title": "Chips on the Table: Export Controls, Critical Minerals, And the Global AI Rollout",
+      "id": "doi:10.3390/su182413014",
+      "title": "Text-Based Index for Supply Chain Resilience Strategic Attention in NEV Industry: Construction and Empirical Evidence from China",
       "authors": [
-        "David Radi"
+        "Ruoxiao Wang",
+        "Ying Li",
+        "Jimei Qiao"
       ],
-      "url": "https://doi.org/10.2139/ssrn.7798921",
-      "doi": "10.2139/ssrn.7798921",
+      "url": "https://doi.org/10.3390/su182413014",
+      "doi": "10.3390/su182413014",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "",
-      "type": "posted-content",
-      "published_at": "2026-01-01",
-      "metadata_created_at": "2026-12-18",
-      "event_at": "2026-12-18",
-      "event_type": "crossref_registration",
-      "version": "",
-      "project": "P1",
-      "eligible": true,
-      "prefilter_score": 46,
-      "change": "new"
-    },
-    {
-      "id": "doi:10.1080/00036846.2026.2777983",
-      "title": "From relationship disruption to adaptive reconfiguration: U.S. export controls and Chinese firms’ supply chains",
-      "authors": [
-        "Hongyu Hou",
-        "Xuemin Bi"
-      ],
-      "url": "https://doi.org/10.1080/00036846.2026.2777983",
-      "doi": "10.1080/00036846.2026.2777983",
-      "source": "crossref",
-      "sources": [
-        "crossref"
-      ],
-      "venue": "Applied Economics",
+      "venue": "Sustainability",
       "type": "journal-article",
       "published_at": "2026-12-18",
       "metadata_created_at": "2026-12-18",
@@ -1588,7 +1664,10 @@
       "version": "",
       "project": "P1",
       "eligible": true,
-      "prefilter_score": 46,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.3390/su182413014"
+      ],
       "change": "new"
     }
   ],
@@ -1598,7 +1677,7 @@
       "journal": "经济研究",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-      "checked_at": "2026-12-18T16:13:40.229575+00:00",
+      "checked_at": "2026-12-19T01:15:45.726854+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -1794,20 +1873,22 @@
     "china_industrial": {
       "journal": "中国工业经济",
       "source_kind": "catalog",
-      "url": "https://m.ncpssd.cn/journal/details?gch=93800A&langType=1&nav=1",
-      "checked_at": "2026-12-18T16:13:40.229575+00:00",
+      "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
+      "checked_at": "2026-12-19T01:15:45.726854+00:00",
       "status": "ok",
       "issue": "2026-09",
       "issue_date": null,
-      "article_count": 18,
+      "article_count": 9,
       "last_known_issue": "2026-09",
       "article_snapshot": [
         {
           "title": "加快构建新发展格局：时代命题、理论贡献与科学实践",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
+          "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
           "url_scope": "article_detail",
+          "issue": "2026-09",
+          "authors": "张友国[1,2]",
+          "pages": "5-26",
+          "toc_online_at": null,
           "doi": null,
           "published_at": null,
           "date_verified": false,
@@ -1816,10 +1897,12 @@
         },
         {
           "title": "财政风险补偿与知识产权质押融资——来自银行分支机构的证据",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
+          "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
           "url_scope": "article_detail",
+          "issue": "2026-09",
+          "authors": "王姝勋[1];杜鹏程[2];李威[2]",
+          "pages": "27-48",
+          "toc_online_at": null,
           "doi": null,
           "published_at": null,
           "date_verified": false,
@@ -1828,10 +1911,12 @@
         },
         {
           "title": "跨境电商平台与国内就业——基于企业和地区双重视角的考察",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
+          "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
           "url_scope": "article_detail",
+          "issue": "2026-09",
+          "authors": "魏浩[1];卢紫薇[2]",
+          "pages": "49-72",
+          "toc_online_at": null,
           "doi": null,
           "published_at": null,
           "date_verified": false,
@@ -1840,10 +1925,12 @@
         },
         {
           "title": "新型产业政策何以提升企业生产率——来自产业链链长制的证据",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
+          "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
           "url_scope": "article_detail",
+          "issue": "2026-09",
+          "authors": "唐跃桓[1];黎静霖[2]",
+          "pages": "73-95",
+          "toc_online_at": null,
           "doi": null,
           "published_at": null,
           "date_verified": false,
@@ -1852,10 +1939,12 @@
         },
         {
           "title": "全球价值链数字化的贸易利益分配效应",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
+          "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
           "url_scope": "article_detail",
+          "issue": "2026-09",
+          "authors": "钱学锋[1];路佳佳[1]",
+          "pages": "96-118",
+          "toc_online_at": null,
           "doi": null,
           "published_at": null,
           "date_verified": false,
@@ -1864,10 +1953,12 @@
         },
         {
           "title": "国际标准对接如何推动中国企业技术出海",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
+          "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
           "url_scope": "article_detail",
+          "issue": "2026-09",
+          "authors": "冯帆[1];马皓巍[1]",
+          "pages": "119-140",
+          "toc_online_at": null,
           "doi": null,
           "published_at": null,
           "date_verified": false,
@@ -1876,10 +1967,12 @@
         },
         {
           "title": "隐私监管与数字经济核心企业经营绩效——基于《个人信息保护法》实施的经验证据",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
+          "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
           "url_scope": "article_detail",
+          "issue": "2026-09",
+          "authors": "谭诗羽[1];于舒奕[2];杨苏楠[3]",
+          "pages": "141-164",
+          "toc_online_at": null,
           "doi": null,
           "published_at": null,
           "date_verified": false,
@@ -1888,10 +1981,12 @@
         },
         {
           "title": "减税激励对关键核心技术创新的异质性影响效应",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
+          "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
           "url_scope": "article_detail",
+          "issue": "2026-09",
+          "authors": "卢盛峰[1];魏一铭[2];李成[3]",
+          "pages": "165-188",
+          "toc_online_at": null,
           "doi": null,
           "published_at": null,
           "date_verified": false,
@@ -1900,118 +1995,12 @@
         },
         {
           "title": "重大技术装备自主创新的路径与机制——基于“璇玑”系统的探索性案例研究",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
+          "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026009009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
           "url_scope": "article_detail",
-          "doi": null,
-          "published_at": null,
-          "date_verified": false,
-          "link_verified": false,
-          "role": "current_issue"
-        },
-        {
-          "title": "加快构建新发展格局：时代命题、理论贡献与科学实践",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009001&type=journalArticle&nav=1&langType=1",
-          "toc_online_at": null,
           "issue": "2026-09",
-          "url_scope": "article_detail",
-          "doi": null,
-          "published_at": null,
-          "date_verified": false,
-          "link_verified": false,
-          "role": "current_issue"
-        },
-        {
-          "title": "财政风险补偿与知识产权质押融资——来自银行分支机构的证据",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009002&type=journalArticle&nav=1&langType=1",
+          "authors": "许晖[1];卢一斌[1];龙杨[2]",
+          "pages": "189-212",
           "toc_online_at": null,
-          "issue": "2026-09",
-          "url_scope": "article_detail",
-          "doi": null,
-          "published_at": null,
-          "date_verified": false,
-          "link_verified": false,
-          "role": "current_issue"
-        },
-        {
-          "title": "跨境电商平台与国内就业——基于企业和地区双重视角的考察",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009003&type=journalArticle&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
-          "url_scope": "article_detail",
-          "doi": null,
-          "published_at": null,
-          "date_verified": false,
-          "link_verified": false,
-          "role": "current_issue"
-        },
-        {
-          "title": "新型产业政策何以提升企业生产率——来自产业链链长制的证据",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009004&type=journalArticle&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
-          "url_scope": "article_detail",
-          "doi": null,
-          "published_at": null,
-          "date_verified": false,
-          "link_verified": false,
-          "role": "current_issue"
-        },
-        {
-          "title": "全球价值链数字化的贸易利益分配效应",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009005&type=journalArticle&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
-          "url_scope": "article_detail",
-          "doi": null,
-          "published_at": null,
-          "date_verified": false,
-          "link_verified": false,
-          "role": "current_issue"
-        },
-        {
-          "title": "国际标准对接如何推动中国企业技术出海",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009006&type=journalArticle&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
-          "url_scope": "article_detail",
-          "doi": null,
-          "published_at": null,
-          "date_verified": false,
-          "link_verified": false,
-          "role": "current_issue"
-        },
-        {
-          "title": "隐私监管与数字经济核心企业经营绩效——基于《个人信息保护法》实施的经验证据",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009007&type=journalArticle&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
-          "url_scope": "article_detail",
-          "doi": null,
-          "published_at": null,
-          "date_verified": false,
-          "link_verified": false,
-          "role": "current_issue"
-        },
-        {
-          "title": "减税激励对关键核心技术创新的异质性影响效应",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009008&type=journalArticle&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
-          "url_scope": "article_detail",
-          "doi": null,
-          "published_at": null,
-          "date_verified": false,
-          "link_verified": false,
-          "role": "current_issue"
-        },
-        {
-          "title": "重大技术装备自主创新的路径与机制——基于“璇玑”系统的探索性案例研究",
-          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=ZGGYJJ2026009009&type=journalArticle&nav=1&langType=1",
-          "toc_online_at": null,
-          "issue": "2026-09",
-          "url_scope": "article_detail",
           "doi": null,
           "published_at": null,
           "date_verified": false,
@@ -2019,12 +2008,9 @@
           "role": "current_issue"
         }
       ],
-      "primary_url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-      "primary_failure": "TimeoutError: The read operation timed out",
-      "article_link_count": 18,
-      "issue_metadata_count": 18,
+      "article_link_count": 9,
+      "issue_metadata_count": 9,
       "coverage_kind": "issue_bound_links",
-      "reason": "primary_source_unavailable; catalog_fallback",
       "rss": {
         "source": "wanfang_rss",
         "url": "https://apps.wanfangdata.com.cn/perios/rss/zggyjj",
@@ -2057,7 +2043,7 @@
       "journal": "管理世界",
       "source_kind": "catalog",
       "url": "https://www.cqvip.com/journal/95499X/95499X",
-      "checked_at": "2026-12-18T16:13:40.229575+00:00",
+      "checked_at": "2026-12-19T01:15:45.726854+00:00",
       "status": "rss_only",
       "issue": "2026-11",
       "issue_date": null,
@@ -2067,8 +2053,8 @@
       "source_attempts": [
         {
           "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
-          "status": "failed",
-          "error": "TimeoutError: The read operation timed out"
+          "status": "stale_index",
+          "issue": "2026-10"
         },
         {
           "url": "https://www.cqvip.com/journal/95499X/95499X",
@@ -2078,8 +2064,8 @@
         },
         {
           "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
-          "status": "failed",
-          "error": "TimeoutError: The read operation timed out"
+          "status": "stale_index",
+          "issue": "2026-10"
         }
       ],
       "primary_url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
@@ -2115,7 +2101,7 @@
       "journal": "世界经济",
       "source_kind": "publisher",
       "url": "https://sjjj.magtech.com.cn/CN/home",
-      "checked_at": "2026-12-18T16:13:40.229575+00:00",
+      "checked_at": "2026-12-19T01:15:45.726854+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": "2026-12-10",
@@ -2242,7 +2228,7 @@
       "journal": "数量经济技术经济研究",
       "source_kind": "publisher",
       "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-      "checked_at": "2026-12-18T16:13:40.229575+00:00",
+      "checked_at": "2026-12-19T01:15:45.726854+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2393,7 +2379,7 @@
       "journal": "财经研究",
       "source_kind": "publisher",
       "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-      "checked_at": "2026-12-18T16:13:40.229575+00:00",
+      "checked_at": "2026-12-19T01:15:45.726854+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -2573,7 +2559,7 @@
       "journal": "金融研究",
       "source_kind": "publisher",
       "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-      "checked_at": "2026-12-18T16:13:40.229575+00:00",
+      "checked_at": "2026-12-19T01:15:45.726854+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": "2026-11-25",
@@ -2746,7 +2732,7 @@
       "journal": "国际贸易问题",
       "source_kind": "publisher",
       "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-18T16:13:40.229575+00:00",
+      "checked_at": "2026-12-19T01:15:45.726854+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2898,7 +2884,7 @@
       "journal": "世界经济研究",
       "source_kind": "publisher",
       "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-18T16:13:40.229575+00:00",
+      "checked_at": "2026-12-19T01:15:45.726854+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,

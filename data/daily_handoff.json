@@ -1,49 +1,76 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-19T15:29:30.519051+00:00",
-  "window_start": "2026-12-17T15:29:30.519051+00:00",
-  "run_id": "50504899707",
-  "head_sha": "dccc59fd8b09a2a0854ea51b72debfc8a6feb09c",
+  "built_at": "2026-12-20T00:56:57.408018+00:00",
+  "window_start": "2026-12-18T00:56:57.408018+00:00",
+  "run_id": "50561947350",
+  "head_sha": "db59f69eae900331ed6c100a7a43ffb32703620b",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-19T15:27:46Z",
-  "latest_blob_sha": "8adf9c99c463defb0749e893d614f1736c4e31d5",
+  "scan_started_at": "2026-12-20T00:55:01Z",
+  "latest_blob_sha": "41aa1242eb0abb009188fec1726266c2006dbbaa",
   "current": {
-    "generated_at": "2026-12-19T15:27:47.068369+00:00",
+    "generated_at": "2026-12-20T00:55:01.418156+00:00",
     "status": "degraded",
-    "since": "2026-12-16",
-    "scanned_candidates": 370,
-    "prefilter_pass_count": 16,
+    "since": "2026-12-17",
+    "scanned_candidates": 352,
+    "prefilter_pass_count": 17,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.83914/doi-1561.26.22.017",
-        "title": "AI赋能新能源汽车供应链韧性提升的路径研究",
+        "id": "doi:10.1177/87569728261517231",
+        "title": "From Disruption to Reconfiguration: An Abductive Case Study of Project-Based Supply Chain Resilience Under Geopolitical Sanctions",
         "authors": [
-          "董鹏龙",
-          "杨丽华",
-          "陈震午"
+          "Yingfan Xiang",
+          "Bing Fan",
+          "Yuening Zhou",
+          "Yi Wu"
         ],
-        "url": "https://doi.org/10.83914/doi-1561.26.22.017",
-        "doi": "10.83914/doi-1561.26.22.017",
+        "url": "https://doi.org/10.1177/87569728261517231",
+        "doi": "10.1177/87569728261517231",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "科学创新",
+        "venue": "Project Management Journal",
         "type": "journal-article",
-        "published_at": "2026-11-15",
-        "metadata_created_at": "2026-12-19",
-        "event_at": "2026-12-19",
+        "published_at": "2026-12-18",
+        "metadata_created_at": "2026-12-18",
+        "event_at": "2026-12-18",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
         "prefilter_score": 50,
         "change": "new",
         "alternate_ids": [
-          "doi:10.83914/doi-1561.26.22.017"
+          "doi:10.1177/87569728261517231"
+        ]
+      },
+      {
+        "id": "doi:10.18535/ijsrm/v14i12.em07",
+        "title": "Modeling Supply Chain Resilience Enablers in a Developing Economy: Evidence from Rwanda’s Manufacturing Sector Using ISM-MICMAC",
+        "authors": [
+          "Alexis NSHIMIYIMANA"
+        ],
+        "url": "https://doi.org/10.18535/ijsrm/v14i12.em07",
+        "doi": "10.18535/ijsrm/v14i12.em07",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "International Journal of Scientific Research and Management (IJSRM)",
+        "type": "journal-article",
+        "published_at": "2026-01-01",
+        "metadata_created_at": "2026-12-17",
+        "event_at": "2026-12-17",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.18535/ijsrm/v14i12.em07"
         ]
       }
     ],
@@ -55,23 +82,23 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 477,
+      "records": 476,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 31,
+      "records": 23,
       "errors": []
     },
     "chinese_journals": {
       "status": "degraded",
-      "queries_ok": 9,
+      "queries_ok": 8,
       "queries_total": 9,
-      "records": 83,
+      "records": 77,
       "errors": [
-        "管理世界: rss_only (issue_visible_but_articles_not_verified); RSS=ok"
+        "管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale"
       ],
       "article_level_ok": 8,
       "article_level_total": 9,
@@ -180,7 +207,7 @@
       "journal": "管理世界",
       "issue": "2026-11",
       "last_known_issue": "2026-11",
-      "status": "rss_only",
+      "status": "catalog_only",
       "coverage_kind": "issue_only",
       "source_kind": "catalog",
       "url": "https://www.cqvip.com/journal/95499X/95499X",
@@ -213,21 +240,29 @@
         "verified_dates": 0
       },
       "rss": {
-        "status": "ok",
+        "status": "stale",
         "article_count": 6,
+        "reason": "feed events missing/old or issue behind known TOC",
         "url": "https://apps.wanfangdata.com.cn/perios/rss/glsj",
         "source": "wanfang_rss",
         "latest_event": "2026-11-04",
         "latest_issue": "2026-11",
-        "current_issue_article_count": 6,
         "attempts": [
           {
             "source": "wanfang_rss",
             "url": "https://apps.wanfangdata.com.cn/perios/rss/glsj",
-            "status": "ok",
+            "status": "stale",
             "article_count": 6,
             "latest_event": "2026-11-04",
-            "latest_issue": "2026-11"
+            "latest_issue": "2026-11",
+            "reason": "feed events missing/old or issue behind known TOC"
+          },
+          {
+            "source": "cnki_rss",
+            "url": "https://navi.cnki.net/knavi/rss/GLSJ",
+            "status": "failed",
+            "article_count": 0,
+            "reason": "OSError: host_circuit_open: navi.cnki.net: dns_resolution_failed"
           }
         ]
       }
@@ -528,11 +563,75 @@
       "source": "crossref",
       "event_at": "2026-12-17",
       "url": "https://doi.org/10.1016/j.procs.2026.12.018"
+    },
+    {
+      "title": "AI赋能新能源汽车供应链韧性提升的路径研究",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-19",
+      "url": "https://doi.org/10.83914/doi-1561.26.22.017"
+    },
+    {
+      "title": "Digital Logistics Platforms as Enablers of Supply Chain Resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.4018/979-8-2600-2183-5.ch004"
+    },
+    {
+      "title": "Digital technologies and agri-food supply chain resilience: a socio-technical perspective on governance-moderated digital resilience under geopolitical disruptions",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-17",
+      "url": "https://doi.org/10.3846/jbem.2026.29350"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-19T15:27:47.068369+00:00",
+      "status": "degraded",
+      "since": "2026-12-16",
+      "scanned_candidates": 370,
+      "prefilter_pass_count": 16,
+      "data_commit": "db59f69eae900331ed6c100a7a43ffb32703620b",
+      "new_candidates": [
+        {
+          "id": "doi:10.83914/doi-1561.26.22.017",
+          "title": "AI赋能新能源汽车供应链韧性提升的路径研究",
+          "authors": [
+            "董鹏龙",
+            "杨丽华",
+            "陈震午"
+          ],
+          "url": "https://doi.org/10.83914/doi-1561.26.22.017",
+          "doi": "10.83914/doi-1561.26.22.017",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "科学创新",
+          "type": "journal-article",
+          "published_at": "2026-11-15",
+          "metadata_created_at": "2026-12-19",
+          "event_at": "2026-12-19",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.83914/doi-1561.26.22.017"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-19T01:15:45.726854+00:00",
       "status": "degraded",
@@ -877,69 +976,6 @@
           "change": "new",
           "alternate_ids": [
             "doi:10.1109/iccst69642.2026.11833548"
-          ]
-        }
-      ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-17T16:31:35.353024+00:00",
-      "status": "degraded",
-      "since": "2026-12-14",
-      "scanned_candidates": 385,
-      "prefilter_pass_count": 9,
-      "data_commit": "1d4b884c586f55aac18df5972cb3e974d15344ef",
-      "new_candidates": [
-        {
-          "id": "doi:10.3846/jbem.2026.29350",
-          "title": "Digital technologies and agri-food supply chain resilience: a socio-technical perspective on governance-moderated digital resilience under geopolitical disruptions",
-          "authors": [
-            "Parisa Sabbagh",
-            "Mangirdas Morkūnas"
-          ],
-          "url": "https://doi.org/10.3846/jbem.2026.29350",
-          "doi": "10.3846/jbem.2026.29350",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Journal of Business Economics and Management",
-          "type": "journal-article",
-          "published_at": "2026-12-17",
-          "metadata_created_at": "2026-12-17",
-          "event_at": "2026-12-17",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new"
-        },
-        {
-          "id": "doi:10.1080/23322039.2026.2779409",
-          "title": "Capital market attention and corporate green innovation performance: evidence from institutional ownership and investor heterogeneity",
-          "authors": [
-            "Yang Zou",
-            "Zhihao Zhang"
-          ],
-          "url": "https://doi.org/10.1080/23322039.2026.2779409",
-          "doi": "10.1080/23322039.2026.2779409",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Cogent Economics &amp; Finance",
-          "type": "journal-article",
-          "published_at": "2026-12-17",
-          "metadata_created_at": "2026-12-17",
-          "event_at": "2026-12-17",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P3",
-          "prefilter_score": 42,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.1080/23322039.2026.2779409"
           ]
         }
       ],

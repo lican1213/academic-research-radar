@@ -1,14 +1,16 @@
-# Academic Research Radar — 2026-12-20T00:55:01.418156+00:00
+# Academic Research Radar — 2026-12-20T15:40:55.625227+00:00
 
-**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 17
+**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 17
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 476 records
+- crossref: ok; 16/16 queries; 477 records
 - arxiv: ok; 4/4 queries; 23 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 77 metadata rows
   - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale
-- NCPSSD topic index: ok; 8/8 queries; 20 records
+  - Error: NCPSSD topic index: degraded (7/8)
+- NCPSSD topic index: degraded; 7/8 queries; 20 records
+  - Error: 耐心资本: TimeoutError: The read operation timed out
 
 ## 中文重点期刊逐刊监测（公开目录和RSS，非文章审读）
 
@@ -28,5 +30,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [From Disruption to Reconfiguration: An Abductive Case Study of Project-Based Supply Chain Resilience Under Geopolitical Sanctions](https://doi.org/10.1177/87569728261517231) — P1, prefilter 50, crossref_registration 2026-12-18, new
-- [Modeling Supply Chain Resilience Enablers in a Developing Economy: Evidence from Rwanda’s Manufacturing Sector Using ISM-MICMAC](https://doi.org/10.18535/ijsrm/v14i12.em07) — P1, prefilter 50, crossref_registration 2026-12-17, new
+No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.

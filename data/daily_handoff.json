@@ -1,79 +1,23 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-20T00:56:57.408018+00:00",
-  "window_start": "2026-12-18T00:56:57.408018+00:00",
-  "run_id": "50561947350",
-  "head_sha": "db59f69eae900331ed6c100a7a43ffb32703620b",
+  "built_at": "2026-12-20T15:43:26.675276+00:00",
+  "window_start": "2026-12-18T15:43:26.675276+00:00",
+  "run_id": "50645272129",
+  "head_sha": "79a9fecd58105b6c3b5e3d28e83f9bc2e30bc120",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-20T00:55:01Z",
-  "latest_blob_sha": "41aa1242eb0abb009188fec1726266c2006dbbaa",
+  "scan_started_at": "2026-12-20T15:40:55Z",
+  "latest_blob_sha": "72b316f75509201b4ec7de7eb79b6b6da509fbe5",
   "current": {
-    "generated_at": "2026-12-20T00:55:01.418156+00:00",
+    "generated_at": "2026-12-20T15:40:55.625227+00:00",
     "status": "degraded",
     "since": "2026-12-17",
-    "scanned_candidates": 352,
+    "scanned_candidates": 355,
     "prefilter_pass_count": 17,
     "data_commit": null,
-    "new_candidates": [
-      {
-        "id": "doi:10.1177/87569728261517231",
-        "title": "From Disruption to Reconfiguration: An Abductive Case Study of Project-Based Supply Chain Resilience Under Geopolitical Sanctions",
-        "authors": [
-          "Yingfan Xiang",
-          "Bing Fan",
-          "Yuening Zhou",
-          "Yi Wu"
-        ],
-        "url": "https://doi.org/10.1177/87569728261517231",
-        "doi": "10.1177/87569728261517231",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Project Management Journal",
-        "type": "journal-article",
-        "published_at": "2026-12-18",
-        "metadata_created_at": "2026-12-18",
-        "event_at": "2026-12-18",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.1177/87569728261517231"
-        ]
-      },
-      {
-        "id": "doi:10.18535/ijsrm/v14i12.em07",
-        "title": "Modeling Supply Chain Resilience Enablers in a Developing Economy: Evidence from Rwanda’s Manufacturing Sector Using ISM-MICMAC",
-        "authors": [
-          "Alexis NSHIMIYIMANA"
-        ],
-        "url": "https://doi.org/10.18535/ijsrm/v14i12.em07",
-        "doi": "10.18535/ijsrm/v14i12.em07",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "International Journal of Scientific Research and Management (IJSRM)",
-        "type": "journal-article",
-        "published_at": "2026-01-01",
-        "metadata_created_at": "2026-12-17",
-        "event_at": "2026-12-17",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.18535/ijsrm/v14i12.em07"
-        ]
-      }
-    ],
+    "new_candidates": [],
     "chinese_new_candidates": [],
     "chinese_historical_backfill_leads": []
   },
@@ -82,7 +26,7 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 476,
+      "records": 477,
       "errors": []
     },
     "arxiv": {
@@ -98,17 +42,20 @@
       "queries_total": 9,
       "records": 77,
       "errors": [
-        "管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale"
+        "管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale",
+        "NCPSSD topic index: degraded (7/8)"
       ],
       "article_level_ok": 8,
       "article_level_total": 9,
       "rss_health": "degraded",
       "ncpssd_topic_index": {
-        "status": "ok",
-        "queries_ok": 8,
+        "status": "degraded",
+        "queries_ok": 7,
         "queries_total": 8,
         "records": 20,
-        "errors": []
+        "errors": [
+          "耐心资本: TimeoutError: The read operation timed out"
+        ]
       }
     }
   },
@@ -593,6 +540,73 @@
   "history_gaps": [],
   "history": [
     {
+      "generated_at": "2026-12-20T00:55:01.418156+00:00",
+      "status": "degraded",
+      "since": "2026-12-17",
+      "scanned_candidates": 352,
+      "prefilter_pass_count": 17,
+      "data_commit": "79a9fecd58105b6c3b5e3d28e83f9bc2e30bc120",
+      "new_candidates": [
+        {
+          "id": "doi:10.1177/87569728261517231",
+          "title": "From Disruption to Reconfiguration: An Abductive Case Study of Project-Based Supply Chain Resilience Under Geopolitical Sanctions",
+          "authors": [
+            "Yingfan Xiang",
+            "Bing Fan",
+            "Yuening Zhou",
+            "Yi Wu"
+          ],
+          "url": "https://doi.org/10.1177/87569728261517231",
+          "doi": "10.1177/87569728261517231",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Project Management Journal",
+          "type": "journal-article",
+          "published_at": "2026-12-18",
+          "metadata_created_at": "2026-12-18",
+          "event_at": "2026-12-18",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.1177/87569728261517231"
+          ]
+        },
+        {
+          "id": "doi:10.18535/ijsrm/v14i12.em07",
+          "title": "Modeling Supply Chain Resilience Enablers in a Developing Economy: Evidence from Rwanda’s Manufacturing Sector Using ISM-MICMAC",
+          "authors": [
+            "Alexis NSHIMIYIMANA"
+          ],
+          "url": "https://doi.org/10.18535/ijsrm/v14i12.em07",
+          "doi": "10.18535/ijsrm/v14i12.em07",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "International Journal of Scientific Research and Management (IJSRM)",
+          "type": "journal-article",
+          "published_at": "2026-01-01",
+          "metadata_created_at": "2026-12-17",
+          "event_at": "2026-12-17",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.18535/ijsrm/v14i12.em07"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
+    {
       "generated_at": "2026-12-19T15:27:47.068369+00:00",
       "status": "degraded",
       "since": "2026-12-16",
@@ -938,45 +952,6 @@
           "project": "P1",
           "prefilter_score": 46,
           "change": "new"
-        }
-      ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-18T01:29:02.114710+00:00",
-      "status": "degraded",
-      "since": "2026-12-15",
-      "scanned_candidates": 375,
-      "prefilter_pass_count": 9,
-      "data_commit": "a736f68532cba7fb26f8b89982507679569f4d1f",
-      "new_candidates": [
-        {
-          "id": "doi:10.1109/iccst69642.2026.11833548",
-          "title": "Supply Chain Resilience. A Case Study in Global High-Tech Company",
-          "authors": [
-            "Jukka Ojasalo",
-            "Tomi Hardén"
-          ],
-          "url": "https://doi.org/10.1109/iccst69642.2026.11833548",
-          "doi": "10.1109/iccst69642.2026.11833548",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "2026 IEEE International Carnahan Conference on Security Technology (ICCST)",
-          "type": "proceedings-article",
-          "published_at": "2026-10-01",
-          "metadata_created_at": "2026-12-17",
-          "event_at": "2026-12-17",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.1109/iccst69642.2026.11833548"
-          ]
         }
       ],
       "chinese_new_candidates": [],

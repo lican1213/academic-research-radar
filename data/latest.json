@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-20T15:40:55.625227+00:00",
+  "generated_at": "2026-12-21T01:14:44.023456+00:00",
   "status": "degraded",
-  "since": "2026-12-17",
+  "since": "2026-12-18",
   "source_status": {
     "crossref": {
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 477,
+      "records": 474,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 23,
+      "records": 0,
       "errors": []
     },
     "chinese_journals": {
@@ -38,15 +38,14 @@
       ],
       "records": 77,
       "errors": [
-        "管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale",
-        "NCPSSD topic index: degraded (7/8)"
+        "管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale"
       ],
       "journals": {
         "economic_research": {
           "journal": "经济研究",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-          "checked_at": "2026-12-20T15:40:55.625227+00:00",
+          "checked_at": "2026-12-21T01:14:44.023456+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -243,7 +242,7 @@
           "journal": "中国工业经济",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-          "checked_at": "2026-12-20T15:40:55.625227+00:00",
+          "checked_at": "2026-12-21T01:14:44.023456+00:00",
           "status": "ok",
           "issue": "2026-09",
           "issue_date": null,
@@ -412,7 +411,7 @@
           "journal": "管理世界",
           "source_kind": "catalog",
           "url": "https://www.cqvip.com/journal/95499X/95499X",
-          "checked_at": "2026-12-20T15:40:55.625227+00:00",
+          "checked_at": "2026-12-21T01:14:44.023456+00:00",
           "status": "catalog_only",
           "issue": "2026-11",
           "issue_date": null,
@@ -477,7 +476,7 @@
           "journal": "世界经济",
           "source_kind": "publisher",
           "url": "https://sjjj.magtech.com.cn/CN/home",
-          "checked_at": "2026-12-20T15:40:55.625227+00:00",
+          "checked_at": "2026-12-21T01:14:44.023456+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": "2026-12-10",
@@ -604,7 +603,7 @@
           "journal": "数量经济技术经济研究",
           "source_kind": "publisher",
           "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-          "checked_at": "2026-12-20T15:40:55.625227+00:00",
+          "checked_at": "2026-12-21T01:14:44.023456+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -755,7 +754,7 @@
           "journal": "财经研究",
           "source_kind": "publisher",
           "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-          "checked_at": "2026-12-20T15:40:55.625227+00:00",
+          "checked_at": "2026-12-21T01:14:44.023456+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -935,7 +934,7 @@
           "journal": "金融研究",
           "source_kind": "publisher",
           "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-          "checked_at": "2026-12-20T15:40:55.625227+00:00",
+          "checked_at": "2026-12-21T01:14:44.023456+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": "2026-11-25",
@@ -1108,7 +1107,7 @@
           "journal": "国际贸易问题",
           "source_kind": "publisher",
           "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-20T15:40:55.625227+00:00",
+          "checked_at": "2026-12-21T01:14:44.023456+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1260,7 +1259,7 @@
           "journal": "世界经济研究",
           "source_kind": "publisher",
           "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-20T15:40:55.625227+00:00",
+          "checked_at": "2026-12-21T01:14:44.023456+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1398,18 +1397,16 @@
         }
       },
       "ncpssd_topic_index": {
-        "status": "degraded",
-        "queries_ok": 7,
+        "status": "ok",
+        "queries_ok": 8,
         "queries_total": 8,
         "records": 20,
-        "errors": [
-          "耐心资本: TimeoutError: The read operation timed out"
-        ]
+        "errors": []
       }
     }
   },
-  "scanned_candidates": 355,
-  "prefilter_pass_count": 17,
+  "scanned_candidates": 335,
+  "prefilter_pass_count": 13,
   "prefilter_diagnostics": [
     {
       "title": "Concluding remarks on The International Patent Practice Narrative",
@@ -1452,14 +1449,6 @@
       "url": "https://doi.org/10.4337/9781035336685.00011"
     },
     {
-      "title": "AI-Enabled Decision Support for Supply Chain Resilience: Detecting Port Throughput Anomalies under Global Pressure",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-17",
-      "url": "https://doi.org/10.1016/j.procs.2026.12.018"
-    },
-    {
       "title": "AI赋能新能源汽车供应链韧性提升的路径研究",
       "project": "P1",
       "score": 50,
@@ -1476,22 +1465,63 @@
       "url": "https://doi.org/10.4018/979-8-2600-2183-5.ch004"
     },
     {
-      "title": "Digital technologies and agri-food supply chain resilience: a socio-technical perspective on governance-moderated digital resilience under geopolitical disruptions",
+      "title": "From Disruption to Reconfiguration: An Abductive Case Study of Project-Based Supply Chain Resilience Under Geopolitical Sanctions",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-17",
-      "url": "https://doi.org/10.3846/jbem.2026.29350"
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.1177/87569728261517231"
+    },
+    {
+      "title": "Text-Based Index for Supply Chain Resilience Strategic Attention in NEV Industry: Construction and Empirical Evidence from China",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.3390/su182413014"
+    },
+    {
+      "title": "平陆运河赋能中国-东盟跨境供应链韧性的作用机制与实现路径",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-18",
+      "url": "https://doi.org/10.65976/3106-1540.2026.08.017"
     }
   ],
-  "new_candidates": [],
+  "new_candidates": [
+    {
+      "id": "doi:10.63841/iue3492",
+      "title": "Political and Institutional Determinants of Foreign Direct Investment: A Qualitative Study from the Kurdistan Region of Iraq",
+      "authors": [
+        "Hemen Kamal"
+      ],
+      "url": "https://doi.org/10.63841/iue3492",
+      "doi": "10.63841/iue3492",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Academic Journal of International University of Erbil",
+      "type": "journal-article",
+      "published_at": "2026-12-20",
+      "metadata_created_at": "2026-12-20",
+      "event_at": "2026-12-20",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 45,
+      "change": "new"
+    }
+  ],
   "note": "Metadata candidates only; verify paper content and bibliographic dates at primary sources. Chinese catalog first_seen is NOT publication date; incomplete catalogs require manual checking.",
   "chinese_journals": {
     "economic_research": {
       "journal": "经济研究",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-      "checked_at": "2026-12-20T15:40:55.625227+00:00",
+      "checked_at": "2026-12-21T01:14:44.023456+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -1688,7 +1718,7 @@
       "journal": "中国工业经济",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-      "checked_at": "2026-12-20T15:40:55.625227+00:00",
+      "checked_at": "2026-12-21T01:14:44.023456+00:00",
       "status": "ok",
       "issue": "2026-09",
       "issue_date": null,
@@ -1857,7 +1887,7 @@
       "journal": "管理世界",
       "source_kind": "catalog",
       "url": "https://www.cqvip.com/journal/95499X/95499X",
-      "checked_at": "2026-12-20T15:40:55.625227+00:00",
+      "checked_at": "2026-12-21T01:14:44.023456+00:00",
       "status": "catalog_only",
       "issue": "2026-11",
       "issue_date": null,
@@ -1922,7 +1952,7 @@
       "journal": "世界经济",
       "source_kind": "publisher",
       "url": "https://sjjj.magtech.com.cn/CN/home",
-      "checked_at": "2026-12-20T15:40:55.625227+00:00",
+      "checked_at": "2026-12-21T01:14:44.023456+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": "2026-12-10",
@@ -2049,7 +2079,7 @@
       "journal": "数量经济技术经济研究",
       "source_kind": "publisher",
       "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-      "checked_at": "2026-12-20T15:40:55.625227+00:00",
+      "checked_at": "2026-12-21T01:14:44.023456+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2200,7 +2230,7 @@
       "journal": "财经研究",
       "source_kind": "publisher",
       "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-      "checked_at": "2026-12-20T15:40:55.625227+00:00",
+      "checked_at": "2026-12-21T01:14:44.023456+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -2380,7 +2410,7 @@
       "journal": "金融研究",
       "source_kind": "publisher",
       "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-      "checked_at": "2026-12-20T15:40:55.625227+00:00",
+      "checked_at": "2026-12-21T01:14:44.023456+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": "2026-11-25",
@@ -2553,7 +2583,7 @@
       "journal": "国际贸易问题",
       "source_kind": "publisher",
       "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-20T15:40:55.625227+00:00",
+      "checked_at": "2026-12-21T01:14:44.023456+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2705,7 +2735,7 @@
       "journal": "世界经济研究",
       "source_kind": "publisher",
       "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-20T15:40:55.625227+00:00",
+      "checked_at": "2026-12-21T01:14:44.023456+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,

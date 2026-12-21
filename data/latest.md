@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-21T01:14:44.023456+00:00
+# Academic Research Radar — 2026-12-21T19:48:42.400795+00:00
 
-**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 13
+**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 12
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 474 records
-- arxiv: ok; 4/4 queries; 0 records
+- crossref: ok; 16/16 queries; 478 records
+- arxiv: ok; 4/4 queries; 21 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 77 metadata rows
   - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale
 - NCPSSD topic index: ok; 8/8 queries; 20 records
@@ -28,4 +28,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Political and Institutional Determinants of Foreign Direct Investment: A Qualitative Study from the Kurdistan Region of Iraq](https://doi.org/10.63841/iue3492) — P1, prefilter 45, crossref_registration 2026-12-20, new
+No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.

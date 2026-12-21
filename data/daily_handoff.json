@@ -1,47 +1,23 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-21T01:17:05.444983+00:00",
-  "window_start": "2026-12-19T01:17:05.444983+00:00",
-  "run_id": "50706146459",
-  "head_sha": "822450419bbdf7d6686756052f8ade5e7af9e8de",
+  "built_at": "2026-12-21T19:50:27.884171+00:00",
+  "window_start": "2026-12-19T19:50:27.884171+00:00",
+  "run_id": "50884452439",
+  "head_sha": "399c893786053b5dcca98a158bd34d7387daa0a8",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-21T01:14:43Z",
-  "latest_blob_sha": "721096ea2b7f69a7d2a8fff48a3ad08069d608e8",
+  "scan_started_at": "2026-12-21T19:48:42Z",
+  "latest_blob_sha": "f7dc7f6d2c02dee498586301fc64abca2655202b",
   "current": {
-    "generated_at": "2026-12-21T01:14:44.023456+00:00",
+    "generated_at": "2026-12-21T19:48:42.400795+00:00",
     "status": "degraded",
     "since": "2026-12-18",
-    "scanned_candidates": 335,
-    "prefilter_pass_count": 13,
+    "scanned_candidates": 368,
+    "prefilter_pass_count": 12,
     "data_commit": null,
-    "new_candidates": [
-      {
-        "id": "doi:10.63841/iue3492",
-        "title": "Political and Institutional Determinants of Foreign Direct Investment: A Qualitative Study from the Kurdistan Region of Iraq",
-        "authors": [
-          "Hemen Kamal"
-        ],
-        "url": "https://doi.org/10.63841/iue3492",
-        "doi": "10.63841/iue3492",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Academic Journal of International University of Erbil",
-        "type": "journal-article",
-        "published_at": "2026-12-20",
-        "metadata_created_at": "2026-12-20",
-        "event_at": "2026-12-20",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 45,
-        "change": "new"
-      }
-    ],
+    "new_candidates": [],
     "chinese_new_candidates": [],
     "chinese_historical_backfill_leads": []
   },
@@ -50,14 +26,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 474,
+      "records": 478,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 0,
+      "records": 21,
       "errors": []
     },
     "chinese_journals": {
@@ -539,35 +515,46 @@
       "source": "crossref",
       "event_at": "2026-12-18",
       "url": "https://doi.org/10.4018/979-8-2600-2183-5.ch004"
-    },
-    {
-      "title": "From Disruption to Reconfiguration: An Abductive Case Study of Project-Based Supply Chain Resilience Under Geopolitical Sanctions",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-18",
-      "url": "https://doi.org/10.1177/87569728261517231"
-    },
-    {
-      "title": "Text-Based Index for Supply Chain Resilience Strategic Attention in NEV Industry: Construction and Empirical Evidence from China",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-18",
-      "url": "https://doi.org/10.3390/su182413014"
-    },
-    {
-      "title": "平陆运河赋能中国-东盟跨境供应链韧性的作用机制与实现路径",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-18",
-      "url": "https://doi.org/10.65976/3106-1540.2026.08.017"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-21T01:14:44.023456+00:00",
+      "status": "degraded",
+      "since": "2026-12-18",
+      "scanned_candidates": 335,
+      "prefilter_pass_count": 13,
+      "data_commit": "399c893786053b5dcca98a158bd34d7387daa0a8",
+      "new_candidates": [
+        {
+          "id": "doi:10.63841/iue3492",
+          "title": "Political and Institutional Determinants of Foreign Direct Investment: A Qualitative Study from the Kurdistan Region of Iraq",
+          "authors": [
+            "Hemen Kamal"
+          ],
+          "url": "https://doi.org/10.63841/iue3492",
+          "doi": "10.63841/iue3492",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Academic Journal of International University of Erbil",
+          "type": "journal-article",
+          "published_at": "2026-12-20",
+          "metadata_created_at": "2026-12-20",
+          "event_at": "2026-12-20",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 45,
+          "change": "new"
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-20T15:40:55.625227+00:00",
       "status": "degraded",
@@ -640,46 +627,6 @@
           "change": "new",
           "alternate_ids": [
             "doi:10.18535/ijsrm/v14i12.em07"
-          ]
-        }
-      ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-19T15:27:47.068369+00:00",
-      "status": "degraded",
-      "since": "2026-12-16",
-      "scanned_candidates": 370,
-      "prefilter_pass_count": 16,
-      "data_commit": "db59f69eae900331ed6c100a7a43ffb32703620b",
-      "new_candidates": [
-        {
-          "id": "doi:10.83914/doi-1561.26.22.017",
-          "title": "AI赋能新能源汽车供应链韧性提升的路径研究",
-          "authors": [
-            "董鹏龙",
-            "杨丽华",
-            "陈震午"
-          ],
-          "url": "https://doi.org/10.83914/doi-1561.26.22.017",
-          "doi": "10.83914/doi-1561.26.22.017",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "科学创新",
-          "type": "journal-article",
-          "published_at": "2026-11-15",
-          "metadata_created_at": "2026-12-19",
-          "event_at": "2026-12-19",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.83914/doi-1561.26.22.017"
           ]
         }
       ],

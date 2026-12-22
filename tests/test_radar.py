@@ -801,8 +801,8 @@ class CatalogFallbackOnRegressionTests(unittest.TestCase):
         desktop = "https://ncpssd.org/journal/details?gch=95499X"
         mobile = "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1"
         pages = {
-            desktop: b"<html><body>\xe7\xae\xa1\xe7\x90\x86\xe4\xb8\x96\xe7\x95\x8c 2026\xe5\xb9\xb4 \xe7\xac\xac9\xe6\x9c\x9f</body></html>",
-            mobile: b"<html><body>\xe7\xae\xa1\xe7\x90\x86\xe4\xb8\x96\xe7\x95\x8c 2026\xe5\xb9\xb4 \xe7\xac\xac11\xe6\x9c\x9f</body></html>",
+            desktop: "<html><body><h1>管理世界</h1><h2>2026年 第9期</h2></body></html>".encode(),
+            mobile: "<html><body><h1>管理世界</h1><h2>2026年 第11期</h2></body></html>".encode(),
         }
         with tempfile.TemporaryDirectory() as temp:
             folder = Path(temp)
@@ -824,8 +824,8 @@ class CatalogFallbackOnRegressionTests(unittest.TestCase):
         from unittest.mock import patch
         import chinese_journals as cj
         desktop, mobile = "https://ncpssd.org/journal/details?gch=95499X", "https://m.ncpssd.cn/journal/details?gch=95499X"
-        pages = {desktop: "<html>管理世界 2026年 第9期</html>".encode(),
-                 mobile: "<html>管理世界 2026年 第8期</html>".encode()}
+        pages = {desktop: "<html><h1>管理世界</h1><h2>2026年 第9期</h2></html>".encode(),
+                 mobile: "<html><h1>管理世界</h1><h2>2026年 第8期</h2></html>".encode()}
         with tempfile.TemporaryDirectory() as temp:
             folder = Path(temp)
             (folder / "chinese_seen.json").write_text(json.dumps({
@@ -892,9 +892,11 @@ class IndependentIndexAdapterTests(unittest.TestCase):
         from unittest.mock import patch
         primary="https://ncpssd.org/journal/details?gch=95499X&langType=1"
         alternate="https://www.cqvip.com/journal/95499X/95499X"
+        issue_url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=10&num2=10&langType=1"
         def getter(url):
-            if url==primary:return "管理世界 2026年 第9期".encode()
+            if url==primary:return "<h1>管理世界</h1><h2>2026年 第9期</h2>".encode()
             if url==alternate:return "管理世界 ISSN 1002-5502 目录 封面 2026年10期 共：18篇".encode()
+            if url==issue_url:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
             raise AssertionError(url)
         with tempfile.TemporaryDirectory() as tmp:
             folder=Path(tmp)
@@ -910,6 +912,240 @@ class IndependentIndexAdapterTests(unittest.TestCase):
             self.assertEqual(r["new_candidates"],[])
             previous=json.loads((folder/"chinese_seen.json").read_text())["management_world"]
             self.assertIn("old-identity",previous["articles"])
+
+    def test_management_known_issue_selector_recovers_articles_without_duplicates(self):
+        import chinese_journals as cj
+        from unittest.mock import patch
+        primary="https://ncpssd.org/journal/details?gch=95499X&langType=1"
+        alternate="https://www.cqvip.com/journal/95499X/95499X"
+        mobile="https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1"
+        issue_url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        t1="面向国家重大战略需求的有组织科研管理经验探索——以管理科学为例"
+        t2="中国式现代化与中国经济管理自主知识体系建构"
+        older="前一期经济管理理论与制度研究"
+        def article(ident,title,extra):
+            onclick=("openDetail('/Literature/articleinfo?id="+ident+"&type=journalArticle&"
+                     +extra+"&nav=1&langType=1','中文期刊文章')")
+            return f'<a href="javascript:void (0)" onclick="{onclick}">{title}</a>'
+        pages={
+            primary:"<h1>管理世界</h1><h2>2026年 第10期</h2>".encode(),
+            alternate:"管理世界 ISSN 1002-5502 目录 封面 2026年11期 共：18篇".encode(),
+            mobile:"<h1>管理世界</h1><h2>2026年 第10期</h2>".encode(),
+            # Hidden priority block repeats the same article IDs with another query.
+            issue_url:("<h1>管理世界</h1><div class='catalog'><h2>2026年 第11期</h2>"
+                +article("GLSJ2026011001",t1,"typename=中文期刊文章")
+                +article("GLSJ2026011002",t2,"typename=中文期刊文章")
+                +article("GLSJ2026011001",t1,"synUpdateType=&type=journalArticle")
+                +article("GLSJ2026010008",older,"typename=中文期刊文章")+"</div>").encode(),
+        }
+        def getter(url):
+            if url in pages:return pages[url]
+            raise AssertionError(url)
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)
+            (folder/"chinese_seen.json").write_text(json.dumps({
+                "management_world":{"issue":"2026-11","articles":[],"baselined":True}
+            }),encoding="utf-8")
+            with patch.object(cj,"JOURNALS",(("management_world","管理世界","catalog",primary),)):
+                r=cj.scan_chinese_journals(folder,UTC_NOW,get=getter,
+                    priority_sources={"management_world":(("catalog_index",alternate),("catalog",mobile))})
+            j=r["source_status"]["journals"]["management_world"]
+            self.assertEqual((j["issue"],j["status"]),("2026-11","ok"))
+            self.assertEqual(j["article_count"],2)
+            self.assertEqual(j["article_link_count"],2)
+            self.assertEqual(j["coverage_kind"],"issue_bound_links")
+            self.assertEqual(len(j["article_snapshot"]),2)
+            self.assertTrue(all(a["issue"]=="2026-11" for a in j["article_snapshot"]))
+            self.assertEqual(len({a["url"].split("id=")[1].split("&")[0]
+                                  for a in j["article_snapshot"]}),2)
+            self.assertEqual(j["source_attempts"][-1]["url"],issue_url)
+            self.assertEqual(j["source_attempts"][-1]["status"],"parsed_rows")
+            self.assertEqual(j["source_attempts"][-1]["row_count"],2)
+            # Same-issue issue-only baseline is historical backfill, never new papers.
+            self.assertEqual(r["new_candidates"],[])
+            self.assertEqual(len(r["historical_backfill_leads"]),2)
+            self.assertTrue(all(x["event_type"]=="issue_backfill" and
+                                x["published_at"] is None and x["date_verified"] is False
+                                for x in r["historical_backfill_leads"]))
+            with patch.object(cj,"JOURNALS",(("management_world","管理世界","catalog",primary),)):
+                again=cj.scan_chinese_journals(folder,UTC_NOW,get=getter,
+                    priority_sources={"management_world":(("catalog_index",alternate),("catalog",mobile))})
+            self.assertEqual(again["new_candidates"],[])
+            self.assertEqual(again["historical_backfill_leads"],[])
+
+    def test_management_issue_shell_and_timeout_are_distinct(self):
+        import chinese_journals as cj
+        from unittest.mock import patch
+        primary="https://ncpssd.org/journal/details?gch=95499X&langType=1"
+        alternate="https://www.cqvip.com/journal/95499X/95499X"
+        mobile="https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1"
+        issue_url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        def getter(url):
+            if url==primary:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+            if url==alternate:return "管理世界 ISSN 1002-5502 目录 封面 2026年11期 共：18篇".encode()
+            if url==mobile:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+            if url==issue_url:raise TimeoutError("issue selector timed out")
+            raise AssertionError(url)
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)
+            (folder/"chinese_seen.json").write_text(json.dumps({
+                "management_world":{"issue":"2026-11","articles":["old-identity"],"baselined":True}
+            }),encoding="utf-8")
+            with patch.object(cj,"JOURNALS",(("management_world","管理世界","catalog",primary),)):
+                r=cj.scan_chinese_journals(folder,UTC_NOW,get=getter,
+                    priority_sources={"management_world":(("catalog_index",alternate),("catalog",mobile))})
+            j=r["source_status"]["journals"]["management_world"]
+            self.assertEqual((j["issue"],j["status"]),("2026-11","catalog_only"))
+            self.assertEqual(j["article_count"],0)
+            self.assertEqual(j["reason"],"issue_visible_but_articles_not_verified")
+            self.assertEqual(j["index_claimed_paper_count"],18)
+            attempts={a["url"]:a for a in j["source_attempts"]}
+            self.assertEqual(attempts[alternate]["status"],"verified_issue_only")
+            self.assertEqual(attempts[issue_url]["status"],"failed")
+            self.assertIn("TimeoutError",attempts[issue_url]["error"])
+            self.assertEqual(r["new_candidates"],[])
+            self.assertIn("old-identity",
+                json.loads((folder/"chinese_seen.json").read_text())["management_world"]["articles"])
+
+    def test_management_issue_selector_wrong_issue_never_accepted(self):
+        import chinese_journals as cj
+        from unittest.mock import patch
+        primary="https://ncpssd.org/journal/details?gch=95499X&langType=1"
+        alternate="https://www.cqvip.com/journal/95499X/95499X"
+        mobile="https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1"
+        issue_url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        wrong=("<h1>管理世界</h1><h2>2026年 第10期</h2>"
+               '<a href="javascript:void (0)" onclick="openDetail(\'/Literature/articleinfo?'
+               'id=GLSJ2026010002&type=journalArticle&nav=1&langType=1\',\'中文期刊文章\')">'
+               '双链融合视域下中国农业现代化发展模式研究</a>').encode()
+        def getter(url):
+            if url==primary:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+            if url==alternate:return "管理世界 ISSN 1002-5502 目录 封面 2026年11期 共：18篇".encode()
+            if url==mobile:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+            if url==issue_url:return wrong
+            raise AssertionError(url)
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)
+            (folder/"chinese_seen.json").write_text(json.dumps({
+                "management_world":{"issue":"2026-11","articles":[],"baselined":True}
+            }),encoding="utf-8")
+            with patch.object(cj,"JOURNALS",(("management_world","管理世界","catalog",primary),)):
+                r=cj.scan_chinese_journals(folder,UTC_NOW,get=getter,
+                    priority_sources={"management_world":(("catalog_index",alternate),("catalog",mobile))})
+            j=r["source_status"]["journals"]["management_world"]
+            self.assertEqual((j["issue"],j["status"]),("2026-11","catalog_only"))
+            self.assertEqual(j["article_count"],0)
+            attempts={a["url"]:a for a in j["source_attempts"]}
+            self.assertEqual(attempts[issue_url]["status"],"failed")
+            self.assertIn("issue_mismatch: 2026-10",attempts[issue_url]["error"])
+            self.assertEqual(r["new_candidates"],[])
+            self.assertEqual(r["historical_backfill_leads"],[])
+
+    def test_management_issue_probe_rejects_sidebar_spoofs_not_ok(self):
+        import chinese_journals as cj
+        from unittest.mock import patch
+        primary="https://ncpssd.org/journal/details?gch=95499X&langType=1"
+        alternate="https://www.cqvip.com/journal/95499X/95499X"
+        mobile="https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1"
+        issue_url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        def anchor(ident,title):
+            return ('<a href="javascript:void (0)" onclick="openDetail(\'/Literature/articleinfo?'
+                    'id='+ident+'&type=journalArticle&nav=1&langType=1\',\'中文期刊文章\')">'
+                    +title+'</a>')
+        wrong_journal=("<dl class='summary'><dt>经济研究</dt></dl>"
+                       "<div class='preview'><div class='catalog'><h2>2026年 第11期</h2>"
+                       +anchor("JJYJ2026011001","经济研究视角下的宏观政策效果研究")
+                       +"</div></div>"
+                       "<aside class='sidebar'><h2>管理世界</h2><p>2026年 第11期</p>"
+                       +anchor("GLSJ2026011001","面向国家重大战略需求的有组织科研管理经验探索")
+                       +"</aside>").encode()
+        wrong_issue=("<dl class='summary'><dt>管理世界</dt></dl>"
+                     "<div class='preview'><div class='catalog'><h2>2026年 第10期</h2>"
+                     +anchor("GLSJ2026010002","双链融合视域下中国农业现代化发展模式研究")
+                     +"</div></div>"
+                     "<aside class='sidebar'><h2>2026年 第11期</h2>"
+                     +anchor("GLSJ2026011001","面向国家重大战略需求的有组织科研管理经验探索")
+                     +"</aside>").encode()
+        for name,spoof,expected_error in (
+                ("wrong_journal",wrong_journal,"journal_or_issue_not_recognized"),
+                ("wrong_issue",wrong_issue,"issue_mismatch: 2026-10")):
+            with self.subTest(name=name), tempfile.TemporaryDirectory() as tmp:
+                folder=Path(tmp)
+                (folder/"chinese_seen.json").write_text(json.dumps({
+                    "management_world":{"issue":"2026-11","articles":[],"baselined":True}
+                }),encoding="utf-8")
+                def getter(url,spoof=spoof):
+                    if url==primary:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+                    if url==alternate:return "管理世界 ISSN 1002-5502 目录 封面 2026年11期 共：18篇".encode()
+                    if url==mobile:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+                    if url==issue_url:return spoof
+                    raise AssertionError(url)
+                with patch.object(cj,"JOURNALS",(("management_world","管理世界","catalog",primary),)):
+                    r=cj.scan_chinese_journals(folder,UTC_NOW,get=getter,
+                        priority_sources={"management_world":(("catalog_index",alternate),("catalog",mobile))})
+                j=r["source_status"]["journals"]["management_world"]
+                self.assertNotEqual(j["status"],"ok")
+                self.assertEqual(j["article_count"],0)
+                attempts={a["url"]:a for a in j["source_attempts"]}
+                self.assertEqual(attempts[issue_url]["status"],"failed")
+                self.assertIn(expected_error,attempts[issue_url]["error"])
+                self.assertEqual(r["new_candidates"],[])
+                self.assertEqual(r["historical_backfill_leads"],[])
+
+    def test_management_issue_probe_rejects_p2_ambiguities_not_ok(self):
+        import chinese_journals as cj
+        from unittest.mock import patch
+        primary="https://ncpssd.org/journal/details?gch=95499X&langType=1"
+        alternate="https://www.cqvip.com/journal/95499X/95499X"
+        mobile="https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1"
+        issue_url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        def anchor(ident,title):
+            return ('<a href="javascript:void (0)" onclick="openDetail(\'/Literature/articleinfo?'
+                    'id='+ident+'&type=journalArticle&nav=1&langType=1\',\'中文期刊文章\')">'
+                    +title+'</a>')
+        t10="双链融合视域下中国农业现代化发展模式研究"
+        t11="面向国家重大战略需求的有组织科研管理经验探索"
+        rec_only=("<dl class='summary'><dt>管理世界</dt></dl>"
+                  "<div class='catalog'><h2>2026年 第11期</h2><div>"
+                  +anchor("GLSJ2026011001",t11)+"</div></div>").encode()
+        appended=("<dl class='summary'><dt>管理世界</dt></dl>"
+                  "<div class='catalog'><h2>2026年 第10期</h2><p>"
+                  +anchor("GLSJ2026010002",t10)
+                  +"</p></div><div class='catalog'><h2>2026年 第11期</h2><p>"
+                  +anchor("GLSJ2026011001",t11)+"</p></div>").encode()
+        double_heading=("<dl class='summary'><dt>管理世界</dt></dl>"
+                        "<div class='catalog'><h2>2026年 第11期 / 2026年 第10期</h2><p>"
+                        +anchor("GLSJ2026011001",t11)+"</p></div>").encode()
+        cases=(
+            ("plain_div_recommendation_only",rec_only,"verified_issue_only",None),
+            ("appended_issue_region",appended,"failed","journal_or_issue_not_recognized"),
+            ("single_heading_two_issues",double_heading,"failed","journal_or_issue_not_recognized"),
+        )
+        for name,spoof,probe_status,probe_error in cases:
+            with self.subTest(name=name), tempfile.TemporaryDirectory() as tmp:
+                folder=Path(tmp)
+                (folder/"chinese_seen.json").write_text(json.dumps({
+                    "management_world":{"issue":"2026-11","articles":[],"baselined":True}
+                }),encoding="utf-8")
+                def getter(url,spoof=spoof):
+                    if url==primary:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+                    if url==alternate:return "管理世界 ISSN 1002-5502 目录 封面 2026年11期 共：18篇".encode()
+                    if url==mobile:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+                    if url==issue_url:return spoof
+                    raise AssertionError(url)
+                with patch.object(cj,"JOURNALS",(("management_world","管理世界","catalog",primary),)):
+                    r=cj.scan_chinese_journals(folder,UTC_NOW,get=getter,
+                        priority_sources={"management_world":(("catalog_index",alternate),("catalog",mobile))})
+                j=r["source_status"]["journals"]["management_world"]
+                self.assertNotEqual(j["status"],"ok")
+                self.assertEqual(j["article_count"],0)
+                self.assertEqual(j["article_snapshot"],[])
+                attempts={a["url"]:a for a in j["source_attempts"]}
+                self.assertEqual(attempts[issue_url]["status"],probe_status)
+                if probe_error:
+                    self.assertIn(probe_error,attempts[issue_url]["error"])
+                self.assertEqual(r["new_candidates"],[])
+                self.assertEqual(r["historical_backfill_leads"],[])
 
     def test_priority_all_outages_keep_previous_and_expose_failure(self):
         import chinese_journals as cj
@@ -1138,15 +1374,601 @@ class NCPSSDPublicDetailActionTests(unittest.TestCase):
         url="https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1"
         title="面向国家重大战略需求的有组织科研管理经验探索"
         older="前一期经济管理理论与制度研究"
-        html=("<h1>管理世界</h1><h2>2026年 第11期</h2>"
+        html=("<h1>管理世界</h1><div class='catalog'><h2>2026年 第11期</h2>"
               +self.article("GLSJ2026011001",title)
-              +self.article("GLSJ2026010008",older)).encode()
+              +self.article("GLSJ2026010008",older)+"</div>").encode()
         issue,_,rows=cj.parse_toc(html,journal="管理世界",kind="catalog",url=url)
         self.assertEqual(issue,"2026-11")
         self.assertEqual(len(rows),1)
         self.assertEqual(rows[0]["issue"],issue)
         self.assertEqual(rows[0]["title"],title)
         self.assertIn("GLSJ2026011001",rows[0]["url"])
+
+    def test_duplicate_article_id_with_different_query_counted_once(self):
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        title="面向国家重大战略需求的有组织科研管理经验探索——以管理科学为例"
+        html=("<h1>管理世界</h1><div class='catalog'><h2>2026年 第11期</h2>"
+              +self.article("GLSJ2026011001",title)
+              +'<a href="javascript:void (0)" onclick="openDetail(\'/Literature/articleinfo?'
+               'id=GLSJ2026011001&amp;synUpdateType=&amp;type=journalArticle&amp;nav=1&amp;langType=1\')">'
+              +title+'</a></div>').encode()
+        issue,_,rows=cj.parse_toc(html,journal="管理世界",kind="catalog",url=url)
+        self.assertEqual(issue,"2026-11")
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]["title"],title)
+
+    def test_management_wrong_journal_sidebar_cannot_spoof_2026_11(self):
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        spoof=("<dl class='summary'><dt>经济研究</dt></dl>"
+               "<div class='preview'><div class='catalog'><h2>2026年 第11期</h2>"
+               +self.article("JJYJ2026011001","经济研究视角下的宏观政策效果研究")
+               +"</div></div>"
+               "<aside class='sidebar'><h2>管理世界</h2><p>2026年 第11期</p>"
+               +self.article("GLSJ2026011001","面向国家重大战略需求的有组织科研管理经验探索")
+               +"</aside>")
+        issue,_,rows=cj.parse_toc(spoof.encode(),journal="管理世界",kind="catalog",url=url)
+        self.assertIsNone(issue)
+        self.assertEqual(rows,[])
+
+    def test_management_wrong_issue_sidebar_cannot_spoof_2026_11(self):
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        spoof=("<dl class='summary'><dt>管理世界</dt></dl>"
+               "<div class='preview'><div class='catalog'><h2>2026年 第10期</h2>"
+               +self.article("GLSJ2026010002","双链融合视域下中国农业现代化发展模式研究")
+               +"</div></div>"
+               "<aside class='sidebar'><h2>2026年 第11期</h2>"
+               +self.article("GLSJ2026011001","面向国家重大战略需求的有组织科研管理经验探索")
+               +"</aside>")
+        issue,_,rows=cj.parse_toc(spoof.encode(),journal="管理世界",kind="catalog",url=url)
+        self.assertEqual(issue,"2026-10")
+        self.assertNotEqual(issue,"2026-11")
+        self.assertEqual([row["issue"] for row in rows],["2026-10"])
+        self.assertTrue(all("GLSJ2026010" in row["url"] for row in rows))
+        minimal=("<h1>管理世界</h1><div class='catalog'><h2>2026年 第10期</h2>"
+                 +self.article("GLSJ2026010002","双链融合视域下中国农业现代化发展模式研究")
+                 +"</div><aside class='sidebar'><h2>2026年 第11期</h2>"
+                 +self.article("GLSJ2026011001","面向国家重大战略需求的有组织科研管理经验探索")
+                 +"</aside>")
+        issue2,_,rows2=cj.parse_toc(minimal.encode(),journal="管理世界",kind="catalog",url=url)
+        self.assertEqual(issue2,"2026-10")
+        self.assertEqual(len(rows2),1)
+        self.assertEqual(rows2[0]["issue"],"2026-10")
+
+    def test_management_bare_title_string_or_hidden_block_cannot_establish_context(self):
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        bare=("<html><head><title>管理世界</title></head><body><p>管理世界 2026年 第11期</p>"
+              "<div class='catalog'><h2>2026年 第11期</h2>"
+              +self.article("GLSJ2026011001","面向国家重大战略需求的有组织科研管理经验探索")
+              +"</div></body></html>")
+        issue,_,rows=cj.parse_toc(bare.encode(),journal="管理世界",kind="catalog",url=url)
+        self.assertIsNone(issue)
+        self.assertEqual(rows,[])
+        hidden_spoof=("<dl class='summary'><dt>管理世界</dt></dl>"
+                      "<div class='preview'><div class='catalog'><h2>2026年 第10期</h2>"
+                      +self.article("GLSJ2026010002","双链融合视域下中国农业现代化发展模式研究")
+                      +"</div></div>"
+                      "<div class='priority' style='display: none;'><div class='catalog'>"
+                      "<h2>2026年 第11期</h2>"
+                      +self.article("GLSJ2026011001","面向国家重大战略需求的有组织科研管理经验探索")
+                      +"</div></div>")
+        issue2,_,rows2=cj.parse_toc(hidden_spoof.encode(),journal="管理世界",kind="catalog",url=url)
+        self.assertEqual(issue2,"2026-10")
+        self.assertEqual([row["issue"] for row in rows2],["2026-10"])
+
+    def test_management_real_mobile_structure_reads_15_unique_links(self):
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        items=[(f"GLSJ2026011{i:03d}",f"管理世界第十一期测试文章标题编号{i:02d}研究")
+               for i in range(1,16)]
+        visible="".join(self.article(ident,title) for ident,title in items)
+        hidden="".join(self.article(ident,title) for ident,title in items)
+        html=("<div class='detail'><dl class='summary'><dt> 管理世界 </dt></dl></div>"
+              "<div class='preview'><div class='catalog'><h2>2026年 第11期 期刊总录>></h2>"
+              +visible+"</div></div>"
+              "<div class='priority' style='display: none;'><div class='catalog'>"
+              "<h2>2026年 第月 期刊总录>></h2>"+hidden+"</div></div>")
+        issue,_,rows=cj.parse_toc(html.encode(),journal="管理世界",kind="catalog",url=url)
+        self.assertEqual(issue,"2026-11")
+        self.assertEqual(len(rows),15)
+        self.assertEqual(len({row["url"].split("id=")[1].split("&")[0] for row in rows}),15)
+        self.assertTrue(all(row["issue"]=="2026-11" for row in rows))
+
+    def test_management_plain_div_recommendation_links_not_counted(self):
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        main_title="面向国家重大战略需求的有组织科研管理经验探索"
+        rec_title="中国式现代化与中国经济管理自主知识体系建构"
+        html=("<dl class='summary'><dt>管理世界</dt></dl>"
+              "<div class='catalog'><h2>2026年 第11期</h2><p>"
+              +self.article("GLSJ2026011001",main_title)
+              +"</p><div>"+self.article("GLSJ2026011002",rec_title)
+              +"</div></div>")
+        issue,_,rows=cj.parse_toc(html.encode(),journal="管理世界",kind="catalog",url=url)
+        self.assertEqual(issue,"2026-11")
+        self.assertEqual(len(rows),1)
+        self.assertIn("GLSJ2026011001",rows[0]["url"])
+        # Without a verifiable catalog region, a plain-div link cannot become
+        # article-level coverage even when an unrelated heading exists.
+        no_catalog=("<h1>管理世界</h1><h2>2026年 第11期</h2>"
+                    "<div>"+self.article("GLSJ2026011001",main_title)+"</div>")
+        issue2,_,rows2=cj.parse_toc(no_catalog.encode(),journal="管理世界",
+                                    kind="catalog",url=url)
+        self.assertEqual(rows2,[])
+        self.assertEqual(issue2,"2026-11")
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)
+            (folder/"chinese_seen.json").write_text(json.dumps({
+                "management_world":{"issue":"2026-10","articles":[],"baselined":True}
+            }),encoding="utf-8")
+            with patch.object(cj,"JOURNALS",
+                              (("management_world","管理世界","catalog",url),)):
+                result=cj.scan_chinese_journals(folder,UTC_NOW,
+                    get=lambda _:no_catalog.encode(),priority_sources={})
+            rec=result["source_status"]["journals"]["management_world"]
+            self.assertEqual(rec["status"],"catalog_only")
+            self.assertEqual(rec["article_count"],0)
+            self.assertEqual(result["new_candidates"],[])
+            self.assertEqual(result["historical_backfill_leads"],[])
+
+    def test_management_appended_issue_region_or_conflict_rejected(self):
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        t10="双链融合视域下中国农业现代化发展模式研究"
+        t11="面向国家重大战略需求的有组织科研管理经验探索"
+        cases={
+            "main10_plus_appended_catalog11":(
+                "<dl class='summary'><dt>管理世界</dt></dl>"
+                "<div class='catalog'><h2>2026年 第10期</h2><p>"
+                +self.article("GLSJ2026010002",t10)
+                +"</p></div><div class='catalog'><h2>2026年 第11期</h2><p>"
+                +self.article("GLSJ2026011001",t11)+"</p></div>"),
+            "main10_plus_plain_heading11":(
+                "<dl class='summary'><dt>管理世界</dt></dl>"
+                "<div class='catalog'><h2>2026年 第10期</h2><p>"
+                +self.article("GLSJ2026010002",t10)
+                +"</p></div><div><h2>2026年 第11期</h2><p>"
+                +self.article("GLSJ2026011001",t11)+"</p></div>"),
+            "two_visible_catalogs_conflict_reverse":(
+                "<dl class='summary'><dt>管理世界</dt></dl>"
+                "<div class='catalog'><h2>2026年 第11期</h2><p>"
+                +self.article("GLSJ2026011001",t11)
+                +"</p></div><div class='catalog'><h2>2026年 第10期</h2><p>"
+                +self.article("GLSJ2026010002",t10)+"</p></div>"),
+            "two_visible_catalogs_same_issue_not_unique":(
+                "<dl class='summary'><dt>管理世界</dt></dl>"
+                "<div class='catalog'><h2>2026年 第11期</h2><p>"
+                +self.article("GLSJ2026011001",t11)
+                +"</p></div><div class='catalog'><h2>2026年 第11期</h2><p>"
+                +self.article("GLSJ2026011002",t11)+"</p></div>"),
+        }
+        for name,html in cases.items():
+            with self.subTest(name=name):
+                issue,_,rows=cj.parse_toc(html.encode(),journal="管理世界",
+                                          kind="catalog",url=url)
+                self.assertIsNone(issue)
+                self.assertEqual(rows,[])
+
+    def test_management_single_heading_two_issues_rejected(self):
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        title="面向国家重大战略需求的有组织科研管理经验探索"
+        link=self.article("GLSJ2026011001",title)
+        cases=(
+            "<dl class='summary'><dt>管理世界</dt></dl>"
+            "<div class='catalog'><h2>2026年 第11期 / 2026年 第10期</h2><p>"
+            +link+"</p></div>",
+            "<dl class='summary'><dt>管理世界</dt></dl>"
+            "<div class='catalog'><h2>2026年 第10期（另含2026年 第11期）</h2><p>"
+            +link+"</p></div>",
+            "<h1>管理世界</h1><h2>2026年 第11期（2026年 第10期）</h2>"+link,
+        )
+        for html in cases:
+            with self.subTest(html=html[:80]):
+                issue,_,rows=cj.parse_toc(html.encode(),journal="管理世界",
+                                          kind="catalog",url=url)
+                self.assertIsNone(issue)
+                self.assertEqual(rows,[])
+
+    def test_management_shared_year_multi_issue_headings_rejected(self):
+        from unittest.mock import patch
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        primary="https://ncpssd.org/journal/details?gch=95499X&langType=1"
+        alternate="https://www.cqvip.com/journal/95499X/95499X"
+        mobile="https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1"
+        items=[(f"GLSJ2026011{i:03d}",f"管理世界第十一期测试文章标题编号{i:02d}研究")
+               for i in range(1,16)]
+        visible="".join(self.article(ident,title) for ident,title in items)
+        hidden="".join(self.article(ident,title) for ident,title in items)
+        def page(heading):
+            return ("<div class='detail'><dl class='summary'><dt> 管理世界 </dt></dl></div>"
+                    "<div class='preview'><div class='catalog'><h2>"+heading+"</h2>"
+                    +visible+"</div></div>"
+                    "<div class='priority' style='display: none;'><div class='catalog'>"
+                    "<h2>2026年 第月 期刊总录>></h2>"+hidden+"</div></div>")
+        for heading in ("2026年 第11期 / 第10期","2026年 第10、11期"):
+            with self.subTest(heading=heading):
+                html=page(heading).encode()
+                issue,_,rows=cj.parse_toc(html,journal="管理世界",kind="catalog",url=url)
+                self.assertIsNone(issue)
+                self.assertEqual(rows,[])
+                with tempfile.TemporaryDirectory() as tmp:
+                    folder=Path(tmp)
+                    (folder/"chinese_seen.json").write_text(json.dumps({
+                        "management_world":{"issue":"2026-11","articles":[],"baselined":True}
+                    }),encoding="utf-8")
+                    def getter(u,html=html):
+                        if u==primary:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+                        if u==alternate:return "管理世界 ISSN 1002-5502 目录 封面 2026年11期 共：18篇".encode()
+                        if u==mobile:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+                        if u==url:return html
+                        raise AssertionError(u)
+                    with patch.object(cj,"JOURNALS",
+                                      (("management_world","管理世界","catalog",primary),)):
+                        for _ in range(2):
+                            result=cj.scan_chinese_journals(folder,UTC_NOW,get=getter,
+                                priority_sources={"management_world":(
+                                    ("catalog_index",alternate),("catalog",mobile))})
+                            rec=result["source_status"]["journals"]["management_world"]
+                            self.assertNotEqual(rec["status"],"ok")
+                            self.assertEqual(rec["article_count"],0)
+                            self.assertEqual(result["new_candidates"],[])
+                            self.assertEqual(result["historical_backfill_leads"],[])
+                            attempt=next(a for a in rec["source_attempts"] if a["url"]==url)
+                            self.assertEqual(attempt["status"],"failed")
+                            self.assertIn("journal_or_issue_not_recognized",attempt["error"])
+
+    def test_management_recommendation_heading_ends_catalog_attribution(self):
+        from unittest.mock import patch
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        primary="https://ncpssd.org/journal/details?gch=95499X&langType=1"
+        alternate="https://www.cqvip.com/journal/95499X/95499X"
+        mobile="https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1"
+        t1="面向国家重大战略需求的有组织科研管理经验探索——以管理科学为例"
+        t2="中国式现代化与中国经济管理自主知识体系建构"
+        variant=self.article("GLSJ2026011002",t2,
+            onclick="openDetail('/Literature/articleinfo?id=GLSJ2026011002"
+                    "&amp;synUpdateType=&amp;type=journalArticle&amp;nav=1&amp;langType=1',"
+                    "'中文期刊文章')")
+        rec=("<dl class='summary'><dt>管理世界</dt></dl>"
+             "<div class='catalog'><h2>2026年 第11期</h2><h3>相关推荐</h3>"
+             "<p>"+self.article("GLSJ2026011001",t1)+"</p><p>"+variant+"</p></div>")
+        issue,_,rows=cj.parse_toc(rec.encode(),journal="管理世界",kind="catalog",url=url)
+        self.assertEqual(issue,"2026-11")
+        self.assertEqual(rows,[])
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)
+            (folder/"chinese_seen.json").write_text(json.dumps({
+                "management_world":{"issue":"2026-11","articles":[],"baselined":True}
+            }),encoding="utf-8")
+            def getter(u):
+                if u==primary:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+                if u==alternate:return "管理世界 ISSN 1002-5502 目录 封面 2026年11期 共：18篇".encode()
+                if u==mobile:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+                if u==url:return rec.encode()
+                raise AssertionError(u)
+            with patch.object(cj,"JOURNALS",
+                              (("management_world","管理世界","catalog",primary),)):
+                for _ in range(2):
+                    result=cj.scan_chinese_journals(folder,UTC_NOW,get=getter,
+                        priority_sources={"management_world":(
+                            ("catalog_index",alternate),("catalog",mobile))})
+                    rec_info=result["source_status"]["journals"]["management_world"]
+                    self.assertEqual(rec_info["status"],"catalog_only")
+                    self.assertEqual(rec_info["article_count"],0)
+                    self.assertEqual(rec_info["article_snapshot"],[])
+                    self.assertEqual(result["new_candidates"],[])
+                    self.assertEqual(result["historical_backfill_leads"],[])
+                    self.assertEqual(json.loads((folder/"chinese_seen.json").read_text())
+                                     ["management_world"]["articles"],[])
+        # Only the recommendation boundary ends attribution: a real row before
+        # <h3>相关推荐</h3> remains valid.
+        mixed=("<dl class='summary'><dt>管理世界</dt></dl>"
+               "<div class='catalog'><h2>2026年 第11期</h2><p>"
+               +self.article("GLSJ2026011001",t1)
+               +"</p><h3>相关推荐</h3><p>"+self.article("GLSJ2026011002",t2)+"</p></div>")
+        issue2,_,rows2=cj.parse_toc(mixed.encode(),journal="管理世界",kind="catalog",url=url)
+        self.assertEqual(issue2,"2026-11")
+        self.assertEqual(len(rows2),1)
+        self.assertIn("GLSJ2026011001",rows2[0]["url"])
+
+    def test_management_recommendation_headings_h2_to_h6_end_catalog_attribution(self):
+        from unittest.mock import patch
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        primary="https://ncpssd.org/journal/details?gch=95499X&langType=1"
+        alternate="https://www.cqvip.com/journal/95499X/95499X"
+        mobile="https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1"
+        t1="面向国家重大战略需求的有组织科研管理经验探索——以管理科学为例"
+        t2="中国式现代化与中国经济管理自主知识体系建构"
+        variant=self.article("GLSJ2026011002",t2,
+            onclick="openDetail('/Literature/articleinfo?id=GLSJ2026011002"
+                    "&amp;synUpdateType=&amp;type=journalArticle&amp;nav=1&amp;langType=1',"
+                    "'中文期刊文章')")
+        for tag in ("h2","h3","h4","h5","h6"):
+            with self.subTest(tag=tag):
+                rec=("<dl class='summary'><dt>管理世界</dt></dl>"
+                     "<div class='catalog'><h2>2026年 第11期</h2><"+tag+">相关推荐</"+tag+">"
+                     "<p>"+self.article("GLSJ2026011001",t1)+"</p><p>"+variant+"</p></div>")
+                issue,_,rows=cj.parse_toc(rec.encode(),journal="管理世界",kind="catalog",url=url)
+                self.assertEqual(issue,"2026-11")
+                self.assertEqual(rows,[])
+                mixed=("<dl class='summary'><dt>管理世界</dt></dl>"
+                       "<div class='catalog'><h2>2026年 第11期</h2><p>"
+                       +self.article("GLSJ2026011001",t1)
+                       +"</p><"+tag+">相关推荐</"+tag+"><p>"
+                       +self.article("GLSJ2026011002",t2)+"</p></div>")
+                issue2,_,rows2=cj.parse_toc(mixed.encode(),journal="管理世界",kind="catalog",url=url)
+                self.assertEqual(issue2,"2026-11")
+                self.assertEqual(len(rows2),1)
+                self.assertIn("GLSJ2026011001",rows2[0]["url"])
+                with tempfile.TemporaryDirectory() as tmp:
+                    folder=Path(tmp)
+                    (folder/"chinese_seen.json").write_text(json.dumps({
+                        "management_world":{"issue":"2026-11","articles":[],"baselined":True}
+                    }),encoding="utf-8")
+                    def getter(u):
+                        if u==primary:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+                        if u==alternate:return "管理世界 ISSN 1002-5502 目录 封面 2026年11期 共：18篇".encode()
+                        if u==mobile:return "<h1>管理世界</h1><h2>2026年 第10期</h2>".encode()
+                        if u==url:return rec.encode()
+                        raise AssertionError(u)
+                    with patch.object(cj,"JOURNALS",
+                                      (("management_world","管理世界","catalog",primary),)):
+                        for _ in range(2):
+                            result=cj.scan_chinese_journals(folder,UTC_NOW,get=getter,
+                                priority_sources={"management_world":(
+                                    ("catalog_index",alternate),("catalog",mobile))})
+                            rec_info=result["source_status"]["journals"]["management_world"]
+                            self.assertEqual(rec_info["status"],"catalog_only")
+                            self.assertEqual(rec_info["article_count"],0)
+                            self.assertEqual(rec_info["article_snapshot"],[])
+                            self.assertEqual(result["new_candidates"],[])
+                            self.assertEqual(result["historical_backfill_leads"],[])
+                            self.assertEqual(json.loads((folder/"chinese_seen.json").read_text())
+                                             ["management_world"]["articles"],[])
+
+    def test_management_related_content_and_bilingual_recommendation_boundaries(self):
+        from unittest.mock import patch
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        t1="面向国家重大战略需求的有组织科研管理经验探索——以管理科学为例"
+
+        def shell(tag, heading, ident="GLSJ2026011001", title=t1):
+            return ("<dl class='summary'><dt>管理世界</dt></dl>"
+                    "<div class='catalog'><h2>2026年 第11期</h2><"+tag+">"
+                    +heading+"</"+tag+"><p>"+self.article(ident,title)+"</p></div>").encode()
+
+        for tag in ("h2","h3","h4","h5","h6"):
+            for heading in ("相关内容","相关推荐（Related Articles）",
+                            "相关内容（Related Content）"):
+                with self.subTest(tag=tag,heading=heading):
+                    issue,_,rows=cj.parse_toc(shell(tag,heading),journal="管理世界",
+                                              kind="catalog",url=url)
+                    self.assertEqual(issue,"2026-11")
+                    self.assertEqual(rows,[])
+
+        for heading in ("相关内容","相关推荐（Related Articles）"):
+            page=shell("h4",heading)
+            with tempfile.TemporaryDirectory() as tmp:
+                folder=Path(tmp)
+                ledger={"issue":"2026-11","articles":[],"baselined":True}
+                (folder/"chinese_seen.json").write_text(json.dumps({
+                    "management_world":ledger}),encoding="utf-8")
+                with patch.object(cj,"JOURNALS",
+                                  (("management_world","管理世界","catalog",url),)):
+                    for _ in range(2):
+                        result=cj.scan_chinese_journals(folder,UTC_NOW,
+                            get=lambda _,page=page:page,priority_sources={})
+                        rec=result["source_status"]["journals"]["management_world"]
+                        self.assertEqual(rec["status"],"catalog_only")
+                        self.assertEqual(rec["article_count"],0)
+                        self.assertEqual(rec["article_link_count"],0)
+                        self.assertEqual(result["new_candidates"],[])
+                        self.assertEqual(result["historical_backfill_leads"],[])
+                        self.assertEqual(result["source_status"]["status"],"degraded")
+                        saved=json.loads((folder/"chinese_seen.json").read_text())
+                        self.assertEqual(saved["management_world"]["articles"],[])
+
+        unseen=shell("h4","相关内容",ident="GLSJ2026011099",
+                     title="管理世界同期合成未见文章标题测试研究")
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)
+            (folder/"chinese_seen.json").write_text(json.dumps({
+                "management_world":{"issue":"2026-11",
+                    "articles":["url:example/old-key"],"baselined":True}
+            }),encoding="utf-8")
+            with patch.object(cj,"JOURNALS",
+                              (("management_world","管理世界","catalog",url),)):
+                result=cj.scan_chinese_journals(folder,UTC_NOW,
+                    get=lambda _:unseen,priority_sources={})
+            rec=result["source_status"]["journals"]["management_world"]
+            self.assertEqual(rec["status"],"catalog_only")
+            self.assertEqual(rec["article_count"],0)
+            self.assertEqual(result["new_candidates"],[])
+            self.assertEqual(result["historical_backfill_leads"],[])
+            saved=json.loads((folder/"chinese_seen.json").read_text())
+            self.assertEqual(saved["management_world"]["articles"],["url:example/old-key"])
+
+    def test_management_recommendation_date_does_not_leak_to_catalog_row(self):
+        from unittest.mock import patch
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        t1="面向国家重大战略需求的有组织科研管理经验探索——以管理科学为例"
+        t2="中国式现代化与中国经济管理自主知识体系建构"
+        mixed=("<dl class='summary'><dt>管理世界</dt></dl>"
+               "<div class='catalog'><h2>2026年 第11期</h2><p>"
+               +self.article("GLSJ2026011001",t1)
+               +"</p><h3>相关推荐</h3><p>"+self.article("GLSJ2026011002",t2)
+               +"</p><p>在线出版日期：2026年12月22日 DOI:10.1234/TEST</p></div>").encode()
+        issue,_,rows=cj.parse_toc(mixed,journal="管理世界",kind="catalog",url=url)
+        self.assertEqual(issue,"2026-11")
+        self.assertEqual(len(rows),1)
+        self.assertIn("GLSJ2026011001",rows[0]["url"])
+        self.assertIsNone(rows[0]["toc_online_at"])
+        self.assertIsNone(rows[0]["doi"])
+
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)
+            (folder/"chinese_seen.json").write_text(json.dumps({
+                "management_world":{"issue":"2026-11",
+                    "articles":["url:example/old-key"],"baselined":True}
+            }),encoding="utf-8")
+            with patch.object(cj,"JOURNALS",
+                              (("management_world","管理世界","catalog",url),)):
+                first=cj.scan_chinese_journals(folder,UTC_NOW,
+                    get=lambda _:mixed,priority_sources={})
+                rec=first["source_status"]["journals"]["management_world"]
+                self.assertEqual(rec["status"],"ok")
+                self.assertEqual(rec["article_count"],1)
+                self.assertEqual(rec["article_snapshot"][0]["toc_online_at"],None)
+                self.assertIsNone(rec["article_snapshot"][0]["published_at"])
+                self.assertIs(rec["article_snapshot"][0]["date_verified"],False)
+                self.assertEqual(len(first["new_candidates"]),1)
+                candidate=first["new_candidates"][0]
+                self.assertEqual(candidate["event_type"],"issue_backfill")
+                self.assertIsNone(candidate["toc_online_at"])
+                self.assertIsNone(candidate["published_at"])
+                self.assertIsNone(candidate["doi"])
+                self.assertIs(candidate["date_verified"],False)
+                saved_after_first=json.loads(
+                    (folder/"chinese_seen.json").read_text())["management_world"]["articles"]
+                second=cj.scan_chinese_journals(folder,UTC_NOW,
+                    get=lambda _:mixed,priority_sources={})
+                self.assertEqual(second["new_candidates"],[])
+                self.assertEqual(second["historical_backfill_leads"],[])
+                self.assertEqual(second["source_status"]["journals"]
+                                 ["management_world"]["article_snapshot"][0]
+                                 ["toc_online_at"],None)
+                self.assertEqual(json.loads((folder/"chinese_seen.json").read_text())
+                                 ["management_world"]["articles"],saved_after_first)
+
+    def test_management_real_structure_15_links_two_rounds_unchanged(self):
+        from unittest.mock import patch
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        items=[(f"GLSJ2026011{i:03d}",f"管理世界第十一期测试文章标题编号{i:02d}研究")
+               for i in range(1,16)]
+        visible="".join(self.article(ident,title) for ident,title in items)
+        page=("<div class='detail'><dl class='summary'><dt> 管理世界 </dt></dl></div>"
+              "<div class='preview'><div class='catalog'><h2>2026年 第11期 期刊总录>></h2>"
+              +visible+"</div></div>").encode()
+        issue,_,rows=cj.parse_toc(page,journal="管理世界",kind="catalog",url=url)
+        self.assertEqual(issue,"2026-11")
+        self.assertEqual(len(rows),15)
+        self.assertEqual(len({row["url"].split("id=")[1].split("&")[0] for row in rows}),15)
+        existing=sorted({key for row in rows for key in cj.article_keys(row)})
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)
+            (folder/"chinese_seen.json").write_text(json.dumps({
+                "management_world":{"issue":"2026-11","articles":existing,"baselined":True}
+            }),encoding="utf-8")
+            with patch.object(cj,"JOURNALS",
+                              (("management_world","管理世界","catalog",url),)):
+                for _ in range(2):
+                    result=cj.scan_chinese_journals(folder,UTC_NOW,
+                        get=lambda _:page,priority_sources={})
+                    rec=result["source_status"]["journals"]["management_world"]
+                    self.assertEqual(rec["status"],"ok")
+                    self.assertEqual(rec["article_count"],15)
+                    self.assertEqual(rec["article_link_count"],15)
+                    self.assertEqual(len({r["url"] for r in rec["article_snapshot"]}),15)
+                    self.assertEqual(result["new_candidates"],[])
+                    self.assertEqual(result["historical_backfill_leads"],[])
+                    saved=json.loads((folder/"chinese_seen.json").read_text())
+                    self.assertEqual(saved["management_world"]["articles"],existing)
+
+    def test_management_ordinary_section_headings_h2_to_h6_do_not_truncate(self):
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        items=[(f"GLSJ2026011{i:03d}",f"管理世界第十一期测试文章标题编号{i:02d}研究")
+               for i in range(1,16)]
+        for tag in ("h2","h3","h4","h5","h6"):
+            with self.subTest(tag=tag):
+                visible="".join(
+                    ("<"+tag+">工商管理</"+tag+">" if i==1 else "")
+                    +self.article(ident,title)
+                    for i,(ident,title) in enumerate(items))
+                html=("<div class='detail'><dl class='summary'><dt> 管理世界 </dt></dl></div>"
+                      "<div class='preview'><div class='catalog'><h2>2026年 第11期 期刊总录>></h2>"
+                      +visible+"</div></div>")
+                issue,_,rows=cj.parse_toc(html.encode(),journal="管理世界",kind="catalog",url=url)
+                self.assertEqual(issue,"2026-11")
+                self.assertEqual(len(rows),15)
+                self.assertEqual(len({row["url"].split("id=")[1].split("&")[0]
+                                      for row in rows}),15)
+                self.assertTrue(all(row["issue"]=="2026-11" for row in rows))
+
+    def test_management_ordinary_bilingual_and_substring_headings_do_not_truncate(self):
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        items=[(f"GLSJ2026011{i:03d}",f"管理世界第十一期测试文章标题编号{i:02d}研究")
+               for i in range(1,16)]
+        labels=(
+            "关联交易（Related Party Transactions）",
+            "Related Party Transactions",
+            "相关文章研究",
+            "推荐阅读模式",
+            "相关内容研究（Related Content）",
+        )
+        for tag in ("h2","h3","h4","h5","h6"):
+            for heading in labels:
+                with self.subTest(tag=tag,heading=heading):
+                    visible="".join(
+                        ("<"+tag+">"+heading+"</"+tag+">" if i==1 else "")
+                        +self.article(ident,title)
+                        for i,(ident,title) in enumerate(items))
+                    html=("<div class='detail'><dl class='summary'><dt> 管理世界 </dt></dl></div>"
+                          "<div class='preview'><div class='catalog'><h2>2026年 第11期 期刊总录>></h2>"
+                          +visible+"</div></div>")
+                    issue,_,rows=cj.parse_toc(html.encode(),journal="管理世界",
+                                              kind="catalog",url=url)
+                    self.assertEqual(issue,"2026-11")
+                    self.assertEqual(len(rows),15)
+                    self.assertEqual(len({row["url"].split("id=")[1].split("&")[0]
+                                          for row in rows}),15)
+                    self.assertTrue(all(row["issue"]=="2026-11" for row in rows))
+        for heading in ("相关推荐>>","相关推荐：","Related Articles"):
+            with self.subTest(normalized_heading=heading):
+                html=("<dl class='summary'><dt>管理世界</dt></dl>"
+                      "<div class='catalog'><h2>2026年 第11期</h2><h4>"+heading+"</h4><p>"
+                      +self.article("GLSJ2026011001",items[0][1])+"</p></div>")
+                issue,_,rows=cj.parse_toc(html.encode(),journal="管理世界",
+                                          kind="catalog",url=url)
+                self.assertEqual(issue,"2026-11")
+                self.assertEqual(rows,[])
+
+    def test_management_shared_year_multi_issue_headings_h2_to_h6_rejected(self):
+        url="https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1"
+        title="面向国家重大战略需求的有组织科研管理经验探索"
+        for tag in ("h2","h3","h4","h5","h6"):
+            for heading in ("2026年 第11期 / 第10期","2026年 第10、11期"):
+                with self.subTest(tag=tag,heading=heading):
+                    html=("<dl class='summary'><dt>管理世界</dt></dl>"
+                          "<div class='catalog'><"+tag+">"+heading+"</"+tag+"><p>"
+                          +self.article("GLSJ2026011001",title)+"</p></div>")
+                    issue,_,rows=cj.parse_toc(html.encode(),journal="管理世界",
+                                              kind="catalog",url=url)
+                    self.assertIsNone(issue)
+                    self.assertEqual(rows,[])
+
+    def test_management_real_desktop_issue_10_reads_15_unique_links(self):
+        url="https://ncpssd.org/journal/details?gch=95499X&langType=1"
+        items=[(f"GLSJ2026010{i:03d}",f"管理世界第十期测试文章标题编号{i:02d}研究")
+               for i in range(1,16)]
+        visible="".join("<p class='bg-r'>"+self.article(ident,title)
+                        +"</p>" for ident,title in items)
+        duplicate=('<a href="javascript:void (0)" onclick="openDetail(\'/Literature/articleinfo?'
+                   'id=GLSJ2026010002&amp;synUpdateType=&amp;type=journalArticle&amp;nav=1&amp;langType=1\')">'
+                   +items[1][1]+'</a>')
+        html=("<div class='detail'><h1>管理世界</h1></div>"
+              "<div class='catalog layui-form'><div class='ct-detail'>"
+              "<h2 class='catalog-vol'>2026年 第10期<span>整刊阅读</span></h2>"
+              +visible+duplicate+"</div></div>")
+        issue,_,rows=cj.parse_toc(html.encode(),journal="管理世界",kind="catalog",url=url)
+        self.assertEqual(issue,"2026-10")
+        self.assertEqual(len(rows),15)
+        self.assertEqual(len({row["url"].split("id=")[1].split("&")[0]
+                              for row in rows}),15)
+        self.assertTrue(all(row["issue"]=="2026-10" for row in rows))
+
+    def test_issue_selector_url_is_fixed_to_trusted_host_and_valid_issue(self):
+        self.assertEqual(
+            cj.ncpssd_issue_url("management_world","2026-11"),
+            "https://m.ncpssd.cn/journal/details?gch=95499X&years=2026&num=11&num2=11&langType=1")
+        for issue in (None,"2026-13","2026-00","2026-11&gch=evil","../2026-11"):
+            self.assertIsNone(cj.ncpssd_issue_url("management_world",issue))
+        self.assertIsNone(cj.ncpssd_issue_url("world_economy","2026-11"))
 
     def test_wrong_journal_bad_type_cross_host_or_spoofed_id_never_passes(self):
         url="https://ncpssd.org/journal/details.aspx?gch=95645X"
@@ -1174,8 +1996,8 @@ class NCPSSDPublicDetailActionTests(unittest.TestCase):
     def test_management_article_recovery_is_historical_once(self):
         url="https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1"
         title="面向国家重大战略需求的有组织科研管理经验探索"
-        body=("<h1>管理世界</h1><h2>2026年 第11期</h2>"
-              +self.article("GLSJ2026011001",title)).encode()
+        body=("<h1>管理世界</h1><div class='catalog'><h2>2026年 第11期</h2>"
+              +self.article("GLSJ2026011001",title)+"</div>").encode()
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)
             (path/"chinese_seen.json").write_text(json.dumps({

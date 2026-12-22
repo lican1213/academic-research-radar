@@ -15,6 +15,7 @@ import html
 import json
 import re
 import socket
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -54,11 +55,80 @@ ONLINE_RE = re.compile(r"在线出版日期\s*[:：]\s*(20\d{2})年(\d{1,2})月(
 DOI_RE = re.compile(r"10\.\d{4,9}/[A-Za-z0-9._;()/:+-]+", re.I)
 
 ISSUE_RE = re.compile(r"(20\d{2})\s*年[^\n]{0,40}?(?:第\s*)?(0?[1-9]|1[0-2])\s*期")
+# A catalog heading must name exactly one year+issue. Shared-year multi-issue
+# forms ("2026年 第11期 / 第10期", "2026年 第10、11期") are ambiguous.
+SINGLE_ISSUE_HEADING_RE = re.compile(
+    r"^(20\d{2})\s*年\s*(?:第\s*)?(0?[1-9]|1[0-2])\s*期"
+    r"(?:\s*(?:期刊总录\s*>>?|整刊阅读))?$")
+# A heading that names a year and an issue but failed the strict single-issue
+# form is ambiguous (shared-year multi-issue or appended issue text).
+ISSUE_LIKE_HEADING_RE = re.compile(
+    r"20\d{2}\s*年[^\n]{0,40}?第\s*\d+(?:\s*[、,，/／]\s*(?:第\s*)?\d+)*\s*期")
+RECOMMENDATION_HEADING_LABELS = frozenset({
+    "相关内容", "相关推荐", "推荐阅读", "推荐文章", "推荐内容", "相关文章",
+    "相关文献", "相关论文", "热门文章", "猜你喜欢", "延伸阅读",
+    "相关阅读", "精彩推荐", "编辑推荐", "更多推荐",
+    "related", "relatedarticles", "relatedcontent", "relatedreading",
+    "recommended", "recommendedarticles", "recommendation",
+    "recommendations", "youmayalsolike",
+})
+RECOMMENDATION_HEADING_SPLIT_RE = re.compile(
+    r"[()\[\]【】{}<>《》/／|｜:：]+")
 QUANT_ISSUE_RE = re.compile(r"(20\d{2})\s*,\s*\((0?[1-9]|1[0-2])\)\s*:")
 DATE_RE = re.compile(r"(?:刊出日期|出版日期)\s*[:：]\s*(20\d{2}-\d{2}-\d{2})")
 BAD_TITLES = ("当期目录", "过刊浏览", "摘要点击", "全文下载", "期刊介绍", "下载全文",
               "复现包", "补充材料", "作者在线", "在线投稿", "责任编辑", "目录文件",
               "更多信息", "发表文章", "摘要", "文献中心", "联系我们")
+
+
+VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input",
+             "link", "meta", "param", "source", "track", "wbr"}
+EXCLUDED_CONTAINER_TAGS = {"aside", "nav", "footer"}
+EXCLUDED_CONTAINER_TOKENS = {"aside", "side", "sidebar", "recommend", "related",
+                             "relate", "hot", "rank", "footer", "copyright",
+                             "nav", "menu", "friendlinks", "links"}
+# Inside the one verified catalog region, article links/text must not come
+# from arbitrary nested containers (e.g. a semantic-free recommendation div).
+CATALOG_PATH_ALLOWED_TAGS = {
+    "a", "b", "br", "code", "dd", "dt", "em", "font", "i", "img", "label",
+    "li", "p", "s", "small", "span", "strong", "sub", "sup", "td", "th",
+    "tr", "tt", "u", "wbr",
+}
+CATALOG_PATH_ALLOWED_CLASSES = {
+    "article", "articles", "content", "detail", "details", "entry", "entries",
+    "item", "items", "list", "lists", "paper", "papers", "table", "toc",
+}
+
+
+def _excluded_container(tag: str, classes: set[str], elem_id: str) -> bool:
+    if tag in EXCLUDED_CONTAINER_TAGS:
+        return True
+    for token in list(classes) + ([elem_id] if elem_id else []):
+        token = token.strip().lower()
+        if not token:
+            continue
+        if token in EXCLUDED_CONTAINER_TOKENS:
+            return True
+        if token.startswith(("sidebar", "side-", "nav-", "footer-",
+                             "recommend", "related", "copyright")):
+            return True
+        if ("sidebar" in token or token.endswith(("-side", "_side",
+                                                  "-sidebar", "_sidebar"))):
+            return True
+    return False
+
+
+def _recommendation_heading(text: str) -> bool:
+    def normalize(part: str) -> str:
+        return re.sub(r"\s+", "", part).strip(":：>》›»·•-—–")
+
+    value = unicodedata.normalize("NFKC", text).casefold()
+    if normalize(value) in RECOMMENDATION_HEADING_LABELS:
+        return True
+    fragments = [normalize(part) for part in RECOMMENDATION_HEADING_SPLIT_RE.split(value)]
+    fragments = [part for part in fragments if part]
+    return (len(fragments) >= 2 and
+            all(part in RECOMMENDATION_HEADING_LABELS for part in fragments))
 
 
 class TocHTML(HTMLParser):
@@ -70,12 +140,125 @@ class TocHTML(HTMLParser):
         self.anchor_parts: list[str] = []
         self.anchor_index = 0
         self.hidden_depth = 0
+        self.frames: list[dict] = [{
+            "tag": "#root", "classes": set(), "id": "", "hidden": False,
+            "excluded": False, "catalog_id": None, "frame_id": 0,
+            "current_issue": None, "catalog_closed": False,
+            "capture_kind": None, "capture_parts": []}]
+        self.frame_seq = 1
+        self.catalog_seq = 0
+        self.catalog_frames: dict[int, int] = {}
+        self.part_meta: list[tuple[bool, bool, int | None, str | None, int | None]] = []
+        self.part_paths: list[tuple] = []
+        self.link_meta: list[dict] = []
+        self.anchor_context: dict | None = None
+        self.identities: list[str] = []
+        self.issue_headings: list[dict] = []
+        self.issue_heading_ambiguous = False
+
+    def _ancestor_path(self) -> tuple:
+        return tuple((frame["frame_id"], frame["tag"], frozenset(frame["classes"]))
+                     for frame in self.frames[1:])
+
+    def _context(self) -> dict:
+        if not self.frames:
+            return {"hidden": False, "excluded": False, "catalog_id": None,
+                    "issue": None, "scope_id": None}
+        frame = self.frames[-1]
+        return {"hidden": frame["hidden"], "excluded": frame["excluded"],
+                "catalog_id": frame["catalog_id"], "issue": frame["current_issue"],
+                "scope_id": frame["frame_id"]}
+
+    def _finish_frame(self, frame: dict, parent: dict | None) -> None:
+        kind = frame.get("capture_kind")
+        if not kind:
+            return
+        captured = " ".join("".join(frame["capture_parts"]).split())
+        if not captured:
+            return
+        if kind == "identity":
+            self.identities.append(captured)
+        elif kind == "heading":
+            # A single heading must name exactly one concrete issue. A
+            # shared-year multi-issue title is ambiguous, not a first/last
+            # issue match.
+            match = SINGLE_ISSUE_HEADING_RE.fullmatch(captured)
+            if not match:
+                if ISSUE_LIKE_HEADING_RE.search(captured):
+                    self.issue_heading_ambiguous = True
+                    return
+                # Only an explicit recommendation/related heading ends the
+                # catalog's issue attribution. Ordinary section headings
+                # (e.g. 工商管理) are part of the issue TOC and must not
+                # truncate later article rows.
+                if (frame["catalog_id"] is not None and not frame["hidden"]
+                        and not frame["excluded"]
+                        and _recommendation_heading(captured)):
+                    for active in self.frames[1:]:
+                        if active["catalog_id"] == frame["catalog_id"]:
+                            active["current_issue"] = None
+                            active["catalog_closed"] = True
+                return
+            issue = f"{match.group(1)}-{int(match.group(2)):02d}"
+            self.issue_headings.append({
+                "issue": issue, "catalog_id": frame["catalog_id"],
+                "hidden": frame["hidden"], "excluded": frame["excluded"],
+                "frame_id": frame["frame_id"],
+                "ancestor_ids": tuple(frame.get("ancestor_ids", ())),
+                "scope_id": parent["frame_id"] if parent else None,
+                "text": captured[:100],
+            })
+            if parent is not None:
+                closed = any(
+                    active["catalog_id"] == frame["catalog_id"]
+                    and active.get("catalog_closed")
+                    for active in self.frames[1:]
+                    if frame["catalog_id"] is not None)
+                if not closed:
+                    parent["current_issue"] = issue
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        tag = tag.lower()
         if tag in ("script", "style", "noscript", "template"):
             self.hidden_depth += 1
+            return
         if self.hidden_depth:
             return
+        fields = dict(attrs)
+        classes = set((fields.get("class") or "").lower().split())
+        elem_id = (fields.get("id") or "").lower()
+        parent = self.frames[-1] if self.frames else None
+        style = (fields.get("style") or "").replace(" ", "").lower()
+        hidden = bool(parent and parent["hidden"]) or "display:none" in style \
+            or "hidden" in fields or (fields.get("aria-hidden") or "").lower() == "true"
+        excluded = bool(parent and parent["excluded"]) \
+            or _excluded_container(tag, classes, elem_id)
+        catalog_id = parent["catalog_id"] if parent else None
+        created_catalog_id = None
+        if "catalog" in classes and not hidden and not excluded:
+            self.catalog_seq += 1
+            catalog_id = self.catalog_seq
+            created_catalog_id = catalog_id
+        current_issue = parent["current_issue"] if parent else None
+        capture_kind = None
+        if not hidden and not excluded:
+            if tag == "h1":
+                capture_kind = "identity"
+            elif tag == "dt" and any(f["tag"] == "dl" and "summary" in f["classes"]
+                                     for f in self.frames):
+                capture_kind = "identity"
+            elif tag in ("h2", "h3", "h4", "h5", "h6"):
+                capture_kind = "heading"
+        frame_id = self.frame_seq
+        self.frame_seq += 1
+        frame = {"tag": tag, "classes": classes, "id": elem_id,
+                 "hidden": hidden, "excluded": excluded, "catalog_id": catalog_id,
+                 "frame_id": frame_id, "current_issue": current_issue,
+                 "catalog_closed": False,
+                 "ancestor_ids": tuple(f["frame_id"] for f in self.frames),
+                 "capture_kind": capture_kind, "capture_parts": []}
+        if created_catalog_id is not None:
+            self.catalog_frames[created_catalog_id] = frame_id
         if tag == "a":
             fields = dict(attrs)
             href = fields.get("href")
@@ -90,15 +273,32 @@ class TocHTML(HTMLParser):
             self.href = href
             self.anchor_parts = []
             self.anchor_index = len(self.text_parts)
+            self.anchor_context = {"hidden": hidden, "excluded": excluded,
+                                   "catalog_id": catalog_id, "issue": current_issue,
+                                   "ancestors": self._ancestor_path()}
+        if tag not in VOID_TAGS:
+            self.frames.append(frame)
 
     def handle_data(self, data: str) -> None:
         if self.hidden_depth:
             return
         self.text_parts.append(data)
+        self.part_paths.append(self._ancestor_path())
+        if self.frames:
+            top = self.frames[-1]
+            self.part_meta.append((top["hidden"], top["excluded"], top["catalog_id"],
+                                   top["current_issue"], top["frame_id"]))
+            for frame in reversed(self.frames):
+                if frame["capture_kind"]:
+                    frame["capture_parts"].append(data)
+                    break
+        else:
+            self.part_meta.append((False, False, None, None, None))
         if self.href is not None:
             self.anchor_parts.append(data)
 
     def handle_endtag(self, tag: str) -> None:
+        tag = tag.lower()
         if tag in ("script", "style", "noscript", "template"):
             self.hidden_depth = max(0, self.hidden_depth - 1)
             return
@@ -106,9 +306,124 @@ class TocHTML(HTMLParser):
             return
         if tag == "a":
             if self.href:
-                self.links.append((" ".join(" ".join(self.anchor_parts).split()), self.href, self.anchor_index))
+                self.links.append((" ".join(" ".join(self.anchor_parts).split()),
+                                   self.href, self.anchor_index))
+                self.link_meta.append(self.anchor_context or {
+                    "hidden": False, "excluded": False,
+                    "catalog_id": None, "issue": None, "ancestors": ()})
             self.href = None
             self.anchor_parts = []
+            self.anchor_context = None
+        frame_index = None
+        for index in range(len(self.frames) - 1, -1, -1):
+            if self.frames[index]["tag"] == tag:
+                frame_index = index
+                break
+        if frame_index is None:
+            return
+        for _ in range(len(self.frames) - frame_index):
+            frame = self.frames.pop()
+            self._finish_frame(frame, self.frames[-1] if self.frames else None)
+
+
+def _catalog_path_allowed(path: tuple, catalog_frame_id: int,
+                          allowed_frame_ids: set[int]) -> bool:
+    """Require a link/text to belong to the verified catalog content path.
+
+    Shared heading wrappers, row/inline elements and explicit list/detail
+    wrappers are allowed. A plain semantic-free div (or similar container)
+    nested inside the catalog is not a verified article container.
+    """
+    catalog_index = None
+    for index, (frame_id, _tag, _classes) in enumerate(path):
+        if frame_id == catalog_frame_id:
+            catalog_index = index
+            break
+    if catalog_index is None:
+        return False
+    for frame_id, tag, classes in path[catalog_index + 1:]:
+        if frame_id in allowed_frame_ids:
+            continue
+        if tag in CATALOG_PATH_ALLOWED_TAGS:
+            continue
+        if classes & CATALOG_PATH_ALLOWED_CLASSES:
+            continue
+        return False
+    return True
+
+
+def management_catalog_context(parser: TocHTML):
+    """Require Management World identity and one verifiable catalog issue.
+
+    Sidebars, hidden blocks, conflicting visible catalogs/headings and bare
+    title strings do not establish identity, issue or article membership.
+    Without a verified catalog region only an issue shell is allowed; links
+    from arbitrary page containers are never attributed to the issue.
+    """
+    identities = [" ".join(value.split()) for value in parser.identities]
+    identities = [value for value in identities if value]
+    if not identities or set(identities) != {"管理世界"}:
+        return None
+    if parser.issue_heading_ambiguous:
+        return None
+    headings = [item for item in parser.issue_headings
+                if not item["hidden"] and not item["excluded"]]
+    if not headings:
+        return None
+    issues = {item["issue"] for item in headings}
+    if len(issues) != 1:
+        return None
+    issue = next(iter(issues))
+    if parser.catalog_seq:
+        # Exactly one visible, verifiable catalog region; conflicting or
+        # multiple visible catalogs are ambiguous and fail closed.
+        if parser.catalog_seq != 1:
+            return None
+        by_catalog: dict[int, list[dict]] = {}
+        for item in headings:
+            if item["catalog_id"] is not None:
+                by_catalog.setdefault(item["catalog_id"], []).append(item)
+        if len(by_catalog) != 1:
+            return None
+        catalog_id, catalog_headings = next(iter(by_catalog.items()))
+        if len({item["issue"] for item in catalog_headings}) != 1:
+            return None
+        catalog_frame_id = parser.catalog_frames.get(catalog_id)
+        if catalog_frame_id is None:
+            return None
+        heading_ancestors: set[int] = set()
+        heading_frames: set[int] = set()
+        for item in catalog_headings:
+            heading_ancestors.update(item.get("ancestor_ids", ()))
+            if item.get("frame_id") is not None:
+                heading_frames.add(item["frame_id"])
+        allowed_links = set()
+        for index, meta in enumerate(parser.link_meta):
+            if meta["hidden"] or meta["excluded"]:
+                continue
+            if meta["catalog_id"] != catalog_id or meta["issue"] != issue:
+                continue
+            if _catalog_path_allowed(meta.get("ancestors", ()),
+                                     catalog_frame_id, heading_ancestors):
+                allowed_links.add(index)
+        allowed_parts = set()
+        for index, meta in enumerate(parser.part_meta):
+            hidden, excluded, cid, part_issue, _scope = meta
+            if hidden or excluded or cid != catalog_id:
+                continue
+            path = parser.part_paths[index] if index < len(parser.part_paths) else ()
+            if not _catalog_path_allowed(path, catalog_frame_id,
+                                         heading_ancestors | heading_frames):
+                continue
+            if (part_issue != issue and
+                    not any(frame_id in heading_frames
+                            for frame_id, _tag, _classes in path)):
+                continue
+            allowed_parts.add(index)
+        return issue, allowed_links, allowed_parts
+    # No visible catalog region: verify only the issue shell, never arbitrary
+    # recommendation/plain-div links elsewhere on the page.
+    return issue, set(), set()
 
 
 def fetch_html(url: str) -> bytes:
@@ -177,7 +492,9 @@ def article_keys(article: dict) -> set[str]:
     return keys - {""}
 
 
-def catalog_issue_rows(parser: TocHTML, *, journal: str, url: str) -> tuple[str | None, list[dict]]:
+def catalog_issue_rows(parser: TocHTML, *, journal: str, url: str,
+                       allowed_part_indices: set[int] | None = None,
+                       identity_verified: bool = False) -> tuple[str | None, list[dict]]:
     """NCPSSD public issue text: title, affiliation-tagged authors, pages.
     No guessed article URLs: the actual issue-level source is retained.
     Reject navigation, abstracts, full-issue/recommendation sections and
@@ -186,8 +503,10 @@ def catalog_issue_rows(parser: TocHTML, *, journal: str, url: str) -> tuple[str 
     host = urllib.parse.urlparse(url).hostname or ""
     if not (host in ("ncpssd.cn", "ncpssd.org") or host.endswith((".ncpssd.cn", ".ncpssd.org"))):
         return None, []
-    parts = [" ".join(value.split()) for value in parser.text_parts if value.strip()]
-    if journal not in " ".join(parts):
+    parts = [" ".join(value.split()) for index, value in enumerate(parser.text_parts)
+             if value.strip() and (allowed_part_indices is None
+                                   or index in allowed_part_indices)]
+    if not identity_verified and journal not in " ".join(parts):
         return None, []
     groups: dict[str, dict[str, dict]] = {}
     # Heading may be split into adjacent text nodes in the rendered DOM.
@@ -311,29 +630,42 @@ def parse_toc(payload: bytes, *, journal: str, kind: str, url: str) -> tuple[str
     if journal == "财经研究" and kind == "publisher" and url in SUFE_TOC_HOME:
         return parse_sufe_home_toc(parser, url)
     text = "\n".join(parser.text_parts)
-    if journal not in text:
-        return None, None, []
-    issues = ISSUE_RE.findall(text)
-    cbpt_issue = "/paper_list/type_benqi" in url and ".cbpt.cnki.net" in (urllib.parse.urlparse(url).hostname or "")
-    if cbpt_issue:
-        first = next((ISSUE_HEADER.fullmatch(p.strip()) for p in parser.text_parts if ISSUE_HEADER.fullmatch(p.strip())), None)
-        if first is None:
-            first = ISSUE_ROW.search(text)
-        issues = [first.groups()] if first else []
-    elif ".cbpt.cnki.net" in (urllib.parse.urlparse(url).hostname or ""):
-        first = ISSUE_RE.search(text)
-        issues = [first.groups()] if first else []
-    if journal == "数量经济技术经济研究":
-        issues.extend(QUANT_ISSUE_RE.findall(text))
-    # Homepage content can contain prior issues; take the latest issue for
-    # the year and reject year/month regression later in scan().
-    issue = max((f"{y}-{int(m):02d}" for y, m in issues), default=None)
-    date_match = DATE_RE.search(text)
-    issue_date = date_match.group(1) if date_match else None
+    allowed_links: set[int] | None = None
+    allowed_parts: set[int] | None = None
+    cbpt_issue = False
+    if journal == "管理世界" and kind == "catalog":
+        context = management_catalog_context(parser)
+        if context is None:
+            return None, None, []
+        issue, allowed_links, allowed_parts = context
+        date_match = DATE_RE.search(text)
+        issue_date = date_match.group(1) if date_match else None
+    else:
+        if journal not in text:
+            return None, None, []
+        issues = ISSUE_RE.findall(text)
+        cbpt_issue = "/paper_list/type_benqi" in url and ".cbpt.cnki.net" in (urllib.parse.urlparse(url).hostname or "")
+        if cbpt_issue:
+            first = next((ISSUE_HEADER.fullmatch(p.strip()) for p in parser.text_parts if ISSUE_HEADER.fullmatch(p.strip())), None)
+            if first is None:
+                first = ISSUE_ROW.search(text)
+            issues = [first.groups()] if first else []
+        elif ".cbpt.cnki.net" in (urllib.parse.urlparse(url).hostname or ""):
+            first = ISSUE_RE.search(text)
+            issues = [first.groups()] if first else []
+        if journal == "数量经济技术经济研究":
+            issues.extend(QUANT_ISSUE_RE.findall(text))
+        # Homepage content can contain prior issues; take the latest issue for
+        # the year and reject year/month regression later in scan().
+        issue = max((f"{y}-{int(m):02d}" for y, m in issues), default=None)
+        date_match = DATE_RE.search(text)
+        issue_date = date_match.group(1) if date_match else None
     articles: list[dict] = []
     links: list[tuple[str, str, int]] = []
     seen_urls: set[str] = set()
-    for title, href, part_index in parser.links:
+    for link_index, (title, href, part_index) in enumerate(parser.links):
+        if allowed_links is not None and link_index not in allowed_links:
+            continue
         absolute = urllib.parse.urljoin(url, html.unescape(href))
         if kind == "catalog" and urllib.parse.urlsplit(absolute).path.lower() == "/literature/articleinfo":
             # A browser URL may contain a literal Chinese query value. Encode
@@ -348,8 +680,9 @@ def parse_toc(payload: bytes, *, journal: str, kind: str, url: str) -> tuple[str
         title = " ".join(title.split())
         if not 8 <= len(title) <= 150 or not re.search(r"[\u3400-\u9fff]", title):
             continue
-        if any(junk in title for junk in BAD_TITLES) or absolute in seen_urls:
+        if any(junk in title for junk in BAD_TITLES):
             continue
+        dedupe_key = absolute
         # Anchor may contain <sup> or other markup; use DOM text-part offsets,
         # not an exact title string search (which drops such legitimate titles).
         if kind == "catalog" and urllib.parse.urlsplit(absolute).path.lower() == "/literature/articleinfo":
@@ -359,7 +692,12 @@ def parse_toc(payload: bytes, *, journal: str, kind: str, url: str) -> tuple[str
             identifier = (params.get("id") or [""])[0]
             if not prefix or not re.fullmatch(re.escape(prefix) + r"20\d{8}", identifier):
                 continue
-        seen_urls.add(absolute)
+            # The same public article ID may appear twice with different query
+            # strings (mobile page also renders a hidden priority block).
+            dedupe_key = "id:" + identifier
+        if dedupe_key in seen_urls:
+            continue
+        seen_urls.add(dedupe_key)
         links.append((title, absolute, part_index))
     links.sort(key=lambda x: x[2])
     for index, (title, absolute, position) in enumerate(links):
@@ -373,6 +711,10 @@ def parse_toc(payload: bytes, *, journal: str, kind: str, url: str) -> tuple[str
                 published = datetime(y, m, d).date().isoformat()
             except ValueError:
                 pass
+        if journal == "管理世界" and kind == "catalog":
+            # This directory path has no per-row online-date evidence. A date
+            # inside a following recommendation block must not be inherited.
+            published = None
         doi_match = DOI_RE.search(section) if kind == "publisher" else None
         row_issue = None
         host = urllib.parse.urlparse(url).hostname or ""
@@ -434,7 +776,12 @@ def parse_toc(payload: bytes, *, journal: str, kind: str, url: str) -> tuple[str
                          "issue": row_issue, "url_scope": "article_detail",
                          "doi": doi_match.group(0).rstrip(".,;") if doi_match else None})
     if kind == "catalog":
-        catalog_issue, rows = catalog_issue_rows(parser, journal=journal, url=url)
+        if journal == "管理世界":
+            catalog_issue, rows = catalog_issue_rows(
+                parser, journal=journal, url=url,
+                allowed_part_indices=allowed_parts, identity_verified=True)
+        else:
+            catalog_issue, rows = catalog_issue_rows(parser, journal=journal, url=url)
         if rows and (issue is None or catalog_issue >= issue):
             # Keep authoritative title/author/page rows; upgrade to a direct
             # link only when that exact title and article-encoded issue agree.
@@ -711,6 +1058,35 @@ CQVIP_IDENTITY = {
     "金融研究": ("97926X", "1002-7246"),
 }
 
+# Public NCPSSD mobile issue selector (its own onclick_num handler):
+# details?gch=...&years=YYYY&num=M&num2=M&langType=1. Only this fixed trusted
+# host/journal is constructed from the verified ledger issue, never from an
+# article ID. Useful when the default "current issue" view regresses.
+NCPSSD_MOBILE_ISSUE = {
+    "management_world": ("https://m.ncpssd.cn/journal/details", "95499X"),
+}
+
+
+def ncpssd_issue_url(slug: str, issue: str | None) -> str | None:
+    config = NCPSSD_MOBILE_ISSUE.get(slug)
+    match = re.fullmatch(r"(20\d{2})-(0[1-9]|1[0-2])", issue or "")
+    if not config or not match:
+        return None
+    base, gch = config
+    query = urllib.parse.urlencode({
+        "gch": gch,
+        "years": match.group(1),
+        "num": str(int(match.group(2))),
+        "num2": str(int(match.group(2))),
+        "langType": "1",
+    })
+    return base + "?" + query
+
+
+def coverage_rank(rows, selected_issue):
+    bound = [row for row in rows if row.get("issue") == selected_issue]
+    return (bool(rows) and len(bound) == len(rows), len(bound), len(rows))
+
 
 def parse_cqvip_issue(payload: bytes, *, journal: str, url: str):
     """Return only a *verified index issue*; never invent article identities.
@@ -785,9 +1161,6 @@ def resolve_priority_sources(slug: str, journal: str, kind: str, url: str,
                              "issue": issue, "row_count": len(papers)})
             candidate = (source_kind_output, source_url, issue, date, papers, indexed_count)
             # Prefer issue-bound rows over a larger mixed list for the same issue.
-            def coverage_rank(rows, selected_issue):
-                bound = [row for row in rows if row.get("issue") == selected_issue]
-                return (bool(rows) and len(bound) == len(rows), len(bound), len(rows))
             if (best is None or issue > best[2]
                     or (issue == best[2] and coverage_rank(papers, issue) > coverage_rank(best[4], issue))):
                 best = candidate
@@ -798,6 +1171,32 @@ def resolve_priority_sources(slug: str, journal: str, kind: str, url: str,
                 break
         except (OSError, ValueError, UnicodeError) as error:
             attempts.append({"url": source_url, "status": "failed",
+                             "error": f"{type(error).__name__}: {str(error)[:140]}"})
+    # When the default current-issue view has regressed to an older issue or
+    # only an issue-only shell is available, probe the last known issue on the
+    # public catalog's own issue-selector URL. Require exact journal/issue
+    # identity; never guess article IDs or accept another issue.
+    probe_url = ncpssd_issue_url(slug, previous_issue)
+    if probe_url and (best is None or best[2] < previous_issue or (
+            best[2] == previous_issue and not any(
+                row.get("issue") == previous_issue for row in best[4]))):
+        try:
+            payload = get(probe_url)
+            probe_issue, probe_date, probe_papers = parse_toc(
+                payload, journal=journal, kind="catalog", url=probe_url)
+            if not probe_issue:
+                raise ValueError("journal_or_issue_not_recognized")
+            if probe_issue != previous_issue:
+                raise ValueError("issue_mismatch: " + probe_issue)
+            attempts.append({"url": probe_url,
+                             "status": "verified_issue_only" if not probe_papers else "parsed_rows",
+                             "issue": probe_issue, "row_count": len(probe_papers)})
+            candidate = ("catalog", probe_url, probe_issue, probe_date, probe_papers, None)
+            if (best is None or probe_issue > best[2]
+                    or (probe_issue == best[2] and coverage_rank(probe_papers, probe_issue) > coverage_rank(best[4], probe_issue))):
+                best = candidate
+        except (OSError, ValueError, UnicodeError) as error:
+            attempts.append({"url": probe_url, "status": "failed",
                              "error": f"{type(error).__name__}: {str(error)[:140]}"})
     if best is None:
         if stale is None:

@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-21T19:48:42.400795+00:00
+# Academic Research Radar — 2026-12-22T03:19:29.485958+00:00
 
-**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 12
+**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 3
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 478 records
-- arxiv: ok; 4/4 queries; 21 records
+- crossref: ok; 16/16 queries; 477 records
+- arxiv: ok; 4/4 queries; 10 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 77 metadata rows
   - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale
 - NCPSSD topic index: ok; 8/8 queries; 20 records
@@ -28,4 +28,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.
+- [Does Geopolitical Risk Predict Metal Returns? Limited Predictability and the Exception of Manganese](https://doi.org/10.31235/osf.io/6gn4j) — P1, prefilter 45, crossref_registration 2026-12-22, new

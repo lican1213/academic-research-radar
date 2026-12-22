@@ -1,23 +1,51 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-21T19:50:27.884171+00:00",
-  "window_start": "2026-12-19T19:50:27.884171+00:00",
-  "run_id": "50884452439",
-  "head_sha": "399c893786053b5dcca98a158bd34d7387daa0a8",
+  "built_at": "2026-12-22T03:22:34.157009+00:00",
+  "window_start": "2026-12-20T03:22:34.157009+00:00",
+  "run_id": "50961974290",
+  "head_sha": "f54cecdb1f1d006d217c32c668828f2f608276b5",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-21T19:48:42Z",
-  "latest_blob_sha": "f7dc7f6d2c02dee498586301fc64abca2655202b",
+  "scan_started_at": "2026-12-22T03:19:28Z",
+  "latest_blob_sha": "a774efa76a66167b20daeb27a65af9e26108e140",
   "current": {
-    "generated_at": "2026-12-21T19:48:42.400795+00:00",
+    "generated_at": "2026-12-22T03:19:29.485958+00:00",
     "status": "degraded",
-    "since": "2026-12-18",
+    "since": "2026-12-19",
     "scanned_candidates": 368,
-    "prefilter_pass_count": 12,
+    "prefilter_pass_count": 3,
     "data_commit": null,
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "doi:10.31235/osf.io/6gn4j",
+        "title": "Does Geopolitical Risk Predict Metal Returns? Limited Predictability and the Exception of Manganese",
+        "authors": [
+          "Mahelet G Fikru",
+          "Mariem Brahim"
+        ],
+        "url": "https://doi.org/10.31235/osf.io/6gn4j",
+        "doi": "10.31235/osf.io/6gn4j",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "",
+        "type": "posted-content",
+        "published_at": "2026-12-22",
+        "metadata_created_at": "2026-12-22",
+        "event_at": "2026-12-22",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 45,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.31235/osf.io/6gn4j_v1"
+        ]
+      }
+    ],
     "chinese_new_candidates": [],
     "chinese_historical_backfill_leads": []
   },
@@ -26,14 +54,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 478,
+      "records": 477,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 21,
+      "records": 10,
       "errors": []
     },
     "chinese_journals": {
@@ -461,46 +489,6 @@
   ],
   "prefilter_diagnostics": [
     {
-      "title": "Concluding remarks on The International Patent Practice Narrative",
-      "project": "P0",
-      "score": 54,
-      "source": "crossref",
-      "event_at": "2026-12-18",
-      "url": "https://doi.org/10.4337/9781035336685.00016"
-    },
-    {
-      "title": "Introduction to The International Patent Practice Narrative",
-      "project": "P0",
-      "score": 54,
-      "source": "crossref",
-      "event_at": "2026-12-18",
-      "url": "https://doi.org/10.4337/9781035336685.00004"
-    },
-    {
-      "title": "The International Patent Practice Narrative",
-      "project": "P0",
-      "score": 54,
-      "source": "crossref",
-      "event_at": "2026-12-18",
-      "url": "https://doi.org/10.4337/9781035336685"
-    },
-    {
-      "title": "The legitimizing of professionalized “agency” in international patent practice part 1: patent law's writer",
-      "project": "P0",
-      "score": 54,
-      "source": "crossref",
-      "event_at": "2026-12-18",
-      "url": "https://doi.org/10.4337/9781035336685.00010"
-    },
-    {
-      "title": "The legitimizing of professionalized “agency” in international patent practice part 2: patent law's reader",
-      "project": "P0",
-      "score": 54,
-      "source": "crossref",
-      "event_at": "2026-12-18",
-      "url": "https://doi.org/10.4337/9781035336685.00011"
-    },
-    {
       "title": "AI赋能新能源汽车供应链韧性提升的路径研究",
       "project": "P1",
       "score": 50,
@@ -509,17 +497,36 @@
       "url": "https://doi.org/10.83914/doi-1561.26.22.017"
     },
     {
-      "title": "Digital Logistics Platforms as Enablers of Supply Chain Resilience",
+      "title": "Does Geopolitical Risk Predict Metal Returns? Limited Predictability and the Exception of Manganese",
       "project": "P1",
-      "score": 50,
+      "score": 45,
       "source": "crossref",
-      "event_at": "2026-12-18",
-      "url": "https://doi.org/10.4018/979-8-2600-2183-5.ch004"
+      "event_at": "2026-12-22",
+      "url": "https://doi.org/10.31235/osf.io/6gn4j"
+    },
+    {
+      "title": "Political and Institutional Determinants of Foreign Direct Investment: A Qualitative Study from the Kurdistan Region of Iraq",
+      "project": "P1",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-20",
+      "url": "https://doi.org/10.63841/iue3492"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-21T19:48:42.400795+00:00",
+      "status": "degraded",
+      "since": "2026-12-18",
+      "scanned_candidates": 368,
+      "prefilter_pass_count": 12,
+      "data_commit": "f54cecdb1f1d006d217c32c668828f2f608276b5",
+      "new_candidates": [],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-21T01:14:44.023456+00:00",
       "status": "degraded",
@@ -563,73 +570,6 @@
       "prefilter_pass_count": 17,
       "data_commit": "822450419bbdf7d6686756052f8ade5e7af9e8de",
       "new_candidates": [],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-20T00:55:01.418156+00:00",
-      "status": "degraded",
-      "since": "2026-12-17",
-      "scanned_candidates": 352,
-      "prefilter_pass_count": 17,
-      "data_commit": "79a9fecd58105b6c3b5e3d28e83f9bc2e30bc120",
-      "new_candidates": [
-        {
-          "id": "doi:10.1177/87569728261517231",
-          "title": "From Disruption to Reconfiguration: An Abductive Case Study of Project-Based Supply Chain Resilience Under Geopolitical Sanctions",
-          "authors": [
-            "Yingfan Xiang",
-            "Bing Fan",
-            "Yuening Zhou",
-            "Yi Wu"
-          ],
-          "url": "https://doi.org/10.1177/87569728261517231",
-          "doi": "10.1177/87569728261517231",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Project Management Journal",
-          "type": "journal-article",
-          "published_at": "2026-12-18",
-          "metadata_created_at": "2026-12-18",
-          "event_at": "2026-12-18",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.1177/87569728261517231"
-          ]
-        },
-        {
-          "id": "doi:10.18535/ijsrm/v14i12.em07",
-          "title": "Modeling Supply Chain Resilience Enablers in a Developing Economy: Evidence from Rwanda’s Manufacturing Sector Using ISM-MICMAC",
-          "authors": [
-            "Alexis NSHIMIYIMANA"
-          ],
-          "url": "https://doi.org/10.18535/ijsrm/v14i12.em07",
-          "doi": "10.18535/ijsrm/v14i12.em07",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "International Journal of Scientific Research and Management (IJSRM)",
-          "type": "journal-article",
-          "published_at": "2026-01-01",
-          "metadata_created_at": "2026-12-17",
-          "event_at": "2026-12-17",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.18535/ijsrm/v14i12.em07"
-          ]
-        }
-      ],
       "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }

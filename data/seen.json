@@ -3523,7 +3523,7 @@
     "title_norm": "ai赋能新能源汽车供应链韧性提升的路径研究",
     "version": "",
     "doi": "10.83914/doi-1561.26.22.017",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "emitted": true,
     "author_keys": [
       "杨丽华",
@@ -3536,7 +3536,7 @@
     "title_norm": "ai赋能新能源汽车供应链韧性提升的路径研究",
     "version": "",
     "doi": "10.83914/doi-1561.26.22.017",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "emitted": true,
     "author_keys": [
       "杨丽华",
@@ -3599,7 +3599,7 @@
     "title_norm": "politicalandinstitutionaldeterminantsofforeigndirectinvestmentaqualitativestudyfromthekurdistanregionofiraq",
     "version": "",
     "doi": "10.63841/iue3492",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "emitted": true,
     "author_keys": [
       "hemenkamal"
@@ -3610,10 +3610,46 @@
     "title_norm": "politicalandinstitutionaldeterminantsofforeigndirectinvestmentaqualitativestudyfromthekurdistanregionofiraq",
     "version": "",
     "doi": "10.63841/iue3492",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "emitted": true,
     "author_keys": [
       "hemenkamal"
+    ]
+  },
+  "doi:10.31235/osf.io/6gn4j": {
+    "fingerprint": "2589e90150864773973c",
+    "title_norm": "doesgeopoliticalriskpredictmetalreturnslimitedpredictabilityandtheexceptionofmanganese",
+    "version": "",
+    "doi": "10.31235/osf.io/6gn4j",
+    "last_seen": "2026-12-22",
+    "emitted": true,
+    "author_keys": [
+      "maheletgfikru",
+      "mariembrahim"
+    ]
+  },
+  "title:doesgeopoliticalriskpredictmetalreturnslimitedpredictabilityandtheexceptionofmanganese": {
+    "fingerprint": "2589e90150864773973c",
+    "title_norm": "doesgeopoliticalriskpredictmetalreturnslimitedpredictabilityandtheexceptionofmanganese",
+    "version": "",
+    "doi": "10.31235/osf.io/6gn4j",
+    "last_seen": "2026-12-22",
+    "emitted": true,
+    "author_keys": [
+      "maheletgfikru",
+      "mariembrahim"
+    ]
+  },
+  "doi:10.31235/osf.io/6gn4j_v1": {
+    "fingerprint": "2589e90150864773973c",
+    "title_norm": "doesgeopoliticalriskpredictmetalreturnslimitedpredictabilityandtheexceptionofmanganese",
+    "version": "",
+    "doi": "10.31235/osf.io/6gn4j",
+    "last_seen": "2026-12-22",
+    "emitted": true,
+    "author_keys": [
+      "maheletgfikru",
+      "mariembrahim"
     ]
   }
 }

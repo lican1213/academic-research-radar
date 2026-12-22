@@ -1,49 +1,129 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-22T03:22:34.157009+00:00",
-  "window_start": "2026-12-20T03:22:34.157009+00:00",
-  "run_id": "50961974290",
-  "head_sha": "f54cecdb1f1d006d217c32c668828f2f608276b5",
+  "built_at": "2026-12-22T17:35:17.116330+00:00",
+  "window_start": "2026-12-20T17:35:17.116330+00:00",
+  "run_id": "51124098630",
+  "head_sha": "f1a85975856c0b9d69f06974c02fb9289b34b180",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-22T03:19:28Z",
-  "latest_blob_sha": "a774efa76a66167b20daeb27a65af9e26108e140",
+  "scan_started_at": "2026-12-22T17:32:35Z",
+  "latest_blob_sha": "8d61303439a399f99f3b71bf1dd0ee14afa9bda5",
   "current": {
-    "generated_at": "2026-12-22T03:19:29.485958+00:00",
+    "generated_at": "2026-12-22T17:32:35.765979+00:00",
     "status": "degraded",
     "since": "2026-12-19",
-    "scanned_candidates": 368,
-    "prefilter_pass_count": 3,
+    "scanned_candidates": 391,
+    "prefilter_pass_count": 7,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.31235/osf.io/6gn4j",
-        "title": "Does Geopolitical Risk Predict Metal Returns? Limited Predictability and the Exception of Manganese",
+        "id": "doi:10.24833/2949-639x-2026-2-16-96-117",
+        "title": "Geopolitical Chokepoints and Supply Chain Resilience: A Dynamic Capabilities Perspective on Firm-Level Responses to Strait of Hormuz-Type Disruptions",
         "authors": [
-          "Mahelet G Fikru",
-          "Mariem Brahim"
+          "R. Rena",
+          "N. R. Aderla"
         ],
-        "url": "https://doi.org/10.31235/osf.io/6gn4j",
-        "doi": "10.31235/osf.io/6gn4j",
+        "url": "https://doi.org/10.24833/2949-639x-2026-2-16-96-117",
+        "doi": "10.24833/2949-639x-2026-2-16-96-117",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "",
-        "type": "posted-content",
-        "published_at": "2026-12-22",
+        "venue": "International Business",
+        "type": "journal-article",
+        "published_at": "2026-12-19",
+        "metadata_created_at": "2026-12-22",
+        "event_at": "2026-12-22",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 53,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.24833/2949-639x-2026-2-16-96-117"
+        ]
+      },
+      {
+        "id": "doi:10.30525/2661-5150/2026-3-6",
+        "title": "EFFECTIVE SOLUTIONS FOR SUPPLY CHAIN RESILIENCE UNDER CRITICAL DESTABILIZING FACTORS",
+        "authors": [
+          "Taisiia Nakonechna",
+          "Nataliia Mashchak"
+        ],
+        "url": "https://doi.org/10.30525/2661-5150/2026-3-6",
+        "doi": "10.30525/2661-5150/2026-3-6",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Three Seas Economic Journal",
+        "type": "journal-article",
+        "published_at": "2026-12-11",
+        "metadata_created_at": "2026-12-22",
+        "event_at": "2026-12-22",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.30525/2661-5150/2026-3-6"
+        ]
+      },
+      {
+        "id": "doi:10.83842/rdf38146",
+        "title": "Supply chain resilience in decentralized systems in Bahrain: a postdoctoral field investigation",
+        "authors": [
+          "Marta Weber1",
+          "Bruno Taylor2"
+        ],
+        "url": "https://doi.org/10.83842/rdf38146",
+        "doi": "10.83842/rdf38146",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Peer-Reviewed Academic Research Journals",
+        "type": "journal-article",
+        "published_at": "2006-08-01",
+        "metadata_created_at": "2026-12-22",
+        "event_at": "2026-12-22",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.83842/rdf38146"
+        ]
+      },
+      {
+        "id": "doi:10.65150/ep-gjetr/v2e12/2026-03",
+        "title": "Geopolitical Risk and Maritime Oil Supply Disruptions: A Contingency Procurement Framework for U.S. Energy Firms",
+        "authors": [
+          "Damilola Grace Babayemi",
+          "Eromosele Asibor",
+          "Shalom Alugwe",
+          "Chineme Okonkwo"
+        ],
+        "url": "https://doi.org/10.65150/ep-gjetr/v2e12/2026-03",
+        "doi": "10.65150/ep-gjetr/v2e12/2026-03",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Global Journal of Engineering and Technology Research",
+        "type": "journal-article",
+        "published_at": "2026-12-21",
         "metadata_created_at": "2026-12-22",
         "event_at": "2026-12-22",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
         "prefilter_score": 45,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.31235/osf.io/6gn4j_v1"
-        ]
+        "change": "new"
       }
     ],
     "chinese_new_candidates": [],
@@ -61,7 +141,7 @@
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 10,
+      "records": 30,
       "errors": []
     },
     "chinese_journals": {
@@ -489,6 +569,14 @@
   ],
   "prefilter_diagnostics": [
     {
+      "title": "Geopolitical Chokepoints and Supply Chain Resilience: A Dynamic Capabilities Perspective on Firm-Level Responses to Strait of Hormuz-Type Disruptions",
+      "project": "P1",
+      "score": 53,
+      "source": "crossref",
+      "event_at": "2026-12-22",
+      "url": "https://doi.org/10.24833/2949-639x-2026-2-16-96-117"
+    },
+    {
       "title": "AI赋能新能源汽车供应链韧性提升的路径研究",
       "project": "P1",
       "score": 50,
@@ -497,12 +585,36 @@
       "url": "https://doi.org/10.83914/doi-1561.26.22.017"
     },
     {
+      "title": "EFFECTIVE SOLUTIONS FOR SUPPLY CHAIN RESILIENCE UNDER CRITICAL DESTABILIZING FACTORS",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-22",
+      "url": "https://doi.org/10.30525/2661-5150/2026-3-6"
+    },
+    {
+      "title": "Supply chain resilience in decentralized systems in Bahrain: a postdoctoral field investigation",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-22",
+      "url": "https://doi.org/10.83842/rdf38146"
+    },
+    {
       "title": "Does Geopolitical Risk Predict Metal Returns? Limited Predictability and the Exception of Manganese",
       "project": "P1",
       "score": 45,
       "source": "crossref",
       "event_at": "2026-12-22",
       "url": "https://doi.org/10.31235/osf.io/6gn4j"
+    },
+    {
+      "title": "Geopolitical Risk and Maritime Oil Supply Disruptions: A Contingency Procurement Framework for U.S. Energy Firms",
+      "project": "P1",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-22",
+      "url": "https://doi.org/10.65150/ep-gjetr/v2e12/2026-03"
     },
     {
       "title": "Political and Institutional Determinants of Foreign Direct Investment: A Qualitative Study from the Kurdistan Region of Iraq",
@@ -516,6 +628,45 @@
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-22T03:19:29.485958+00:00",
+      "status": "degraded",
+      "since": "2026-12-19",
+      "scanned_candidates": 368,
+      "prefilter_pass_count": 3,
+      "data_commit": "f1a85975856c0b9d69f06974c02fb9289b34b180",
+      "new_candidates": [
+        {
+          "id": "doi:10.31235/osf.io/6gn4j",
+          "title": "Does Geopolitical Risk Predict Metal Returns? Limited Predictability and the Exception of Manganese",
+          "authors": [
+            "Mahelet G Fikru",
+            "Mariem Brahim"
+          ],
+          "url": "https://doi.org/10.31235/osf.io/6gn4j",
+          "doi": "10.31235/osf.io/6gn4j",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "",
+          "type": "posted-content",
+          "published_at": "2026-12-22",
+          "metadata_created_at": "2026-12-22",
+          "event_at": "2026-12-22",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 45,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.31235/osf.io/6gn4j_v1"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-21T19:48:42.400795+00:00",
       "status": "degraded",
@@ -559,17 +710,6 @@
           "change": "new"
         }
       ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-20T15:40:55.625227+00:00",
-      "status": "degraded",
-      "since": "2026-12-17",
-      "scanned_candidates": 355,
-      "prefilter_pass_count": 17,
-      "data_commit": "822450419bbdf7d6686756052f8ade5e7af9e8de",
-      "new_candidates": [],
       "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }

@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-22T03:19:29.485958+00:00
+# Academic Research Radar — 2026-12-22T17:32:35.765979+00:00
 
-**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 3
+**Status:** degraded; **New or changed candidates:** 4; **Metadata prefilter passes:** 7
 
 This is metadata triage, not a verified reading or recommendation.
 
 - crossref: ok; 16/16 queries; 477 records
-- arxiv: ok; 4/4 queries; 10 records
+- arxiv: ok; 4/4 queries; 30 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 77 metadata rows
   - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale
 - NCPSSD topic index: ok; 8/8 queries; 20 records
@@ -28,4 +28,7 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Does Geopolitical Risk Predict Metal Returns? Limited Predictability and the Exception of Manganese](https://doi.org/10.31235/osf.io/6gn4j) — P1, prefilter 45, crossref_registration 2026-12-22, new
+- [Geopolitical Chokepoints and Supply Chain Resilience: A Dynamic Capabilities Perspective on Firm-Level Responses to Strait of Hormuz-Type Disruptions](https://doi.org/10.24833/2949-639x-2026-2-16-96-117) — P1, prefilter 53, crossref_registration 2026-12-22, new
+- [EFFECTIVE SOLUTIONS FOR SUPPLY CHAIN RESILIENCE UNDER CRITICAL DESTABILIZING FACTORS](https://doi.org/10.30525/2661-5150/2026-3-6) — P1, prefilter 50, crossref_registration 2026-12-22, new
+- [Supply chain resilience in decentralized systems in Bahrain: a postdoctoral field investigation](https://doi.org/10.83842/rdf38146) — P1, prefilter 50, crossref_registration 2026-12-22, new
+- [Geopolitical Risk and Maritime Oil Supply Disruptions: A Contingency Procurement Framework for U.S. Energy Firms](https://doi.org/10.65150/ep-gjetr/v2e12/2026-03) — P1, prefilter 45, crossref_registration 2026-12-22, new

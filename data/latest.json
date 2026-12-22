@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:19:29.485958+00:00",
+  "generated_at": "2026-12-22T17:32:35.765979+00:00",
   "status": "degraded",
   "since": "2026-12-19",
   "source_status": {
@@ -14,7 +14,7 @@
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 10,
+      "records": 30,
       "errors": []
     },
     "chinese_journals": {
@@ -45,7 +45,7 @@
           "journal": "经济研究",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-          "checked_at": "2026-12-22T03:19:29.485958+00:00",
+          "checked_at": "2026-12-22T17:32:35.765979+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -242,7 +242,7 @@
           "journal": "中国工业经济",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-          "checked_at": "2026-12-22T03:19:29.485958+00:00",
+          "checked_at": "2026-12-22T17:32:35.765979+00:00",
           "status": "ok",
           "issue": "2026-09",
           "issue_date": null,
@@ -411,7 +411,7 @@
           "journal": "管理世界",
           "source_kind": "catalog",
           "url": "https://www.cqvip.com/journal/95499X/95499X",
-          "checked_at": "2026-12-22T03:19:29.485958+00:00",
+          "checked_at": "2026-12-22T17:32:35.765979+00:00",
           "status": "catalog_only",
           "issue": "2026-11",
           "issue_date": null,
@@ -476,7 +476,7 @@
           "journal": "世界经济",
           "source_kind": "publisher",
           "url": "https://sjjj.magtech.com.cn/CN/home",
-          "checked_at": "2026-12-22T03:19:29.485958+00:00",
+          "checked_at": "2026-12-22T17:32:35.765979+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": "2026-12-10",
@@ -603,7 +603,7 @@
           "journal": "数量经济技术经济研究",
           "source_kind": "publisher",
           "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-          "checked_at": "2026-12-22T03:19:29.485958+00:00",
+          "checked_at": "2026-12-22T17:32:35.765979+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -754,7 +754,7 @@
           "journal": "财经研究",
           "source_kind": "publisher",
           "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-          "checked_at": "2026-12-22T03:19:29.485958+00:00",
+          "checked_at": "2026-12-22T17:32:35.765979+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -934,7 +934,7 @@
           "journal": "金融研究",
           "source_kind": "publisher",
           "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-          "checked_at": "2026-12-22T03:19:29.485958+00:00",
+          "checked_at": "2026-12-22T17:32:35.765979+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": "2026-11-25",
@@ -1107,7 +1107,7 @@
           "journal": "国际贸易问题",
           "source_kind": "publisher",
           "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-22T03:19:29.485958+00:00",
+          "checked_at": "2026-12-22T17:32:35.765979+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1259,7 +1259,7 @@
           "journal": "世界经济研究",
           "source_kind": "publisher",
           "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-22T03:19:29.485958+00:00",
+          "checked_at": "2026-12-22T17:32:35.765979+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1405,9 +1405,17 @@
       }
     }
   },
-  "scanned_candidates": 368,
-  "prefilter_pass_count": 3,
+  "scanned_candidates": 391,
+  "prefilter_pass_count": 7,
   "prefilter_diagnostics": [
+    {
+      "title": "Geopolitical Chokepoints and Supply Chain Resilience: A Dynamic Capabilities Perspective on Firm-Level Responses to Strait of Hormuz-Type Disruptions",
+      "project": "P1",
+      "score": 53,
+      "source": "crossref",
+      "event_at": "2026-12-22",
+      "url": "https://doi.org/10.24833/2949-639x-2026-2-16-96-117"
+    },
     {
       "title": "AI赋能新能源汽车供应链韧性提升的路径研究",
       "project": "P1",
@@ -1417,12 +1425,36 @@
       "url": "https://doi.org/10.83914/doi-1561.26.22.017"
     },
     {
+      "title": "EFFECTIVE SOLUTIONS FOR SUPPLY CHAIN RESILIENCE UNDER CRITICAL DESTABILIZING FACTORS",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-22",
+      "url": "https://doi.org/10.30525/2661-5150/2026-3-6"
+    },
+    {
+      "title": "Supply chain resilience in decentralized systems in Bahrain: a postdoctoral field investigation",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-22",
+      "url": "https://doi.org/10.83842/rdf38146"
+    },
+    {
       "title": "Does Geopolitical Risk Predict Metal Returns? Limited Predictability and the Exception of Manganese",
       "project": "P1",
       "score": 45,
       "source": "crossref",
       "event_at": "2026-12-22",
       "url": "https://doi.org/10.31235/osf.io/6gn4j"
+    },
+    {
+      "title": "Geopolitical Risk and Maritime Oil Supply Disruptions: A Contingency Procurement Framework for U.S. Energy Firms",
+      "project": "P1",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-22",
+      "url": "https://doi.org/10.65150/ep-gjetr/v2e12/2026-03"
     },
     {
       "title": "Political and Institutional Determinants of Foreign Direct Investment: A Qualitative Study from the Kurdistan Region of Iraq",
@@ -1435,21 +1467,107 @@
   ],
   "new_candidates": [
     {
-      "id": "doi:10.31235/osf.io/6gn4j",
-      "title": "Does Geopolitical Risk Predict Metal Returns? Limited Predictability and the Exception of Manganese",
+      "id": "doi:10.24833/2949-639x-2026-2-16-96-117",
+      "title": "Geopolitical Chokepoints and Supply Chain Resilience: A Dynamic Capabilities Perspective on Firm-Level Responses to Strait of Hormuz-Type Disruptions",
       "authors": [
-        "Mahelet G Fikru",
-        "Mariem Brahim"
+        "R. Rena",
+        "N. R. Aderla"
       ],
-      "url": "https://doi.org/10.31235/osf.io/6gn4j",
-      "doi": "10.31235/osf.io/6gn4j",
+      "url": "https://doi.org/10.24833/2949-639x-2026-2-16-96-117",
+      "doi": "10.24833/2949-639x-2026-2-16-96-117",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "",
-      "type": "posted-content",
-      "published_at": "2026-12-22",
+      "venue": "International Business",
+      "type": "journal-article",
+      "published_at": "2026-12-19",
+      "metadata_created_at": "2026-12-22",
+      "event_at": "2026-12-22",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 53,
+      "alternate_ids": [
+        "doi:10.24833/2949-639x-2026-2-16-96-117"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.30525/2661-5150/2026-3-6",
+      "title": "EFFECTIVE SOLUTIONS FOR SUPPLY CHAIN RESILIENCE UNDER CRITICAL DESTABILIZING FACTORS",
+      "authors": [
+        "Taisiia Nakonechna",
+        "Nataliia Mashchak"
+      ],
+      "url": "https://doi.org/10.30525/2661-5150/2026-3-6",
+      "doi": "10.30525/2661-5150/2026-3-6",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Three Seas Economic Journal",
+      "type": "journal-article",
+      "published_at": "2026-12-11",
+      "metadata_created_at": "2026-12-22",
+      "event_at": "2026-12-22",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.30525/2661-5150/2026-3-6"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.83842/rdf38146",
+      "title": "Supply chain resilience in decentralized systems in Bahrain: a postdoctoral field investigation",
+      "authors": [
+        "Marta Weber1",
+        "Bruno Taylor2"
+      ],
+      "url": "https://doi.org/10.83842/rdf38146",
+      "doi": "10.83842/rdf38146",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Peer-Reviewed Academic Research Journals",
+      "type": "journal-article",
+      "published_at": "2006-08-01",
+      "metadata_created_at": "2026-12-22",
+      "event_at": "2026-12-22",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.83842/rdf38146"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.65150/ep-gjetr/v2e12/2026-03",
+      "title": "Geopolitical Risk and Maritime Oil Supply Disruptions: A Contingency Procurement Framework for U.S. Energy Firms",
+      "authors": [
+        "Damilola Grace Babayemi",
+        "Eromosele Asibor",
+        "Shalom Alugwe",
+        "Chineme Okonkwo"
+      ],
+      "url": "https://doi.org/10.65150/ep-gjetr/v2e12/2026-03",
+      "doi": "10.65150/ep-gjetr/v2e12/2026-03",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Global Journal of Engineering and Technology Research",
+      "type": "journal-article",
+      "published_at": "2026-12-21",
       "metadata_created_at": "2026-12-22",
       "event_at": "2026-12-22",
       "event_type": "crossref_registration",
@@ -1457,9 +1575,6 @@
       "project": "P1",
       "eligible": true,
       "prefilter_score": 45,
-      "alternate_ids": [
-        "doi:10.31235/osf.io/6gn4j_v1"
-      ],
       "change": "new"
     }
   ],
@@ -1469,7 +1584,7 @@
       "journal": "经济研究",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-      "checked_at": "2026-12-22T03:19:29.485958+00:00",
+      "checked_at": "2026-12-22T17:32:35.765979+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -1666,7 +1781,7 @@
       "journal": "中国工业经济",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-      "checked_at": "2026-12-22T03:19:29.485958+00:00",
+      "checked_at": "2026-12-22T17:32:35.765979+00:00",
       "status": "ok",
       "issue": "2026-09",
       "issue_date": null,
@@ -1835,7 +1950,7 @@
       "journal": "管理世界",
       "source_kind": "catalog",
       "url": "https://www.cqvip.com/journal/95499X/95499X",
-      "checked_at": "2026-12-22T03:19:29.485958+00:00",
+      "checked_at": "2026-12-22T17:32:35.765979+00:00",
       "status": "catalog_only",
       "issue": "2026-11",
       "issue_date": null,
@@ -1900,7 +2015,7 @@
       "journal": "世界经济",
       "source_kind": "publisher",
       "url": "https://sjjj.magtech.com.cn/CN/home",
-      "checked_at": "2026-12-22T03:19:29.485958+00:00",
+      "checked_at": "2026-12-22T17:32:35.765979+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": "2026-12-10",
@@ -2027,7 +2142,7 @@
       "journal": "数量经济技术经济研究",
       "source_kind": "publisher",
       "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-      "checked_at": "2026-12-22T03:19:29.485958+00:00",
+      "checked_at": "2026-12-22T17:32:35.765979+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2178,7 +2293,7 @@
       "journal": "财经研究",
       "source_kind": "publisher",
       "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-      "checked_at": "2026-12-22T03:19:29.485958+00:00",
+      "checked_at": "2026-12-22T17:32:35.765979+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -2358,7 +2473,7 @@
       "journal": "金融研究",
       "source_kind": "publisher",
       "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-      "checked_at": "2026-12-22T03:19:29.485958+00:00",
+      "checked_at": "2026-12-22T17:32:35.765979+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": "2026-11-25",
@@ -2531,7 +2646,7 @@
       "journal": "国际贸易问题",
       "source_kind": "publisher",
       "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-22T03:19:29.485958+00:00",
+      "checked_at": "2026-12-22T17:32:35.765979+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2683,7 +2798,7 @@
       "journal": "世界经济研究",
       "source_kind": "publisher",
       "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-22T03:19:29.485958+00:00",
+      "checked_at": "2026-12-22T17:32:35.765979+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,

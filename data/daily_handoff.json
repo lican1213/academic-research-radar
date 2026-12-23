@@ -1,66 +1,40 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-22T17:35:17.116330+00:00",
-  "window_start": "2026-12-20T17:35:17.116330+00:00",
-  "run_id": "51124098630",
-  "head_sha": "f1a85975856c0b9d69f06974c02fb9289b34b180",
+  "built_at": "2026-12-23T02:19:52.556248+00:00",
+  "window_start": "2026-12-21T02:19:52.556248+00:00",
+  "run_id": "51226429775",
+  "head_sha": "3c68d3fba0026ab1642cfdff54ad689be8ca63bb",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-22T17:32:35Z",
-  "latest_blob_sha": "8d61303439a399f99f3b71bf1dd0ee14afa9bda5",
+  "scan_started_at": "2026-12-23T02:16:46Z",
+  "latest_blob_sha": "c784374a6b362fb4a8e0932bb4c5a439ee0877ed",
   "current": {
-    "generated_at": "2026-12-22T17:32:35.765979+00:00",
+    "generated_at": "2026-12-23T02:16:46.992514+00:00",
     "status": "degraded",
-    "since": "2026-12-19",
-    "scanned_candidates": 391,
-    "prefilter_pass_count": 7,
+    "since": "2026-12-20",
+    "scanned_candidates": 385,
+    "prefilter_pass_count": 9,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.24833/2949-639x-2026-2-16-96-117",
-        "title": "Geopolitical Chokepoints and Supply Chain Resilience: A Dynamic Capabilities Perspective on Firm-Level Responses to Strait of Hormuz-Type Disruptions",
+        "id": "doi:10.3389/fsufs.2026.2046787",
+        "title": "Artificial intelligence and supply chain resilience in agriculture-related firms: the roles of production–sales coordination and data assetization",
         "authors": [
-          "R. Rena",
-          "N. R. Aderla"
+          "Yibo Wang",
+          "Xiaoming He",
+          "Yefeng Wang"
         ],
-        "url": "https://doi.org/10.24833/2949-639x-2026-2-16-96-117",
-        "doi": "10.24833/2949-639x-2026-2-16-96-117",
+        "url": "https://doi.org/10.3389/fsufs.2026.2046787",
+        "doi": "10.3389/fsufs.2026.2046787",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "International Business",
+        "venue": "Frontiers in Sustainable Food Systems",
         "type": "journal-article",
-        "published_at": "2026-12-19",
-        "metadata_created_at": "2026-12-22",
-        "event_at": "2026-12-22",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 53,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.24833/2949-639x-2026-2-16-96-117"
-        ]
-      },
-      {
-        "id": "doi:10.30525/2661-5150/2026-3-6",
-        "title": "EFFECTIVE SOLUTIONS FOR SUPPLY CHAIN RESILIENCE UNDER CRITICAL DESTABILIZING FACTORS",
-        "authors": [
-          "Taisiia Nakonechna",
-          "Nataliia Mashchak"
-        ],
-        "url": "https://doi.org/10.30525/2661-5150/2026-3-6",
-        "doi": "10.30525/2661-5150/2026-3-6",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Three Seas Economic Journal",
-        "type": "journal-article",
-        "published_at": "2026-12-11",
+        "published_at": "2026-12-23",
         "metadata_created_at": "2026-12-22",
         "event_at": "2026-12-22",
         "event_type": "crossref_registration",
@@ -69,25 +43,25 @@
         "prefilter_score": 50,
         "change": "new",
         "alternate_ids": [
-          "doi:10.30525/2661-5150/2026-3-6"
+          "doi:10.3389/fsufs.2026.2046787"
         ]
       },
       {
-        "id": "doi:10.83842/rdf38146",
-        "title": "Supply chain resilience in decentralized systems in Bahrain: a postdoctoral field investigation",
+        "id": "doi:10.4018/979-8-2600-2926-8.ch005",
+        "title": "Cybersecurity and Digital Supply Chain Resilience",
         "authors": [
-          "Marta Weber1",
-          "Bruno Taylor2"
+          "Aravinthan Devarasu",
+          "Sanchita Kuchi"
         ],
-        "url": "https://doi.org/10.83842/rdf38146",
-        "doi": "10.83842/rdf38146",
+        "url": "https://doi.org/10.4018/979-8-2600-2926-8.ch005",
+        "doi": "10.4018/979-8-2600-2926-8.ch005",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Peer-Reviewed Academic Research Journals",
-        "type": "journal-article",
-        "published_at": "2006-08-01",
+        "venue": "Business Strategies for Energy Security Amid Global Trade Chokepoint Risks",
+        "type": "book-chapter",
+        "published_at": "2027-02-09",
         "metadata_created_at": "2026-12-22",
         "event_at": "2026-12-22",
         "event_type": "crossref_registration",
@@ -96,27 +70,24 @@
         "prefilter_score": 50,
         "change": "new",
         "alternate_ids": [
-          "doi:10.83842/rdf38146"
+          "doi:10.4018/979-8-2600-2926-8.ch005"
         ]
       },
       {
-        "id": "doi:10.65150/ep-gjetr/v2e12/2026-03",
-        "title": "Geopolitical Risk and Maritime Oil Supply Disruptions: A Contingency Procurement Framework for U.S. Energy Firms",
+        "id": "doi:10.21203/rs.3.rs-12012240/v1",
+        "title": "Foreign direct investment-led structural change and the decoupling of trade value from container throughput in Vietnam: an index decomposition and terminal-level analysis",
         "authors": [
-          "Damilola Grace Babayemi",
-          "Eromosele Asibor",
-          "Shalom Alugwe",
-          "Chineme Okonkwo"
+          "Minh Hieu Ha"
         ],
-        "url": "https://doi.org/10.65150/ep-gjetr/v2e12/2026-03",
-        "doi": "10.65150/ep-gjetr/v2e12/2026-03",
+        "url": "https://doi.org/10.21203/rs.3.rs-12012240/v1",
+        "doi": "10.21203/rs.3.rs-12012240/v1",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Global Journal of Engineering and Technology Research",
-        "type": "journal-article",
-        "published_at": "2026-12-21",
+        "venue": "",
+        "type": "posted-content",
+        "published_at": "2026-12-22",
         "metadata_created_at": "2026-12-22",
         "event_at": "2026-12-22",
         "event_type": "crossref_registration",
@@ -577,12 +548,20 @@
       "url": "https://doi.org/10.24833/2949-639x-2026-2-16-96-117"
     },
     {
-      "title": "AI赋能新能源汽车供应链韧性提升的路径研究",
+      "title": "Artificial intelligence and supply chain resilience in agriculture-related firms: the roles of production–sales coordination and data assetization",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-19",
-      "url": "https://doi.org/10.83914/doi-1561.26.22.017"
+      "event_at": "2026-12-22",
+      "url": "https://doi.org/10.3389/fsufs.2026.2046787"
+    },
+    {
+      "title": "Cybersecurity and Digital Supply Chain Resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-22",
+      "url": "https://doi.org/10.4018/979-8-2600-2926-8.ch005"
     },
     {
       "title": "EFFECTIVE SOLUTIONS FOR SUPPLY CHAIN RESILIENCE UNDER CRITICAL DESTABILIZING FACTORS",
@@ -609,25 +588,136 @@
       "url": "https://doi.org/10.31235/osf.io/6gn4j"
     },
     {
-      "title": "Geopolitical Risk and Maritime Oil Supply Disruptions: A Contingency Procurement Framework for U.S. Energy Firms",
+      "title": "Foreign direct investment-led structural change and the decoupling of trade value from container throughput in Vietnam: an index decomposition and terminal-level analysis",
       "project": "P1",
       "score": 45,
       "source": "crossref",
       "event_at": "2026-12-22",
-      "url": "https://doi.org/10.65150/ep-gjetr/v2e12/2026-03"
-    },
-    {
-      "title": "Political and Institutional Determinants of Foreign Direct Investment: A Qualitative Study from the Kurdistan Region of Iraq",
-      "project": "P1",
-      "score": 45,
-      "source": "crossref",
-      "event_at": "2026-12-20",
-      "url": "https://doi.org/10.63841/iue3492"
+      "url": "https://doi.org/10.21203/rs.3.rs-12012240/v1"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-22T17:32:35.765979+00:00",
+      "status": "degraded",
+      "since": "2026-12-19",
+      "scanned_candidates": 391,
+      "prefilter_pass_count": 7,
+      "data_commit": "3c68d3fba0026ab1642cfdff54ad689be8ca63bb",
+      "new_candidates": [
+        {
+          "id": "doi:10.24833/2949-639x-2026-2-16-96-117",
+          "title": "Geopolitical Chokepoints and Supply Chain Resilience: A Dynamic Capabilities Perspective on Firm-Level Responses to Strait of Hormuz-Type Disruptions",
+          "authors": [
+            "R. Rena",
+            "N. R. Aderla"
+          ],
+          "url": "https://doi.org/10.24833/2949-639x-2026-2-16-96-117",
+          "doi": "10.24833/2949-639x-2026-2-16-96-117",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "International Business",
+          "type": "journal-article",
+          "published_at": "2026-12-19",
+          "metadata_created_at": "2026-12-22",
+          "event_at": "2026-12-22",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 53,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.24833/2949-639x-2026-2-16-96-117"
+          ]
+        },
+        {
+          "id": "doi:10.30525/2661-5150/2026-3-6",
+          "title": "EFFECTIVE SOLUTIONS FOR SUPPLY CHAIN RESILIENCE UNDER CRITICAL DESTABILIZING FACTORS",
+          "authors": [
+            "Taisiia Nakonechna",
+            "Nataliia Mashchak"
+          ],
+          "url": "https://doi.org/10.30525/2661-5150/2026-3-6",
+          "doi": "10.30525/2661-5150/2026-3-6",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Three Seas Economic Journal",
+          "type": "journal-article",
+          "published_at": "2026-12-11",
+          "metadata_created_at": "2026-12-22",
+          "event_at": "2026-12-22",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.30525/2661-5150/2026-3-6"
+          ]
+        },
+        {
+          "id": "doi:10.83842/rdf38146",
+          "title": "Supply chain resilience in decentralized systems in Bahrain: a postdoctoral field investigation",
+          "authors": [
+            "Marta Weber1",
+            "Bruno Taylor2"
+          ],
+          "url": "https://doi.org/10.83842/rdf38146",
+          "doi": "10.83842/rdf38146",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Peer-Reviewed Academic Research Journals",
+          "type": "journal-article",
+          "published_at": "2006-08-01",
+          "metadata_created_at": "2026-12-22",
+          "event_at": "2026-12-22",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.83842/rdf38146"
+          ]
+        },
+        {
+          "id": "doi:10.65150/ep-gjetr/v2e12/2026-03",
+          "title": "Geopolitical Risk and Maritime Oil Supply Disruptions: A Contingency Procurement Framework for U.S. Energy Firms",
+          "authors": [
+            "Damilola Grace Babayemi",
+            "Eromosele Asibor",
+            "Shalom Alugwe",
+            "Chineme Okonkwo"
+          ],
+          "url": "https://doi.org/10.65150/ep-gjetr/v2e12/2026-03",
+          "doi": "10.65150/ep-gjetr/v2e12/2026-03",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Global Journal of Engineering and Technology Research",
+          "type": "journal-article",
+          "published_at": "2026-12-21",
+          "metadata_created_at": "2026-12-22",
+          "event_at": "2026-12-22",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 45,
+          "change": "new"
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-22T03:19:29.485958+00:00",
       "status": "degraded",
@@ -675,41 +765,6 @@
       "prefilter_pass_count": 12,
       "data_commit": "f54cecdb1f1d006d217c32c668828f2f608276b5",
       "new_candidates": [],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-21T01:14:44.023456+00:00",
-      "status": "degraded",
-      "since": "2026-12-18",
-      "scanned_candidates": 335,
-      "prefilter_pass_count": 13,
-      "data_commit": "399c893786053b5dcca98a158bd34d7387daa0a8",
-      "new_candidates": [
-        {
-          "id": "doi:10.63841/iue3492",
-          "title": "Political and Institutional Determinants of Foreign Direct Investment: A Qualitative Study from the Kurdistan Region of Iraq",
-          "authors": [
-            "Hemen Kamal"
-          ],
-          "url": "https://doi.org/10.63841/iue3492",
-          "doi": "10.63841/iue3492",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Academic Journal of International University of Erbil",
-          "type": "journal-article",
-          "published_at": "2026-12-20",
-          "metadata_created_at": "2026-12-20",
-          "event_at": "2026-12-20",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 45,
-          "change": "new"
-        }
-      ],
       "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }

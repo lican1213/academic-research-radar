@@ -1,6 +1,6 @@
-# Academic Research Radar — 2026-12-22T17:32:35.765979+00:00
+# Academic Research Radar — 2026-12-23T02:16:46.992514+00:00
 
-**Status:** degraded; **New or changed candidates:** 4; **Metadata prefilter passes:** 7
+**Status:** degraded; **New or changed candidates:** 3; **Metadata prefilter passes:** 9
 
 This is metadata triage, not a verified reading or recommendation.
 
@@ -28,7 +28,6 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Geopolitical Chokepoints and Supply Chain Resilience: A Dynamic Capabilities Perspective on Firm-Level Responses to Strait of Hormuz-Type Disruptions](https://doi.org/10.24833/2949-639x-2026-2-16-96-117) — P1, prefilter 53, crossref_registration 2026-12-22, new
-- [EFFECTIVE SOLUTIONS FOR SUPPLY CHAIN RESILIENCE UNDER CRITICAL DESTABILIZING FACTORS](https://doi.org/10.30525/2661-5150/2026-3-6) — P1, prefilter 50, crossref_registration 2026-12-22, new
-- [Supply chain resilience in decentralized systems in Bahrain: a postdoctoral field investigation](https://doi.org/10.83842/rdf38146) — P1, prefilter 50, crossref_registration 2026-12-22, new
-- [Geopolitical Risk and Maritime Oil Supply Disruptions: A Contingency Procurement Framework for U.S. Energy Firms](https://doi.org/10.65150/ep-gjetr/v2e12/2026-03) — P1, prefilter 45, crossref_registration 2026-12-22, new
+- [Artificial intelligence and supply chain resilience in agriculture-related firms: the roles of production–sales coordination and data assetization](https://doi.org/10.3389/fsufs.2026.2046787) — P1, prefilter 50, crossref_registration 2026-12-22, new
+- [Cybersecurity and Digital Supply Chain Resilience](https://doi.org/10.4018/979-8-2600-2926-8.ch005) — P1, prefilter 50, crossref_registration 2026-12-22, new
+- [Foreign direct investment-led structural change and the decoupling of trade value from container throughput in Vietnam: an index decomposition and terminal-level analysis](https://doi.org/10.21203/rs.3.rs-12012240/v1) — P1, prefilter 45, crossref_registration 2026-12-22, new

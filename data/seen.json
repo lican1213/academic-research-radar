@@ -3823,5 +3823,27 @@
     "author_keys": [
       "minhhieuha"
     ]
+  },
+  "doi:10.1108/jadee-05-2026-0443": {
+    "fingerprint": "735fc4496981e6e60727",
+    "title_norm": "fertilisersupplychainresilienceunderglobalpriceshockstheroleofimportsourceconcentration",
+    "version": "",
+    "doi": "10.1108/jadee-05-2026-0443",
+    "last_seen": "2026-12-23",
+    "emitted": true,
+    "author_keys": [
+      "tranghale"
+    ]
+  },
+  "title:fertilisersupplychainresilienceunderglobalpriceshockstheroleofimportsourceconcentration": {
+    "fingerprint": "735fc4496981e6e60727",
+    "title_norm": "fertilisersupplychainresilienceunderglobalpriceshockstheroleofimportsourceconcentration",
+    "version": "",
+    "doi": "10.1108/jadee-05-2026-0443",
+    "last_seen": "2026-12-23",
+    "emitted": true,
+    "author_keys": [
+      "tranghale"
+    ]
   }
 }

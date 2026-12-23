@@ -1,103 +1,372 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-23T02:19:52.556248+00:00",
-  "window_start": "2026-12-21T02:19:52.556248+00:00",
-  "run_id": "51226429775",
-  "head_sha": "3c68d3fba0026ab1642cfdff54ad689be8ca63bb",
+  "built_at": "2026-12-23T17:18:16.769138+00:00",
+  "window_start": "2026-12-21T17:18:16.769138+00:00",
+  "run_id": "51391675805",
+  "head_sha": "7c316afde12a6be4b3fedf95c80553e7a4814501",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-23T02:16:46Z",
-  "latest_blob_sha": "c784374a6b362fb4a8e0932bb4c5a439ee0877ed",
+  "scan_started_at": "2026-12-23T17:14:44Z",
+  "latest_blob_sha": "6c80a6dbe5a1a93a4e1e94772f8338500e140755",
   "current": {
-    "generated_at": "2026-12-23T02:16:46.992514+00:00",
+    "generated_at": "2026-12-23T17:14:44.526511+00:00",
     "status": "degraded",
     "since": "2026-12-20",
-    "scanned_candidates": 385,
-    "prefilter_pass_count": 9,
+    "scanned_candidates": 384,
+    "prefilter_pass_count": 10,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.3389/fsufs.2026.2046787",
-        "title": "Artificial intelligence and supply chain resilience in agriculture-related firms: the roles of production–sales coordination and data assetization",
+        "id": "doi:10.1108/jadee-05-2026-0443",
+        "title": "Fertiliser supply chain resilience under global price shocks: the role of import source concentration",
         "authors": [
-          "Yibo Wang",
-          "Xiaoming He",
-          "Yefeng Wang"
+          "Trang Ha Le"
         ],
-        "url": "https://doi.org/10.3389/fsufs.2026.2046787",
-        "doi": "10.3389/fsufs.2026.2046787",
+        "url": "https://doi.org/10.1108/jadee-05-2026-0443",
+        "doi": "10.1108/jadee-05-2026-0443",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Frontiers in Sustainable Food Systems",
+        "venue": "Journal of Agribusiness in Developing and Emerging Economies",
         "type": "journal-article",
-        "published_at": "2026-12-23",
-        "metadata_created_at": "2026-12-22",
-        "event_at": "2026-12-22",
+        "published_at": "2026-12-24",
+        "metadata_created_at": "2026-12-23",
+        "event_at": "2026-12-23",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
         "prefilter_score": 50,
         "change": "new",
         "alternate_ids": [
-          "doi:10.3389/fsufs.2026.2046787"
+          "doi:10.1108/jadee-05-2026-0443"
         ]
-      },
-      {
-        "id": "doi:10.4018/979-8-2600-2926-8.ch005",
-        "title": "Cybersecurity and Digital Supply Chain Resilience",
-        "authors": [
-          "Aravinthan Devarasu",
-          "Sanchita Kuchi"
-        ],
-        "url": "https://doi.org/10.4018/979-8-2600-2926-8.ch005",
-        "doi": "10.4018/979-8-2600-2926-8.ch005",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Business Strategies for Energy Security Amid Global Trade Chokepoint Risks",
-        "type": "book-chapter",
-        "published_at": "2027-02-09",
-        "metadata_created_at": "2026-12-22",
-        "event_at": "2026-12-22",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.4018/979-8-2600-2926-8.ch005"
-        ]
-      },
-      {
-        "id": "doi:10.21203/rs.3.rs-12012240/v1",
-        "title": "Foreign direct investment-led structural change and the decoupling of trade value from container throughput in Vietnam: an index decomposition and terminal-level analysis",
-        "authors": [
-          "Minh Hieu Ha"
-        ],
-        "url": "https://doi.org/10.21203/rs.3.rs-12012240/v1",
-        "doi": "10.21203/rs.3.rs-12012240/v1",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "",
-        "type": "posted-content",
-        "published_at": "2026-12-22",
-        "metadata_created_at": "2026-12-22",
-        "event_at": "2026-12-22",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 45,
-        "change": "new"
       }
     ],
-    "chinese_new_candidates": [],
+    "chinese_new_candidates": [
+      {
+        "id": "journal:economic_research:481b4c4660783935",
+        "title": "统筹扩大内需和深化供给侧结构性改革以畅通国民经济循环",
+        "authors": "谢地[1];齐向炜[1]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=JJYJ2026011001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "经济研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:economic_research:58c06bb28a9f51e7",
+        "title": "机器人渗透度、全要素生产率与支柱产业——基于生产网络的视角",
+        "authors": "李杰[1,2];王圣哲[1];杨海生[3]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=JJYJ2026011002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "经济研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:economic_research:5ece8b19892a5393",
+        "title": "数智化何以推动绿色化——来自制造业控股人工智能企业的证据",
+        "authors": "杨冕[1];张洪轩[1];谢泽宇[2]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=JJYJ2026011003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "经济研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:economic_research:ce800dc89ec909e2",
+        "title": "企业集聚关联、数字技术赋能与供应链韧性——来自精细尺度多源地理信息及企业明细数据的证据",
+        "authors": "韩峰[1];秦思雨[2];王艺明[3]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=JJYJ2026011004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "经济研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:economic_research:1ceab35949a20ae2",
+        "title": "全国统一大市场的创新效应——基于客户地理分散的微观视角",
+        "authors": "游家兴[1];刘乾[2];秦利宾[3]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=JJYJ2026011005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "经济研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:economic_research:09c95962f35ee2b1",
+        "title": "以开放促消费：外资政策改革如何释放内需潜力？",
+        "authors": "唐学朋[1];樊海潮[2,3];余林徽[4]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=JJYJ2026011006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "经济研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:economic_research:a5de42dd7c87f7b7",
+        "title": "账期延长、劳动收入份额与居民消费",
+        "authors": "李增福[1]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=JJYJ2026011007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "经济研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:economic_research:6a4a5fe1318eafbb",
+        "title": "银行高风险承担与货币政策传导——基于流动性囤积的视角",
+        "authors": "项后军[1];高鹏飞[2];李欣明[3];曾琪[4,5];段月姣[3]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=JJYJ2026011008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "经济研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:economic_research:ef61a6a140aa52a8",
+        "title": "基础教育布局、家庭选址与宜居城市建设",
+        "authors": "魏守华[1];吴海峰[1];黄和[1]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=JJYJ2026011009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "经济研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:economic_research:bdf11a9be77856a5",
+        "title": "农业规模经营主体的融资需求边界——基于信用贷款和抵押贷款的差异化分析",
+        "authors": "张靖佳[1];石宝峰[2]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=JJYJ2026011010&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "经济研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:economic_research:b8c4f701e90b4433",
+        "title": "制度性风险保障改革何以影响农业适度规模经营？——基于土地规模经营与服务规模经营的双重视角",
+        "authors": "杨青[1,2];吕秋杭[3];程宝栋[4];许庆[3,5]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=JJYJ2026011011&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "经济研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:china_industrial:c6a656ae02047f8d",
+        "title": "中国产业转移的模式与机制",
+        "authors": "叶振宇[1];方晓霞[1]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026010001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "中国工业经济",
+        "issue": "2026-10",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:china_industrial:f571af537a9e7dfb",
+        "title": "中国居民收入差距变动：2018—2023",
+        "authors": "罗楚亮[1];李实[2];陈基平[1]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026010002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "中国工业经济",
+        "issue": "2026-10",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:china_industrial:2ed678b1cc2402bf",
+        "title": "网络连接条件与电子商务法律纠纷：兼论数字司法创新发展的影响",
+        "authors": "王欢欢[1];黄露斯[2];袁劲[3];郭文涛[4]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026010003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "中国工业经济",
+        "issue": "2026-10",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:china_industrial:61ca7560adb807b7",
+        "title": "国际供给冲击下中国上市企业全球供应链渐进式重构研究",
+        "authors": "刘志东[1];周新格[2]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026010004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "中国工业经济",
+        "issue": "2026-10",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:china_industrial:8a1e5863bb08ca0b",
+        "title": "中间品供给冲击与供应链韧性",
+        "authors": "郑涵茜[1];蔡宏波[2,3];赵楠[4]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026010005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "中国工业经济",
+        "issue": "2026-10",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:china_industrial:f1998246b75c38aa",
+        "title": "中央企业对口支援的产业链带动效应",
+        "authors": "郑新业[1,2];李响[1];李芳华[1]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026010006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "中国工业经济",
+        "issue": "2026-10",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:china_industrial:098b5cdac4b9e493",
+        "title": "同行竞争与基金经理行为——基于有限注意力分配视角的研究",
+        "authors": "罗荣华[1,2];廖翔西[1];田正磊[1];刘柏霄[3]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026010007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "中国工业经济",
+        "issue": "2026-10",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:china_industrial:2e38a05ed3c9f273",
+        "title": "数字化情境下的家族企业创业战略——基于资源和产权的双重拼凑",
+        "authors": "刘方龙[1,2];龚雨菲[1];李新春[3];肖锋[1,2]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026010008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "中国工业经济",
+        "issue": "2026-10",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:china_industrial:c02cea6c113ac8b6",
+        "title": "重构式技术转移：数字技术跨场景演进的双元创新机制研究",
+        "authors": "周翔[1];郭陈韵[2];朱沆[2]",
+        "url": "https://ncpssd.org/Literature/articleinfo?id=ZGGYJJ2026010009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "中国工业经济",
+        "issue": "2026-10",
+        "first_observed_at": "2026-12-23",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      }
+    ],
     "chinese_historical_backfill_leads": []
   },
   "source_status": {
@@ -105,14 +374,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 477,
+      "records": 475,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 30,
+      "records": 33,
       "errors": []
     },
     "chinese_journals": {
@@ -121,16 +390,17 @@
       "queries_total": 9,
       "records": 77,
       "errors": [
-        "管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale"
+        "管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale",
+        "世界经济研究: toc_metadata (primary_source_unavailable; catalog_fallback); RSS=failed"
       ],
-      "article_level_ok": 8,
+      "article_level_ok": 7,
       "article_level_total": 9,
       "rss_health": "degraded",
       "ncpssd_topic_index": {
         "status": "ok",
         "queries_ok": 8,
         "queries_total": 8,
-        "records": 20,
+        "records": 19,
         "errors": []
       }
     }
@@ -138,7 +408,7 @@
   "journals": [
     {
       "journal": "经济研究",
-      "issue": "2026-10",
+      "issue": "2026-11",
       "last_known_issue": "2026-10",
       "status": "ok",
       "coverage_kind": "issue_bound_links",
@@ -183,7 +453,7 @@
     },
     {
       "journal": "中国工业经济",
-      "issue": "2026-09",
+      "issue": "2026-10",
       "last_known_issue": "2026-09",
       "status": "ok",
       "coverage_kind": "issue_bound_links",
@@ -507,12 +777,13 @@
       "journal": "世界经济研究",
       "issue": "2026-11",
       "last_known_issue": "2026-11",
-      "status": "ok",
-      "coverage_kind": "issue_bound_links",
-      "source_kind": "publisher",
-      "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "article_link_count": 9,
+      "status": "toc_metadata",
+      "coverage_kind": "issue_metadata",
+      "source_kind": "catalog",
+      "url": "https://ncpssd.org/journal/details?gch=91453X",
+      "article_link_count": 0,
       "issue_metadata_count": 9,
+      "reason": "primary_source_unavailable; catalog_fallback",
       "snapshot_counts": {
         "total": 9,
         "current_issue": 9,
@@ -572,6 +843,14 @@
       "url": "https://doi.org/10.30525/2661-5150/2026-3-6"
     },
     {
+      "title": "Fertiliser supply chain resilience under global price shocks: the role of import source concentration",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-23",
+      "url": "https://doi.org/10.1108/jadee-05-2026-0443"
+    },
+    {
       "title": "Supply chain resilience in decentralized systems in Bahrain: a postdoctoral field investigation",
       "project": "P1",
       "score": 50,
@@ -586,19 +865,101 @@
       "source": "crossref",
       "event_at": "2026-12-22",
       "url": "https://doi.org/10.31235/osf.io/6gn4j"
-    },
-    {
-      "title": "Foreign direct investment-led structural change and the decoupling of trade value from container throughput in Vietnam: an index decomposition and terminal-level analysis",
-      "project": "P1",
-      "score": 45,
-      "source": "crossref",
-      "event_at": "2026-12-22",
-      "url": "https://doi.org/10.21203/rs.3.rs-12012240/v1"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-23T02:16:46.992514+00:00",
+      "status": "degraded",
+      "since": "2026-12-20",
+      "scanned_candidates": 385,
+      "prefilter_pass_count": 9,
+      "data_commit": "7c316afde12a6be4b3fedf95c80553e7a4814501",
+      "new_candidates": [
+        {
+          "id": "doi:10.3389/fsufs.2026.2046787",
+          "title": "Artificial intelligence and supply chain resilience in agriculture-related firms: the roles of production–sales coordination and data assetization",
+          "authors": [
+            "Yibo Wang",
+            "Xiaoming He",
+            "Yefeng Wang"
+          ],
+          "url": "https://doi.org/10.3389/fsufs.2026.2046787",
+          "doi": "10.3389/fsufs.2026.2046787",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Frontiers in Sustainable Food Systems",
+          "type": "journal-article",
+          "published_at": "2026-12-23",
+          "metadata_created_at": "2026-12-22",
+          "event_at": "2026-12-22",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.3389/fsufs.2026.2046787"
+          ]
+        },
+        {
+          "id": "doi:10.4018/979-8-2600-2926-8.ch005",
+          "title": "Cybersecurity and Digital Supply Chain Resilience",
+          "authors": [
+            "Aravinthan Devarasu",
+            "Sanchita Kuchi"
+          ],
+          "url": "https://doi.org/10.4018/979-8-2600-2926-8.ch005",
+          "doi": "10.4018/979-8-2600-2926-8.ch005",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Business Strategies for Energy Security Amid Global Trade Chokepoint Risks",
+          "type": "book-chapter",
+          "published_at": "2027-02-09",
+          "metadata_created_at": "2026-12-22",
+          "event_at": "2026-12-22",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.4018/979-8-2600-2926-8.ch005"
+          ]
+        },
+        {
+          "id": "doi:10.21203/rs.3.rs-12012240/v1",
+          "title": "Foreign direct investment-led structural change and the decoupling of trade value from container throughput in Vietnam: an index decomposition and terminal-level analysis",
+          "authors": [
+            "Minh Hieu Ha"
+          ],
+          "url": "https://doi.org/10.21203/rs.3.rs-12012240/v1",
+          "doi": "10.21203/rs.3.rs-12012240/v1",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "",
+          "type": "posted-content",
+          "published_at": "2026-12-22",
+          "metadata_created_at": "2026-12-22",
+          "event_at": "2026-12-22",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 45,
+          "change": "new"
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-22T17:32:35.765979+00:00",
       "status": "degraded",

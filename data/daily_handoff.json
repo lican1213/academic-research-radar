@@ -1,53 +1,353 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-24T02:40:46.510297+00:00",
-  "window_start": "2026-12-22T02:40:46.510297+00:00",
-  "run_id": "51492762430",
-  "head_sha": "296fbde34c94efa21d0412f749d349fd05bee413",
+  "built_at": "2026-12-24T17:18:53.939289+00:00",
+  "window_start": "2026-12-22T17:18:53.939289+00:00",
+  "run_id": "51632404687",
+  "head_sha": "69261eea9439c171f66da17ac4f3aa1e1f4ab38b",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-24T02:35:27Z",
-  "latest_blob_sha": "b65e6ac4bbf79ab4ff2fa359e7538b3f866264fc",
+  "scan_started_at": "2026-12-24T17:15:10Z",
+  "latest_blob_sha": "a0abb8406cefe057af307a38265ce9914404eb78",
   "current": {
-    "generated_at": "2026-12-24T02:35:28.519292+00:00",
+    "generated_at": "2026-12-24T17:15:10.470089+00:00",
     "status": "degraded",
     "since": "2026-12-21",
-    "scanned_candidates": 356,
+    "scanned_candidates": 391,
     "prefilter_pass_count": 9,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.1016/j.tranpol.2026.104648",
-        "title": "Generative AI for Maritime Supply Chain Resilience under Geopolitical Uncertainty: A Scenario-Adaptive Fuzzy Cognitive Map Approach",
+        "id": "doi:10.1145/3849106.3849107",
+        "title": "Machine learning-based two-path mechanism of government subsidies influencing enterprise value - - Innovation efficiency and patient capital perspective",
         "authors": [
-          "Bingmei Gu",
-          "Yaqing Shu",
-          "Liqian Yang"
+          "Tingyao Zhang"
         ],
-        "url": "https://doi.org/10.1016/j.tranpol.2026.104648",
-        "doi": "10.1016/j.tranpol.2026.104648",
+        "url": "https://doi.org/10.1145/3849106.3849107",
+        "doi": "10.1145/3849106.3849107",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Transport Policy",
-        "type": "journal-article",
-        "published_at": "2026-12-01",
-        "metadata_created_at": "2026-12-23",
-        "event_at": "2026-12-23",
+        "venue": "Proceedings of the 2026 3rd International Conference on Cloud Computing and Big Data",
+        "type": "proceedings-article",
+        "published_at": "2026-12-23",
+        "metadata_created_at": "2026-12-24",
+        "event_at": "2026-12-24",
         "event_type": "crossref_registration",
         "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.1016/j.tranpol.2026.104648"
-        ]
+        "project": "P0",
+        "prefilter_score": 45,
+        "change": "new"
       }
     ],
-    "chinese_new_candidates": [],
+    "chinese_new_candidates": [
+      {
+        "id": "journal:quant_economics:dbaf813fbd47e467",
+        "title": "现代化产业体系建设与宏观经济高质量发展",
+        "authors": null,
+        "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261201&flag=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "数量经济技术经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:quant_economics:44cfd75645bbbfc6",
+        "title": "“一带一路”倡议与全球供应链多元化——基于增加值贸易重构的视角",
+        "authors": null,
+        "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261202&flag=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "数量经济技术经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:quant_economics:cb9d803f17b54aae",
+        "title": "统计入规制度改革与小微企业成长——来自聚束分析方法的实证测度",
+        "authors": null,
+        "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261203&flag=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "数量经济技术经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:quant_economics:1659ddb4063ee6b4",
+        "title": "实数融合的居民消费提振效应研究",
+        "authors": null,
+        "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261204&flag=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "数量经济技术经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:quant_economics:3604ec237be279ec",
+        "title": "海关申报改革对国内消费价格的影响研究",
+        "authors": null,
+        "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261205&flag=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "数量经济技术经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:quant_economics:be893ca86c93929e",
+        "title": "科技型并购与新质生产力培育——创新成果转化的政策含义",
+        "authors": null,
+        "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261206&flag=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "数量经济技术经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:quant_economics:5ba1ecfdd6e4d7a2",
+        "title": "参与数字标准制定如何提升企业全球创新链嵌入韧性",
+        "authors": null,
+        "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261207&flag=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "数量经济技术经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:quant_economics:49b9c0cd0f9a03dc",
+        "title": "实数融合促进新质生产力发展的分业施策路径——基于传统产业、新兴产业与未来产业的模式比较",
+        "authors": null,
+        "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261208&flag=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "数量经济技术经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:quant_economics:b7ad416a2a28fc09",
+        "title": "多配置变量断点回归设计：边界异质性影响与实证指南",
+        "authors": null,
+        "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261209&flag=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "数量经济技术经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy_studies:d5bce2aa933d8259",
+        "title": "算力出海与数字贸易:全球数字贸易促进指数分析(2025)",
+        "authors": null,
+        "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper/caa2270d9cffa6ec59d6bc33f927eec0",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy_studies:8524f9bf9587c937",
+        "title": "全球供应链网络位势如何影响企业对外直接投资韧性:基于中心力和桥接力的双重视角分析",
+        "authors": null,
+        "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper/1f66196b87455e2dc21e3d81771655da",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy_studies:f9a2cdfce9f8e078",
+        "title": "企业出海能否促进关键核心技术攻关：来自海外组织布局的证据",
+        "authors": null,
+        "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper/feca748ca4856d0faff5f285e943b0ca",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy_studies:3bb07dcf13fc3f9d",
+        "title": "工业机器人应用如何影响全球价值链韧性：来自跨国面板数据的经验证据",
+        "authors": null,
+        "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper/7758b8666ff7b2a5c3151addde62f9ac",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy_studies:776cbb39a7e5f224",
+        "title": "双边叙事分化与供应链重构：来自中韩政策标题与产品贸易的证据",
+        "authors": null,
+        "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper/38e87bf2fb2e5f53c92f4abe657e9f01",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy_studies:892ac64ce1424200",
+        "title": "数据跨境流动规则协调中的动态不一致与补偿机制:基于国家异质性的微分博弈分析",
+        "authors": null,
+        "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper/28664046df955014c5d0b2da8b8a1ef7",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy_studies:2d11c7cf7ec00076",
+        "title": "RTA负面清单如何影响跨国并购进入模式？：基于二元边际的视角",
+        "authors": null,
+        "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper/b941cf46410c273b537735085a1124df",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy_studies:79079e218d7350bc",
+        "title": "区域贸易协定深化与创新要素跨境流动：来自企业跨境专利的经验证据",
+        "authors": null,
+        "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper/73189699a0403a63ac004b3b6174c62e",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy_studies:23ba1c70b9abecee",
+        "title": "智能制造与企业供应链网络地位：基于扩链和固链的视角",
+        "authors": null,
+        "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper/d88be11dd0ac55d3074eb472884959db",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:world_economy_studies:e1ae0d61f4ff1788",
+        "title": "2026年《世界经济研究》总目录",
+        "authors": null,
+        "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper/19db421153f2003ce360091438140ae9",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "世界经济研究",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-24",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      }
+    ],
     "chinese_historical_backfill_leads": []
   },
   "source_status": {
@@ -55,24 +355,21 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 478,
+      "records": 480,
       "errors": []
     },
     "arxiv": {
-      "status": "degraded",
-      "queries_ok": 2,
+      "status": "ok",
+      "queries_ok": 4,
       "queries_total": 4,
-      "records": 1,
-      "errors": [
-        "all:innovation AND all:patent: TimeoutError: The read operation timed out",
-        "all:\"artificial intelligence\" AND (all:wages OR all:productivity): TimeoutError: The read operation timed out"
-      ]
+      "records": 35,
+      "errors": []
     },
     "chinese_journals": {
       "status": "degraded",
       "queries_ok": 8,
       "queries_total": 9,
-      "records": 77,
+      "records": 78,
       "errors": [
         "管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale"
       ],
@@ -290,7 +587,7 @@
     },
     {
       "journal": "数量经济技术经济研究",
-      "issue": "2026-11",
+      "issue": "2026-12",
       "last_known_issue": "2026-11",
       "status": "ok",
       "coverage_kind": "issue_bound_links",
@@ -458,17 +755,17 @@
     },
     {
       "journal": "世界经济研究",
-      "issue": "2026-11",
+      "issue": "2026-12",
       "last_known_issue": "2026-11",
       "status": "ok",
       "coverage_kind": "issue_bound_links",
       "source_kind": "publisher",
       "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "article_link_count": 9,
-      "issue_metadata_count": 9,
+      "article_link_count": 10,
+      "issue_metadata_count": 10,
       "snapshot_counts": {
-        "total": 9,
-        "current_issue": 9,
+        "total": 10,
+        "current_issue": 10,
         "historical_or_unbound": 0,
         "verified_links": 0,
         "verified_dates": 0
@@ -493,20 +790,20 @@
   ],
   "prefilter_diagnostics": [
     {
+      "title": "Machine learning-based two-path mechanism of government subsidies influencing enterprise value - - Innovation efficiency and patient capital perspective",
+      "project": "P0",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-24",
+      "url": "https://doi.org/10.1145/3849106.3849107"
+    },
+    {
       "title": "Artificial intelligence and supply chain resilience in agriculture-related firms: the roles of production–sales coordination and data assetization",
       "project": "P1",
       "score": 50,
       "source": "crossref",
       "event_at": "2026-12-22",
       "url": "https://doi.org/10.3389/fsufs.2026.2046787"
-    },
-    {
-      "title": "Cybersecurity and Digital Supply Chain Resilience",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-22",
-      "url": "https://doi.org/10.4018/979-8-2600-2926-8.ch005"
     },
     {
       "title": "EFFECTIVE SOLUTIONS FOR SUPPLY CHAIN RESILIENCE UNDER CRITICAL DESTABILIZING FACTORS",
@@ -531,19 +828,51 @@
       "source": "crossref",
       "event_at": "2026-12-23",
       "url": "https://doi.org/10.1016/j.tranpol.2026.104648"
-    },
-    {
-      "title": "Supply chain resilience in decentralized systems in Bahrain: a postdoctoral field investigation",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-22",
-      "url": "https://doi.org/10.83842/rdf38146"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-24T02:35:28.519292+00:00",
+      "status": "degraded",
+      "since": "2026-12-21",
+      "scanned_candidates": 356,
+      "prefilter_pass_count": 9,
+      "data_commit": "69261eea9439c171f66da17ac4f3aa1e1f4ab38b",
+      "new_candidates": [
+        {
+          "id": "doi:10.1016/j.tranpol.2026.104648",
+          "title": "Generative AI for Maritime Supply Chain Resilience under Geopolitical Uncertainty: A Scenario-Adaptive Fuzzy Cognitive Map Approach",
+          "authors": [
+            "Bingmei Gu",
+            "Yaqing Shu",
+            "Liqian Yang"
+          ],
+          "url": "https://doi.org/10.1016/j.tranpol.2026.104648",
+          "doi": "10.1016/j.tranpol.2026.104648",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Transport Policy",
+          "type": "journal-article",
+          "published_at": "2026-12-01",
+          "metadata_created_at": "2026-12-23",
+          "event_at": "2026-12-23",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.1016/j.tranpol.2026.104648"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-23T17:14:44.526511+00:00",
       "status": "degraded",
@@ -1107,45 +1436,6 @@
           "project": "P1",
           "prefilter_score": 45,
           "change": "new"
-        }
-      ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-22T03:19:29.485958+00:00",
-      "status": "degraded",
-      "since": "2026-12-19",
-      "scanned_candidates": 368,
-      "prefilter_pass_count": 3,
-      "data_commit": "f1a85975856c0b9d69f06974c02fb9289b34b180",
-      "new_candidates": [
-        {
-          "id": "doi:10.31235/osf.io/6gn4j",
-          "title": "Does Geopolitical Risk Predict Metal Returns? Limited Predictability and the Exception of Manganese",
-          "authors": [
-            "Mahelet G Fikru",
-            "Mariem Brahim"
-          ],
-          "url": "https://doi.org/10.31235/osf.io/6gn4j",
-          "doi": "10.31235/osf.io/6gn4j",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "",
-          "type": "posted-content",
-          "published_at": "2026-12-22",
-          "metadata_created_at": "2026-12-22",
-          "event_at": "2026-12-22",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 45,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.31235/osf.io/6gn4j_v1"
-          ]
         }
       ],
       "chinese_new_candidates": [],

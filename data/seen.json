@@ -3871,5 +3871,27 @@
       "liqianyang",
       "yaqingshu"
     ]
+  },
+  "doi:10.1145/3849106.3849107": {
+    "fingerprint": "c784f70525fe0145da62",
+    "title_norm": "machinelearningbasedtwopathmechanismofgovernmentsubsidiesinfluencingenterprisevalueinnovationefficiencyandpatientcapitalperspective",
+    "version": "",
+    "doi": "10.1145/3849106.3849107",
+    "last_seen": "2026-12-24",
+    "emitted": true,
+    "author_keys": [
+      "tingyaozhang"
+    ]
+  },
+  "title:machinelearningbasedtwopathmechanismofgovernmentsubsidiesinfluencingenterprisevalueinnovationefficiencyandpatientcapitalperspective": {
+    "fingerprint": "c784f70525fe0145da62",
+    "title_norm": "machinelearningbasedtwopathmechanismofgovernmentsubsidiesinfluencingenterprisevalueinnovationefficiencyandpatientcapitalperspective",
+    "version": "",
+    "doi": "10.1145/3849106.3849107",
+    "last_seen": "2026-12-24",
+    "emitted": true,
+    "author_keys": [
+      "tingyaozhang"
+    ]
   }
 }

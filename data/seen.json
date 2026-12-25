@@ -3937,5 +3937,49 @@
     "author_keys": [
       "emmanuelimuedeoyasor"
     ]
+  },
+  "doi:10.53941/esrs.2027.100002": {
+    "fingerprint": "1340c2ca1e0c409a3e5e",
+    "title_norm": "energydigitaltwinsenergypovertyandsupplychainresiliencepolicyimplicationsforsolarpvsystemstowardsdg7",
+    "version": "",
+    "doi": "10.53941/esrs.2027.100002",
+    "last_seen": "2026-12-25",
+    "emitted": true,
+    "author_keys": [
+      "muhammadirfanlatif"
+    ]
+  },
+  "title:energydigitaltwinsenergypovertyandsupplychainresiliencepolicyimplicationsforsolarpvsystemstowardsdg7": {
+    "fingerprint": "1340c2ca1e0c409a3e5e",
+    "title_norm": "energydigitaltwinsenergypovertyandsupplychainresiliencepolicyimplicationsforsolarpvsystemstowardsdg7",
+    "version": "",
+    "doi": "10.53941/esrs.2027.100002",
+    "last_seen": "2026-12-25",
+    "emitted": true,
+    "author_keys": [
+      "muhammadirfanlatif"
+    ]
+  },
+  "doi:10.2139/ssrn.7822418": {
+    "fingerprint": "ff13e3f0c768c81400aa",
+    "title_norm": "sustainablecorporategovernanceandoperationalflowanintegratedmultiaxisdiagnosticforsupplychainresilienceandeconomicsustainability",
+    "version": "",
+    "doi": "10.2139/ssrn.7822418",
+    "last_seen": "2026-12-25",
+    "emitted": true,
+    "author_keys": [
+      "cornelisjohnfivaz"
+    ]
+  },
+  "title:sustainablecorporategovernanceandoperationalflowanintegratedmultiaxisdiagnosticforsupplychainresilienceandeconomicsustainability": {
+    "fingerprint": "ff13e3f0c768c81400aa",
+    "title_norm": "sustainablecorporategovernanceandoperationalflowanintegratedmultiaxisdiagnosticforsupplychainresilienceandeconomicsustainability",
+    "version": "",
+    "doi": "10.2139/ssrn.7822418",
+    "last_seen": "2026-12-25",
+    "emitted": true,
+    "author_keys": [
+      "cornelisjohnfivaz"
+    ]
   }
 }

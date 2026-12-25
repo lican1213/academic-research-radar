@@ -1,13 +1,11 @@
-# Academic Research Radar — 2026-12-25T02:32:09.482414+00:00
+# Academic Research Radar — 2026-12-25T17:13:30.412743+00:00
 
-**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 13
+**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 15
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 478 records
-- arxiv: degraded; 2/4 queries; 31 records
-  - Error: all:patent AND (all:embedding OR all:semantic): HTTPError: HTTP Error 429: Unknown Error
-  - Error: all:innovation AND all:patent: HTTPError: HTTP Error 429: Unknown Error
+- crossref: ok; 16/16 queries; 479 records
+- arxiv: ok; 4/4 queries; 35 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 78 metadata rows
   - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale
 - NCPSSD topic index: ok; 8/8 queries; 19 records
@@ -30,5 +28,5 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Geopolitical Risks and Pharmaceutical Supply Chain Resilience in South Africa: Challenges and Strategic Responses](https://doi.org/10.36096/ijbes.v8i8.1614) — P1, prefilter 73, crossref_registration 2026-12-24, new
-- [ANALYZING SUPPLY CHAIN RESILIENCE STRATEGIES ADOPTED BY GHANAIAN AGRIBUSINESSES TO MITIGATE THE EFFECTS OF CONTEMPORARY GLOBAL DISRUPTIONS](https://doi.org/10.63725/majaf.v7.i3.24) — P1, prefilter 50, crossref_registration 2026-12-24, new
+- [Energy Digital Twins, Energy Poverty, and Supply Chain Resilience: Policy Implications for Solar PV Systems toward SDG 7](https://doi.org/10.53941/esrs.2027.100002) — P1, prefilter 50, crossref_registration 2026-12-25, new
+- [Sustainable Corporate Governance and Operational Flow: An Integrated Multi-axis Diagnostic for Supply Chain Resilience and Economic Sustainability](https://doi.org/10.2139/ssrn.7822418) — P1, prefilter 50, crossref_registration 2026-12-25, new

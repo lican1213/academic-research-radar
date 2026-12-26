@@ -1,10 +1,10 @@
-# Academic Research Radar — 2026-12-26T02:19:41.640573+00:00
+# Academic Research Radar — 2026-12-26T16:21:09.124576+00:00
 
-**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 9
+**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 8
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 476 records
+- crossref: ok; 16/16 queries; 477 records
 - arxiv: ok; 4/4 queries; 32 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 78 metadata rows
   - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale
@@ -28,5 +28,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Predictive Analytics for Drug Shortages: Integrating Pharmaceutical Manufacturing, Hospital Pharmacy Demand, and Supply Chain Resilience](https://doi.org/10.64483/2025221401) — P1, prefilter 50, crossref_registration 2026-12-25, new
-- [The nexus of Gen-AI capabilities, supply chain resilience, transparency and firm performance: a resource-based view perspective](https://doi.org/10.1108/ijlm-10-2025-0692) — P1, prefilter 50, crossref_registration 2026-12-24, new
+- [Who absorbs the cost of Trumpism? Institutional volatility, network liabilities and supplier resilience in global value chains](https://doi.org/10.1108/cpoib-07-2026-0197) — P1, prefilter 41, crossref_registration 2026-12-26, new

@@ -1,78 +1,46 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-26T02:22:24.221110+00:00",
-  "window_start": "2026-12-24T02:22:24.221110+00:00",
-  "run_id": "51883038151",
-  "head_sha": "9499c763ef806f8d11a844b974dd7c408f2fe6db",
+  "built_at": "2026-12-26T16:24:07.004722+00:00",
+  "window_start": "2026-12-24T16:24:07.004722+00:00",
+  "run_id": "51974465307",
+  "head_sha": "6226d159416ae0cb966c2f2272d58f39fe8d2911",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-26T02:19:40Z",
-  "latest_blob_sha": "ee9d510aa08db91884aac77db0c37ec21cabe8d5",
+  "scan_started_at": "2026-12-26T16:21:08Z",
+  "latest_blob_sha": "3e819ec7bbf25a65808fb218f1012e06785cd552",
   "current": {
-    "generated_at": "2026-12-26T02:19:41.640573+00:00",
+    "generated_at": "2026-12-26T16:21:09.124576+00:00",
     "status": "degraded",
     "since": "2026-12-23",
-    "scanned_candidates": 403,
-    "prefilter_pass_count": 9,
+    "scanned_candidates": 405,
+    "prefilter_pass_count": 8,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.64483/2025221401",
-        "title": "Predictive Analytics for Drug Shortages: Integrating Pharmaceutical Manufacturing, Hospital Pharmacy Demand, and Supply Chain Resilience",
+        "id": "doi:10.1108/cpoib-07-2026-0197",
+        "title": "Who absorbs the cost of Trumpism? Institutional volatility, network liabilities and supplier resilience in global value chains",
         "authors": [
-          "Barakat Shabib Faraj Al-Otaibi",
-          "Emad Nawar Motig Al-Otaibi"
+          "Umair Shafi Choksy",
+          "Yusuf Kurt"
         ],
-        "url": "https://doi.org/10.64483/2025221401",
-        "doi": "10.64483/2025221401",
+        "url": "https://doi.org/10.1108/cpoib-07-2026-0197",
+        "doi": "10.1108/cpoib-07-2026-0197",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Saudi Journal of Medicine and Public Health",
-        "type": "journal-article",
-        "published_at": "2025-12-31",
-        "metadata_created_at": "2026-12-25",
-        "event_at": "2026-12-25",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.64483/2025221401"
-        ]
-      },
-      {
-        "id": "doi:10.1108/ijlm-10-2025-0692",
-        "title": "The nexus of Gen-AI capabilities, supply chain resilience, transparency and firm performance: a resource-based view perspective",
-        "authors": [
-          "Hengky Latan",
-          "Charbel Jose Chiappetta Jabbour",
-          "Murad Ali",
-          "Ana Beatriz Lopes de Sousa Jabbour"
-        ],
-        "url": "https://doi.org/10.1108/ijlm-10-2025-0692",
-        "doi": "10.1108/ijlm-10-2025-0692",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "The International Journal of Logistics Management",
+        "venue": "Critical Perspectives on International Business",
         "type": "journal-article",
         "published_at": "2026-12-28",
-        "metadata_created_at": "2026-12-24",
-        "event_at": "2026-12-24",
+        "metadata_created_at": "2026-12-26",
+        "event_at": "2026-12-26",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.1108/ijlm-10-2025-0692"
-        ]
+        "prefilter_score": 41,
+        "change": "new"
       }
     ],
     "chinese_new_candidates": [],
@@ -83,7 +51,7 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 476,
+      "records": 477,
       "errors": []
     },
     "arxiv": {
@@ -558,20 +526,12 @@
       "url": "https://doi.org/10.1108/jadee-05-2026-0443"
     },
     {
-      "title": "Generative AI for Maritime Supply Chain Resilience under Geopolitical Uncertainty: A Scenario-Adaptive Fuzzy Cognitive Map Approach",
+      "title": "Generative AI for maritime supply chain resilience under geopolitical uncertainty: A scenario-adaptive fuzzy cognitive map approach",
       "project": "P1",
       "score": 50,
       "source": "crossref",
       "event_at": "2026-12-23",
       "url": "https://doi.org/10.1016/j.tranpol.2026.104648"
-    },
-    {
-      "title": "Predictive Analytics for Drug Shortages: Integrating Pharmaceutical Manufacturing, Hospital Pharmacy Demand, and Supply Chain Resilience",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-25",
-      "url": "https://doi.org/10.64483/2025221401"
     },
     {
       "title": "Sustainable Corporate Governance and Operational Flow: An Integrated Multi-axis Diagnostic for Supply Chain Resilience and Economic Sustainability",
@@ -582,17 +542,85 @@
       "url": "https://doi.org/10.2139/ssrn.7822418"
     },
     {
-      "title": "The nexus of Gen-AI capabilities, supply chain resilience, transparency and firm performance: a resource-based view perspective",
+      "title": "Who absorbs the cost of Trumpism? Institutional volatility, network liabilities and supplier resilience in global value chains",
       "project": "P1",
-      "score": 50,
+      "score": 41,
       "source": "crossref",
-      "event_at": "2026-12-24",
-      "url": "https://doi.org/10.1108/ijlm-10-2025-0692"
+      "event_at": "2026-12-26",
+      "url": "https://doi.org/10.1108/cpoib-07-2026-0197"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-26T02:19:41.640573+00:00",
+      "status": "degraded",
+      "since": "2026-12-23",
+      "scanned_candidates": 403,
+      "prefilter_pass_count": 9,
+      "data_commit": "6226d159416ae0cb966c2f2272d58f39fe8d2911",
+      "new_candidates": [
+        {
+          "id": "doi:10.64483/2025221401",
+          "title": "Predictive Analytics for Drug Shortages: Integrating Pharmaceutical Manufacturing, Hospital Pharmacy Demand, and Supply Chain Resilience",
+          "authors": [
+            "Barakat Shabib Faraj Al-Otaibi",
+            "Emad Nawar Motig Al-Otaibi"
+          ],
+          "url": "https://doi.org/10.64483/2025221401",
+          "doi": "10.64483/2025221401",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Saudi Journal of Medicine and Public Health",
+          "type": "journal-article",
+          "published_at": "2025-12-31",
+          "metadata_created_at": "2026-12-25",
+          "event_at": "2026-12-25",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.64483/2025221401"
+          ]
+        },
+        {
+          "id": "doi:10.1108/ijlm-10-2025-0692",
+          "title": "The nexus of Gen-AI capabilities, supply chain resilience, transparency and firm performance: a resource-based view perspective",
+          "authors": [
+            "Hengky Latan",
+            "Charbel Jose Chiappetta Jabbour",
+            "Murad Ali",
+            "Ana Beatriz Lopes de Sousa Jabbour"
+          ],
+          "url": "https://doi.org/10.1108/ijlm-10-2025-0692",
+          "doi": "10.1108/ijlm-10-2025-0692",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "The International Journal of Logistics Management",
+          "type": "journal-article",
+          "published_at": "2026-12-28",
+          "metadata_created_at": "2026-12-24",
+          "event_at": "2026-12-24",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.1108/ijlm-10-2025-0692"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-25T17:13:30.412743+00:00",
       "status": "degraded",
@@ -1059,46 +1087,6 @@
           "url_scope": "article_detail"
         }
       ],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-24T02:35:28.519292+00:00",
-      "status": "degraded",
-      "since": "2026-12-21",
-      "scanned_candidates": 356,
-      "prefilter_pass_count": 9,
-      "data_commit": "69261eea9439c171f66da17ac4f3aa1e1f4ab38b",
-      "new_candidates": [
-        {
-          "id": "doi:10.1016/j.tranpol.2026.104648",
-          "title": "Generative AI for Maritime Supply Chain Resilience under Geopolitical Uncertainty: A Scenario-Adaptive Fuzzy Cognitive Map Approach",
-          "authors": [
-            "Bingmei Gu",
-            "Yaqing Shu",
-            "Liqian Yang"
-          ],
-          "url": "https://doi.org/10.1016/j.tranpol.2026.104648",
-          "doi": "10.1016/j.tranpol.2026.104648",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Transport Policy",
-          "type": "journal-article",
-          "published_at": "2026-12-01",
-          "metadata_created_at": "2026-12-23",
-          "event_at": "2026-12-23",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.1016/j.tranpol.2026.104648"
-          ]
-        }
-      ],
-      "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }
   ],

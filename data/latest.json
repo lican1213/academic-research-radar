@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-25T17:13:30.412743+00:00",
+  "generated_at": "2026-12-26T02:19:41.640573+00:00",
   "status": "degraded",
-  "since": "2026-12-22",
+  "since": "2026-12-23",
   "source_status": {
     "crossref": {
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 479,
+      "records": 476,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 35,
+      "records": 32,
       "errors": []
     },
     "chinese_journals": {
@@ -45,7 +45,7 @@
           "journal": "经济研究",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-          "checked_at": "2026-12-25T17:13:30.412743+00:00",
+          "checked_at": "2026-12-26T02:19:41.640573+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -242,7 +242,7 @@
           "journal": "中国工业经济",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-          "checked_at": "2026-12-25T17:13:30.412743+00:00",
+          "checked_at": "2026-12-26T02:19:41.640573+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -411,7 +411,7 @@
           "journal": "管理世界",
           "source_kind": "catalog",
           "url": "https://www.cqvip.com/journal/95499X/95499X",
-          "checked_at": "2026-12-25T17:13:30.412743+00:00",
+          "checked_at": "2026-12-26T02:19:41.640573+00:00",
           "status": "catalog_only",
           "issue": "2026-11",
           "issue_date": null,
@@ -476,7 +476,7 @@
           "journal": "世界经济",
           "source_kind": "publisher",
           "url": "https://sjjj.magtech.com.cn/CN/home",
-          "checked_at": "2026-12-25T17:13:30.412743+00:00",
+          "checked_at": "2026-12-26T02:19:41.640573+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": "2026-12-10",
@@ -603,7 +603,7 @@
           "journal": "数量经济技术经济研究",
           "source_kind": "publisher",
           "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-          "checked_at": "2026-12-25T17:13:30.412743+00:00",
+          "checked_at": "2026-12-26T02:19:41.640573+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": null,
@@ -754,7 +754,7 @@
           "journal": "财经研究",
           "source_kind": "publisher",
           "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-          "checked_at": "2026-12-25T17:13:30.412743+00:00",
+          "checked_at": "2026-12-26T02:19:41.640573+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -934,7 +934,7 @@
           "journal": "金融研究",
           "source_kind": "publisher",
           "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-          "checked_at": "2026-12-25T17:13:30.412743+00:00",
+          "checked_at": "2026-12-26T02:19:41.640573+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": "2026-11-25",
@@ -1107,7 +1107,7 @@
           "journal": "国际贸易问题",
           "source_kind": "publisher",
           "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-25T17:13:30.412743+00:00",
+          "checked_at": "2026-12-26T02:19:41.640573+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1259,7 +1259,7 @@
           "journal": "世界经济研究",
           "source_kind": "publisher",
           "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-25T17:13:30.412743+00:00",
+          "checked_at": "2026-12-26T02:19:41.640573+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": null,
@@ -1417,8 +1417,8 @@
       }
     }
   },
-  "scanned_candidates": 411,
-  "prefilter_pass_count": 15,
+  "scanned_candidates": 403,
+  "prefilter_pass_count": 9,
   "prefilter_diagnostics": [
     {
       "title": "Machine learning-based two-path mechanism of government subsidies influencing enterprise value - - Innovation efficiency and patient capital perspective",
@@ -1437,14 +1437,6 @@
       "url": "https://doi.org/10.36096/ijbes.v8i8.1614"
     },
     {
-      "title": "Geopolitical Chokepoints and Supply Chain Resilience: A Dynamic Capabilities Perspective on Firm-Level Responses to Strait of Hormuz-Type Disruptions",
-      "project": "P1",
-      "score": 53,
-      "source": "crossref",
-      "event_at": "2026-12-22",
-      "url": "https://doi.org/10.24833/2949-639x-2026-2-16-96-117"
-    },
-    {
       "title": "ANALYZING SUPPLY CHAIN RESILIENCE STRATEGIES ADOPTED BY GHANAIAN AGRIBUSINESSES TO MITIGATE THE EFFECTS OF CONTEMPORARY GLOBAL DISRUPTIONS",
       "project": "P1",
       "score": 50,
@@ -1453,46 +1445,71 @@
       "url": "https://doi.org/10.63725/majaf.v7.i3.24"
     },
     {
-      "title": "Artificial intelligence and supply chain resilience in agriculture-related firms: the roles of production–sales coordination and data assetization",
+      "title": "Energy Digital Twins, Energy Poverty, and Supply Chain Resilience: Policy Implications for Solar PV Systems toward SDG 7",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-22",
-      "url": "https://doi.org/10.3389/fsufs.2026.2046787"
+      "event_at": "2026-12-25",
+      "url": "https://doi.org/10.53941/esrs.2027.100002"
     },
     {
-      "title": "Cybersecurity and Digital Supply Chain Resilience",
+      "title": "Fertiliser supply chain resilience under global price shocks: the role of import source concentration",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-22",
-      "url": "https://doi.org/10.4018/979-8-2600-2926-8.ch005"
+      "event_at": "2026-12-23",
+      "url": "https://doi.org/10.1108/jadee-05-2026-0443"
     },
     {
-      "title": "EFFECTIVE SOLUTIONS FOR SUPPLY CHAIN RESILIENCE UNDER CRITICAL DESTABILIZING FACTORS",
+      "title": "Generative AI for Maritime Supply Chain Resilience under Geopolitical Uncertainty: A Scenario-Adaptive Fuzzy Cognitive Map Approach",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-22",
-      "url": "https://doi.org/10.30525/2661-5150/2026-3-6"
+      "event_at": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.tranpol.2026.104648"
+    },
+    {
+      "title": "Predictive Analytics for Drug Shortages: Integrating Pharmaceutical Manufacturing, Hospital Pharmacy Demand, and Supply Chain Resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-25",
+      "url": "https://doi.org/10.64483/2025221401"
+    },
+    {
+      "title": "Sustainable Corporate Governance and Operational Flow: An Integrated Multi-axis Diagnostic for Supply Chain Resilience and Economic Sustainability",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-25",
+      "url": "https://doi.org/10.2139/ssrn.7822418"
+    },
+    {
+      "title": "The nexus of Gen-AI capabilities, supply chain resilience, transparency and firm performance: a resource-based view perspective",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-24",
+      "url": "https://doi.org/10.1108/ijlm-10-2025-0692"
     }
   ],
   "new_candidates": [
     {
-      "id": "doi:10.53941/esrs.2027.100002",
-      "title": "Energy Digital Twins, Energy Poverty, and Supply Chain Resilience: Policy Implications for Solar PV Systems toward SDG 7",
+      "id": "doi:10.64483/2025221401",
+      "title": "Predictive Analytics for Drug Shortages: Integrating Pharmaceutical Manufacturing, Hospital Pharmacy Demand, and Supply Chain Resilience",
       "authors": [
-        "Muhammad Irfan Latif"
+        "Barakat Shabib Faraj Al-Otaibi",
+        "Emad Nawar Motig Al-Otaibi"
       ],
-      "url": "https://doi.org/10.53941/esrs.2027.100002",
-      "doi": "10.53941/esrs.2027.100002",
+      "url": "https://doi.org/10.64483/2025221401",
+      "doi": "10.64483/2025221401",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "Earth Systems, Resources, and Sustainability",
+      "venue": "Saudi Journal of Medicine and Public Health",
       "type": "journal-article",
-      "published_at": "2026-12-25",
+      "published_at": "2025-12-31",
       "metadata_created_at": "2026-12-25",
       "event_at": "2026-12-25",
       "event_type": "crossref_registration",
@@ -1501,34 +1518,37 @@
       "eligible": true,
       "prefilter_score": 50,
       "alternate_ids": [
-        "doi:10.53941/esrs.2027.100002"
+        "doi:10.64483/2025221401"
       ],
       "change": "new"
     },
     {
-      "id": "doi:10.2139/ssrn.7822418",
-      "title": "Sustainable Corporate Governance and Operational Flow: An Integrated Multi-axis Diagnostic for Supply Chain Resilience and Economic Sustainability",
+      "id": "doi:10.1108/ijlm-10-2025-0692",
+      "title": "The nexus of Gen-AI capabilities, supply chain resilience, transparency and firm performance: a resource-based view perspective",
       "authors": [
-        "Cornelis John Fivaz"
+        "Hengky Latan",
+        "Charbel Jose Chiappetta Jabbour",
+        "Murad Ali",
+        "Ana Beatriz Lopes de Sousa Jabbour"
       ],
-      "url": "https://doi.org/10.2139/ssrn.7822418",
-      "doi": "10.2139/ssrn.7822418",
+      "url": "https://doi.org/10.1108/ijlm-10-2025-0692",
+      "doi": "10.1108/ijlm-10-2025-0692",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "",
-      "type": "posted-content",
-      "published_at": "2026-01-01",
-      "metadata_created_at": "2026-12-25",
-      "event_at": "2026-12-25",
+      "venue": "The International Journal of Logistics Management",
+      "type": "journal-article",
+      "published_at": "2026-12-28",
+      "metadata_created_at": "2026-12-24",
+      "event_at": "2026-12-24",
       "event_type": "crossref_registration",
       "version": "",
       "project": "P1",
       "eligible": true,
       "prefilter_score": 50,
       "alternate_ids": [
-        "doi:10.2139/ssrn.7822418"
+        "doi:10.1108/ijlm-10-2025-0692"
       ],
       "change": "new"
     }
@@ -1539,7 +1559,7 @@
       "journal": "经济研究",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-      "checked_at": "2026-12-25T17:13:30.412743+00:00",
+      "checked_at": "2026-12-26T02:19:41.640573+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -1736,7 +1756,7 @@
       "journal": "中国工业经济",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-      "checked_at": "2026-12-25T17:13:30.412743+00:00",
+      "checked_at": "2026-12-26T02:19:41.640573+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -1905,7 +1925,7 @@
       "journal": "管理世界",
       "source_kind": "catalog",
       "url": "https://www.cqvip.com/journal/95499X/95499X",
-      "checked_at": "2026-12-25T17:13:30.412743+00:00",
+      "checked_at": "2026-12-26T02:19:41.640573+00:00",
       "status": "catalog_only",
       "issue": "2026-11",
       "issue_date": null,
@@ -1970,7 +1990,7 @@
       "journal": "世界经济",
       "source_kind": "publisher",
       "url": "https://sjjj.magtech.com.cn/CN/home",
-      "checked_at": "2026-12-25T17:13:30.412743+00:00",
+      "checked_at": "2026-12-26T02:19:41.640573+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": "2026-12-10",
@@ -2097,7 +2117,7 @@
       "journal": "数量经济技术经济研究",
       "source_kind": "publisher",
       "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-      "checked_at": "2026-12-25T17:13:30.412743+00:00",
+      "checked_at": "2026-12-26T02:19:41.640573+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": null,
@@ -2248,7 +2268,7 @@
       "journal": "财经研究",
       "source_kind": "publisher",
       "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-      "checked_at": "2026-12-25T17:13:30.412743+00:00",
+      "checked_at": "2026-12-26T02:19:41.640573+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -2428,7 +2448,7 @@
       "journal": "金融研究",
       "source_kind": "publisher",
       "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-      "checked_at": "2026-12-25T17:13:30.412743+00:00",
+      "checked_at": "2026-12-26T02:19:41.640573+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": "2026-11-25",
@@ -2601,7 +2621,7 @@
       "journal": "国际贸易问题",
       "source_kind": "publisher",
       "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-25T17:13:30.412743+00:00",
+      "checked_at": "2026-12-26T02:19:41.640573+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2753,7 +2773,7 @@
       "journal": "世界经济研究",
       "source_kind": "publisher",
       "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-25T17:13:30.412743+00:00",
+      "checked_at": "2026-12-26T02:19:41.640573+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": null,

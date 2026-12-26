@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-25T17:13:30.412743+00:00
+# Academic Research Radar — 2026-12-26T02:19:41.640573+00:00
 
-**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 15
+**Status:** degraded; **New or changed candidates:** 2; **Metadata prefilter passes:** 9
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 479 records
-- arxiv: ok; 4/4 queries; 35 records
+- crossref: ok; 16/16 queries; 476 records
+- arxiv: ok; 4/4 queries; 32 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 78 metadata rows
   - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale
 - NCPSSD topic index: ok; 8/8 queries; 19 records
@@ -28,5 +28,5 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Energy Digital Twins, Energy Poverty, and Supply Chain Resilience: Policy Implications for Solar PV Systems toward SDG 7](https://doi.org/10.53941/esrs.2027.100002) — P1, prefilter 50, crossref_registration 2026-12-25, new
-- [Sustainable Corporate Governance and Operational Flow: An Integrated Multi-axis Diagnostic for Supply Chain Resilience and Economic Sustainability](https://doi.org/10.2139/ssrn.7822418) — P1, prefilter 50, crossref_registration 2026-12-25, new
+- [Predictive Analytics for Drug Shortages: Integrating Pharmaceutical Manufacturing, Hospital Pharmacy Demand, and Supply Chain Resilience](https://doi.org/10.64483/2025221401) — P1, prefilter 50, crossref_registration 2026-12-25, new
+- [The nexus of Gen-AI capabilities, supply chain resilience, transparency and firm performance: a resource-based view perspective](https://doi.org/10.1108/ijlm-10-2025-0692) — P1, prefilter 50, crossref_registration 2026-12-24, new

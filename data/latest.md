@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-26T16:21:09.124576+00:00
+# Academic Research Radar — 2026-12-27T01:28:59.014275+00:00
 
-**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 8
+**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 8
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 477 records
-- arxiv: ok; 4/4 queries; 32 records
+- crossref: ok; 16/16 queries; 473 records
+- arxiv: ok; 4/4 queries; 17 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 78 metadata rows
   - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale
 - NCPSSD topic index: ok; 8/8 queries; 19 records
@@ -28,4 +28,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Who absorbs the cost of Trumpism? Institutional volatility, network liabilities and supplier resilience in global value chains](https://doi.org/10.1108/cpoib-07-2026-0197) — P1, prefilter 41, crossref_registration 2026-12-26, new
+No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.

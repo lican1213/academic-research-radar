@@ -1,23 +1,102 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-27T01:31:58.115269+00:00",
-  "window_start": "2026-12-25T01:31:58.115269+00:00",
-  "run_id": "52038142538",
-  "head_sha": "a28185663940406342847f655dc094a6d7a2a373",
+  "built_at": "2026-12-27T17:00:07.320172+00:00",
+  "window_start": "2026-12-25T17:00:07.320172+00:00",
+  "run_id": "52141227188",
+  "head_sha": "3b90219ca3602a2a3c0e09d791d08d91ab70018d",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-27T01:28:58Z",
-  "latest_blob_sha": "13aefd5ebcba113b7a16c4eb1e13e0f674d40528",
+  "scan_started_at": "2026-12-27T16:57:19Z",
+  "latest_blob_sha": "622a3be6fa5816f8accc346a20d10b6e58a4204e",
   "current": {
-    "generated_at": "2026-12-27T01:28:59.014275+00:00",
+    "generated_at": "2026-12-27T16:57:19.731002+00:00",
     "status": "degraded",
     "since": "2026-12-24",
-    "scanned_candidates": 376,
-    "prefilter_pass_count": 8,
+    "scanned_candidates": 377,
+    "prefilter_pass_count": 10,
     "data_commit": null,
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "doi:10.36923/jcmi.v7i1.691",
+        "title": "Geopolitical Risk, Trade Fragmentation and Macroeconomic Stability: Evidence from G20 Economies",
+        "authors": [
+          "Sultan Khurram",
+          "Shahid Mehmood"
+        ],
+        "url": "https://doi.org/10.36923/jcmi.v7i1.691",
+        "doi": "10.36923/jcmi.v7i1.691",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Journal of Contemporary Macroeconomic Issues",
+        "type": "journal-article",
+        "published_at": "2026-12-27",
+        "metadata_created_at": "2026-12-27",
+        "event_at": "2026-12-27",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new"
+      },
+      {
+        "id": "doi:10.51903/jmi.v5i3.377",
+        "title": "Integrating Algorithmic Inventory Optimization and Supply Chain Resilience in Global Logistics",
+        "authors": [
+          "Miles Bennett",
+          "Chloe Spencer"
+        ],
+        "url": "https://doi.org/10.51903/jmi.v5i3.377",
+        "doi": "10.51903/jmi.v5i3.377",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Journal of Management and Informatics",
+        "type": "journal-article",
+        "published_at": "2026-12-27",
+        "metadata_created_at": "2026-12-27",
+        "event_at": "2026-12-27",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.51903/jmi.v5i3.377"
+        ]
+      },
+      {
+        "id": "doi:10.51903/jmi.v5i3.378",
+        "title": "Smart Inventory Management Analytics for Enhancing Operational Supply Chain Resilience",
+        "authors": [
+          "Julian Parker",
+          "Sophie Barrett"
+        ],
+        "url": "https://doi.org/10.51903/jmi.v5i3.378",
+        "doi": "10.51903/jmi.v5i3.378",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Journal of Management and Informatics",
+        "type": "journal-article",
+        "published_at": "2026-12-27",
+        "metadata_created_at": "2026-12-27",
+        "event_at": "2026-12-27",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.51903/jmi.v5i3.378"
+        ]
+      }
+    ],
     "chinese_new_candidates": [],
     "chinese_historical_backfill_leads": []
   },
@@ -26,7 +105,7 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 473,
+      "records": 475,
       "errors": []
     },
     "arxiv": {
@@ -493,12 +572,28 @@
       "url": "https://doi.org/10.53941/esrs.2027.100002"
     },
     {
-      "title": "Predictive Analytics for Drug Shortages: Integrating Pharmaceutical Manufacturing, Hospital Pharmacy Demand, and Supply Chain Resilience",
+      "title": "Geopolitical Risk, Trade Fragmentation and Macroeconomic Stability: Evidence from G20 Economies",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-25",
-      "url": "https://doi.org/10.64483/2025221401"
+      "event_at": "2026-12-27",
+      "url": "https://doi.org/10.36923/jcmi.v7i1.691"
+    },
+    {
+      "title": "Integrating Algorithmic Inventory Optimization and Supply Chain Resilience in Global Logistics",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-27",
+      "url": "https://doi.org/10.51903/jmi.v5i3.377"
+    },
+    {
+      "title": "Smart Inventory Management Analytics for Enhancing Operational Supply Chain Resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-27",
+      "url": "https://doi.org/10.51903/jmi.v5i3.378"
     },
     {
       "title": "Sustainable Corporate Governance and Operational Flow: An Integrated Multi-axis Diagnostic for Supply Chain Resilience and Economic Sustainability",
@@ -528,6 +623,17 @@
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-27T01:28:59.014275+00:00",
+      "status": "degraded",
+      "since": "2026-12-24",
+      "scanned_candidates": 376,
+      "prefilter_pass_count": 8,
+      "data_commit": "3b90219ca3602a2a3c0e09d791d08d91ab70018d",
+      "new_candidates": [],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-26T16:21:09.124576+00:00",
       "status": "degraded",
@@ -690,70 +796,6 @@
           "change": "new",
           "alternate_ids": [
             "doi:10.2139/ssrn.7822418"
-          ]
-        }
-      ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-25T02:32:09.482414+00:00",
-      "status": "degraded",
-      "since": "2026-12-22",
-      "scanned_candidates": 406,
-      "prefilter_pass_count": 13,
-      "data_commit": "b04047cb06ccd9910910c76e621a249d09b21dbb",
-      "new_candidates": [
-        {
-          "id": "doi:10.36096/ijbes.v8i8.1614",
-          "title": "Geopolitical Risks and Pharmaceutical Supply Chain Resilience in South Africa: Challenges and Strategic Responses",
-          "authors": [
-            "Tiisetso Aubrey Chuene"
-          ],
-          "url": "https://doi.org/10.36096/ijbes.v8i8.1614",
-          "doi": "10.36096/ijbes.v8i8.1614",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "International Journal of Business Ecosystem &amp; Strategy (2687-2293)",
-          "type": "journal-article",
-          "published_at": "2026-12-24",
-          "metadata_created_at": "2026-12-24",
-          "event_at": "2026-12-24",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 73,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.36096/ijbes.v8i8.1614"
-          ]
-        },
-        {
-          "id": "doi:10.63725/majaf.v7.i3.24",
-          "title": "ANALYZING SUPPLY CHAIN RESILIENCE STRATEGIES ADOPTED BY GHANAIAN AGRIBUSINESSES TO MITIGATE THE EFFECTS OF CONTEMPORARY GLOBAL DISRUPTIONS",
-          "authors": [
-            "Emmanuel Imuede Oyasor"
-          ],
-          "url": "https://doi.org/10.63725/majaf.v7.i3.24",
-          "doi": "10.63725/majaf.v7.i3.24",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Malete Journal of Accounting and Finance",
-          "type": "journal-article",
-          "published_at": "2026-12-24",
-          "metadata_created_at": "2026-12-24",
-          "event_at": "2026-12-24",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.63725/majaf.v7.i3.24"
           ]
         }
       ],

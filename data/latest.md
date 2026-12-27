@@ -1,10 +1,10 @@
-# Academic Research Radar — 2026-12-27T01:28:59.014275+00:00
+# Academic Research Radar — 2026-12-27T16:57:19.731002+00:00
 
-**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 8
+**Status:** degraded; **New or changed candidates:** 3; **Metadata prefilter passes:** 10
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 473 records
+- crossref: ok; 16/16 queries; 475 records
 - arxiv: ok; 4/4 queries; 17 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 78 metadata rows
   - Error: 管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale
@@ -28,4 +28,6 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.
+- [Geopolitical Risk, Trade Fragmentation and Macroeconomic Stability: Evidence from G20 Economies](https://doi.org/10.36923/jcmi.v7i1.691) — P1, prefilter 50, crossref_registration 2026-12-27, new
+- [Integrating Algorithmic Inventory Optimization and Supply Chain Resilience in Global Logistics](https://doi.org/10.51903/jmi.v5i3.377) — P1, prefilter 50, crossref_registration 2026-12-27, new
+- [Smart Inventory Management Analytics for Enhancing Operational Supply Chain Resilience](https://doi.org/10.51903/jmi.v5i3.378) — P1, prefilter 50, crossref_registration 2026-12-27, new

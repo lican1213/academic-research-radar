@@ -4057,5 +4057,77 @@
       "umairshafichoksy",
       "yusufkurt"
     ]
+  },
+  "doi:10.36923/jcmi.v7i1.691": {
+    "fingerprint": "ff92833ebc9fc086f7de",
+    "title_norm": "geopoliticalrisktradefragmentationandmacroeconomicstabilityevidencefromg20economies",
+    "version": "",
+    "doi": "10.36923/jcmi.v7i1.691",
+    "last_seen": "2026-12-27",
+    "emitted": true,
+    "author_keys": [
+      "shahidmehmood",
+      "sultankhurram"
+    ]
+  },
+  "title:geopoliticalrisktradefragmentationandmacroeconomicstabilityevidencefromg20economies": {
+    "fingerprint": "ff92833ebc9fc086f7de",
+    "title_norm": "geopoliticalrisktradefragmentationandmacroeconomicstabilityevidencefromg20economies",
+    "version": "",
+    "doi": "10.36923/jcmi.v7i1.691",
+    "last_seen": "2026-12-27",
+    "emitted": true,
+    "author_keys": [
+      "shahidmehmood",
+      "sultankhurram"
+    ]
+  },
+  "doi:10.51903/jmi.v5i3.377": {
+    "fingerprint": "24b3263548ae6c1f9036",
+    "title_norm": "integratingalgorithmicinventoryoptimizationandsupplychainresilienceingloballogistics",
+    "version": "",
+    "doi": "10.51903/jmi.v5i3.377",
+    "last_seen": "2026-12-27",
+    "emitted": true,
+    "author_keys": [
+      "chloespencer",
+      "milesbennett"
+    ]
+  },
+  "title:integratingalgorithmicinventoryoptimizationandsupplychainresilienceingloballogistics": {
+    "fingerprint": "24b3263548ae6c1f9036",
+    "title_norm": "integratingalgorithmicinventoryoptimizationandsupplychainresilienceingloballogistics",
+    "version": "",
+    "doi": "10.51903/jmi.v5i3.377",
+    "last_seen": "2026-12-27",
+    "emitted": true,
+    "author_keys": [
+      "chloespencer",
+      "milesbennett"
+    ]
+  },
+  "doi:10.51903/jmi.v5i3.378": {
+    "fingerprint": "050509777c2c0bfbb991",
+    "title_norm": "smartinventorymanagementanalyticsforenhancingoperationalsupplychainresilience",
+    "version": "",
+    "doi": "10.51903/jmi.v5i3.378",
+    "last_seen": "2026-12-27",
+    "emitted": true,
+    "author_keys": [
+      "julianparker",
+      "sophiebarrett"
+    ]
+  },
+  "title:smartinventorymanagementanalyticsforenhancingoperationalsupplychainresilience": {
+    "fingerprint": "050509777c2c0bfbb991",
+    "title_norm": "smartinventorymanagementanalyticsforenhancingoperationalsupplychainresilience",
+    "version": "",
+    "doi": "10.51903/jmi.v5i3.378",
+    "last_seen": "2026-12-27",
+    "emitted": true,
+    "author_keys": [
+      "julianparker",
+      "sophiebarrett"
+    ]
   }
 }

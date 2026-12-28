@@ -1,102 +1,23 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-27T17:00:07.320172+00:00",
-  "window_start": "2026-12-25T17:00:07.320172+00:00",
-  "run_id": "52141227188",
-  "head_sha": "3b90219ca3602a2a3c0e09d791d08d91ab70018d",
+  "built_at": "2026-12-28T02:11:54.755894+00:00",
+  "window_start": "2026-12-26T02:11:54.755894+00:00",
+  "run_id": "52207074965",
+  "head_sha": "ad045e5b56d09275a54bb605723afd6c7e1cc16a",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-27T16:57:19Z",
-  "latest_blob_sha": "622a3be6fa5816f8accc346a20d10b6e58a4204e",
+  "scan_started_at": "2026-12-28T02:07:31Z",
+  "latest_blob_sha": "621b31c2c7d4110829f1d4f8d995360dfbcdb983",
   "current": {
-    "generated_at": "2026-12-27T16:57:19.731002+00:00",
+    "generated_at": "2026-12-28T02:07:32.476480+00:00",
     "status": "degraded",
-    "since": "2026-12-24",
-    "scanned_candidates": 377,
-    "prefilter_pass_count": 10,
+    "since": "2026-12-25",
+    "scanned_candidates": 351,
+    "prefilter_pass_count": 7,
     "data_commit": null,
-    "new_candidates": [
-      {
-        "id": "doi:10.36923/jcmi.v7i1.691",
-        "title": "Geopolitical Risk, Trade Fragmentation and Macroeconomic Stability: Evidence from G20 Economies",
-        "authors": [
-          "Sultan Khurram",
-          "Shahid Mehmood"
-        ],
-        "url": "https://doi.org/10.36923/jcmi.v7i1.691",
-        "doi": "10.36923/jcmi.v7i1.691",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Journal of Contemporary Macroeconomic Issues",
-        "type": "journal-article",
-        "published_at": "2026-12-27",
-        "metadata_created_at": "2026-12-27",
-        "event_at": "2026-12-27",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new"
-      },
-      {
-        "id": "doi:10.51903/jmi.v5i3.377",
-        "title": "Integrating Algorithmic Inventory Optimization and Supply Chain Resilience in Global Logistics",
-        "authors": [
-          "Miles Bennett",
-          "Chloe Spencer"
-        ],
-        "url": "https://doi.org/10.51903/jmi.v5i3.377",
-        "doi": "10.51903/jmi.v5i3.377",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Journal of Management and Informatics",
-        "type": "journal-article",
-        "published_at": "2026-12-27",
-        "metadata_created_at": "2026-12-27",
-        "event_at": "2026-12-27",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.51903/jmi.v5i3.377"
-        ]
-      },
-      {
-        "id": "doi:10.51903/jmi.v5i3.378",
-        "title": "Smart Inventory Management Analytics for Enhancing Operational Supply Chain Resilience",
-        "authors": [
-          "Julian Parker",
-          "Sophie Barrett"
-        ],
-        "url": "https://doi.org/10.51903/jmi.v5i3.378",
-        "doi": "10.51903/jmi.v5i3.378",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Journal of Management and Informatics",
-        "type": "journal-article",
-        "published_at": "2026-12-27",
-        "metadata_created_at": "2026-12-27",
-        "event_at": "2026-12-27",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.51903/jmi.v5i3.378"
-        ]
-      }
-    ],
+    "new_candidates": [],
     "chinese_new_candidates": [],
     "chinese_historical_backfill_leads": []
   },
@@ -105,15 +26,17 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 475,
+      "records": 473,
       "errors": []
     },
     "arxiv": {
-      "status": "ok",
-      "queries_ok": 4,
+      "status": "degraded",
+      "queries_ok": 3,
       "queries_total": 4,
-      "records": 17,
-      "errors": []
+      "records": 0,
+      "errors": [
+        "all:patent AND (all:embedding OR all:semantic): TimeoutError: The read operation timed out"
+      ]
     },
     "chinese_journals": {
       "status": "degraded",
@@ -121,7 +44,7 @@
       "queries_total": 9,
       "records": 78,
       "errors": [
-        "管理世界: catalog_only (issue_visible_but_articles_not_verified); RSS=stale"
+        "管理世界: stale_index (catalog_regressed); RSS=stale"
       ],
       "article_level_ok": 8,
       "article_level_total": 9,
@@ -228,15 +151,12 @@
     },
     {
       "journal": "管理世界",
-      "issue": "2026-11",
+      "issue": "2026-10",
       "last_known_issue": "2026-11",
-      "status": "catalog_only",
-      "coverage_kind": "issue_only",
+      "status": "stale_index",
       "source_kind": "catalog",
-      "url": "https://www.cqvip.com/journal/95499X/95499X",
-      "article_link_count": 0,
-      "issue_metadata_count": 0,
-      "reason": "issue_visible_but_articles_not_verified",
+      "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
+      "reason": "catalog_regressed",
       "source_attempts": [
         {
           "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
@@ -245,9 +165,8 @@
         },
         {
           "url": "https://www.cqvip.com/journal/95499X/95499X",
-          "status": "verified_issue_only",
-          "issue": "2026-11",
-          "row_count": 0
+          "status": "failed",
+          "error": "ValueError: index_current_issue_not_verified"
         },
         {
           "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
@@ -540,30 +459,6 @@
   ],
   "prefilter_diagnostics": [
     {
-      "title": "Machine learning-based two-path mechanism of government subsidies influencing enterprise value - - Innovation efficiency and patient capital perspective",
-      "project": "P0",
-      "score": 45,
-      "source": "crossref",
-      "event_at": "2026-12-24",
-      "url": "https://doi.org/10.1145/3849106.3849107"
-    },
-    {
-      "title": "Geopolitical Risks and Pharmaceutical Supply Chain Resilience in South Africa: Challenges and Strategic Responses",
-      "project": "P1",
-      "score": 73,
-      "source": "crossref",
-      "event_at": "2026-12-24",
-      "url": "https://doi.org/10.36096/ijbes.v8i8.1614"
-    },
-    {
-      "title": "ANALYZING SUPPLY CHAIN RESILIENCE STRATEGIES ADOPTED BY GHANAIAN AGRIBUSINESSES TO MITIGATE THE EFFECTS OF CONTEMPORARY GLOBAL DISRUPTIONS",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-24",
-      "url": "https://doi.org/10.63725/majaf.v7.i3.24"
-    },
-    {
       "title": "Energy Digital Twins, Energy Poverty, and Supply Chain Resilience: Policy Implications for Solar PV Systems toward SDG 7",
       "project": "P1",
       "score": 50,
@@ -588,6 +483,14 @@
       "url": "https://doi.org/10.51903/jmi.v5i3.377"
     },
     {
+      "title": "Predictive Analytics for Drug Shortages: Integrating Pharmaceutical Manufacturing, Hospital Pharmacy Demand, and Supply Chain Resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-25",
+      "url": "https://doi.org/10.64483/2025221401"
+    },
+    {
       "title": "Smart Inventory Management Analytics for Enhancing Operational Supply Chain Resilience",
       "project": "P1",
       "score": 50,
@@ -604,14 +507,6 @@
       "url": "https://doi.org/10.2139/ssrn.7822418"
     },
     {
-      "title": "The nexus of Gen-AI capabilities, supply chain resilience, transparency and firm performance: a resource-based view perspective",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-24",
-      "url": "https://doi.org/10.1108/ijlm-10-2025-0692"
-    },
-    {
       "title": "Who absorbs the cost of Trumpism? Institutional volatility, network liabilities and supplier resilience in global value chains",
       "project": "P1",
       "score": 41,
@@ -623,6 +518,96 @@
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-27T16:57:19.731002+00:00",
+      "status": "degraded",
+      "since": "2026-12-24",
+      "scanned_candidates": 377,
+      "prefilter_pass_count": 10,
+      "data_commit": "ad045e5b56d09275a54bb605723afd6c7e1cc16a",
+      "new_candidates": [
+        {
+          "id": "doi:10.36923/jcmi.v7i1.691",
+          "title": "Geopolitical Risk, Trade Fragmentation and Macroeconomic Stability: Evidence from G20 Economies",
+          "authors": [
+            "Sultan Khurram",
+            "Shahid Mehmood"
+          ],
+          "url": "https://doi.org/10.36923/jcmi.v7i1.691",
+          "doi": "10.36923/jcmi.v7i1.691",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Journal of Contemporary Macroeconomic Issues",
+          "type": "journal-article",
+          "published_at": "2026-12-27",
+          "metadata_created_at": "2026-12-27",
+          "event_at": "2026-12-27",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new"
+        },
+        {
+          "id": "doi:10.51903/jmi.v5i3.377",
+          "title": "Integrating Algorithmic Inventory Optimization and Supply Chain Resilience in Global Logistics",
+          "authors": [
+            "Miles Bennett",
+            "Chloe Spencer"
+          ],
+          "url": "https://doi.org/10.51903/jmi.v5i3.377",
+          "doi": "10.51903/jmi.v5i3.377",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Journal of Management and Informatics",
+          "type": "journal-article",
+          "published_at": "2026-12-27",
+          "metadata_created_at": "2026-12-27",
+          "event_at": "2026-12-27",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.51903/jmi.v5i3.377"
+          ]
+        },
+        {
+          "id": "doi:10.51903/jmi.v5i3.378",
+          "title": "Smart Inventory Management Analytics for Enhancing Operational Supply Chain Resilience",
+          "authors": [
+            "Julian Parker",
+            "Sophie Barrett"
+          ],
+          "url": "https://doi.org/10.51903/jmi.v5i3.378",
+          "doi": "10.51903/jmi.v5i3.378",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Journal of Management and Informatics",
+          "type": "journal-article",
+          "published_at": "2026-12-27",
+          "metadata_created_at": "2026-12-27",
+          "event_at": "2026-12-27",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.51903/jmi.v5i3.378"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-27T01:28:59.014275+00:00",
       "status": "degraded",
@@ -732,70 +717,6 @@
           "change": "new",
           "alternate_ids": [
             "doi:10.1108/ijlm-10-2025-0692"
-          ]
-        }
-      ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-25T17:13:30.412743+00:00",
-      "status": "degraded",
-      "since": "2026-12-22",
-      "scanned_candidates": 411,
-      "prefilter_pass_count": 15,
-      "data_commit": "9499c763ef806f8d11a844b974dd7c408f2fe6db",
-      "new_candidates": [
-        {
-          "id": "doi:10.53941/esrs.2027.100002",
-          "title": "Energy Digital Twins, Energy Poverty, and Supply Chain Resilience: Policy Implications for Solar PV Systems toward SDG 7",
-          "authors": [
-            "Muhammad Irfan Latif"
-          ],
-          "url": "https://doi.org/10.53941/esrs.2027.100002",
-          "doi": "10.53941/esrs.2027.100002",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Earth Systems, Resources, and Sustainability",
-          "type": "journal-article",
-          "published_at": "2026-12-25",
-          "metadata_created_at": "2026-12-25",
-          "event_at": "2026-12-25",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.53941/esrs.2027.100002"
-          ]
-        },
-        {
-          "id": "doi:10.2139/ssrn.7822418",
-          "title": "Sustainable Corporate Governance and Operational Flow: An Integrated Multi-axis Diagnostic for Supply Chain Resilience and Economic Sustainability",
-          "authors": [
-            "Cornelis John Fivaz"
-          ],
-          "url": "https://doi.org/10.2139/ssrn.7822418",
-          "doi": "10.2139/ssrn.7822418",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "",
-          "type": "posted-content",
-          "published_at": "2026-01-01",
-          "metadata_created_at": "2026-12-25",
-          "event_at": "2026-12-25",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.2139/ssrn.7822418"
           ]
         }
       ],

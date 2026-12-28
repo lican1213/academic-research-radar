@@ -4129,5 +4129,119 @@
       "julianparker",
       "sophiebarrett"
     ]
+  },
+  "doi:10.3390/su0004619563": {
+    "fingerprint": "ba431739d633982da031",
+    "title_norm": "patientcapitalandbusinessmodelinnovationevidencefromchineselistedfirms",
+    "version": "",
+    "doi": "10.3390/su0004619563",
+    "last_seen": "2026-12-28",
+    "emitted": true,
+    "author_keys": [
+      "bitongwang",
+      "jinsongzhang"
+    ]
+  },
+  "title:patientcapitalandbusinessmodelinnovationevidencefromchineselistedfirms": {
+    "fingerprint": "ba431739d633982da031",
+    "title_norm": "patientcapitalandbusinessmodelinnovationevidencefromchineselistedfirms",
+    "version": "",
+    "doi": "10.3390/su0004619563",
+    "last_seen": "2026-12-28",
+    "emitted": true,
+    "author_keys": [
+      "bitongwang",
+      "jinsongzhang"
+    ]
+  },
+  "doi:10.55248/gengpi.07.1226.43031": {
+    "fingerprint": "ad874723807dc60d55cc",
+    "title_norm": "probonopatentandtrademarkclinicsbridgingtheproceduraljusticegapinmodernintellectualpropertysystems",
+    "version": "",
+    "doi": "10.55248/gengpi.07.1226.43031",
+    "last_seen": "2026-12-28",
+    "emitted": true,
+    "author_keys": [
+      "chandanpattanaik",
+      "debasiskumarpadhy"
+    ]
+  },
+  "title:probonopatentandtrademarkclinicsbridgingtheproceduraljusticegapinmodernintellectualpropertysystems": {
+    "fingerprint": "ad874723807dc60d55cc",
+    "title_norm": "probonopatentandtrademarkclinicsbridgingtheproceduraljusticegapinmodernintellectualpropertysystems",
+    "version": "",
+    "doi": "10.55248/gengpi.07.1226.43031",
+    "last_seen": "2026-12-28",
+    "emitted": true,
+    "author_keys": [
+      "chandanpattanaik",
+      "debasiskumarpadhy"
+    ]
+  },
+  "doi:10.71426/jmt.v3.i2.pp545-553": {
+    "fingerprint": "25dad46515ae05d5da3c",
+    "title_norm": "machinelearningandpredictiveanalyticsfordemandforecastinginventoryoptimizationandsupplychainresilience",
+    "version": "",
+    "doi": "10.71426/jmt.v3.i2.pp545-553",
+    "last_seen": "2026-12-28",
+    "emitted": true,
+    "author_keys": [
+      "gunasekharsajja"
+    ]
+  },
+  "title:machinelearningandpredictiveanalyticsfordemandforecastinginventoryoptimizationandsupplychainresilience": {
+    "fingerprint": "25dad46515ae05d5da3c",
+    "title_norm": "machinelearningandpredictiveanalyticsfordemandforecastinginventoryoptimizationandsupplychainresilience",
+    "version": "",
+    "doi": "10.71426/jmt.v3.i2.pp545-553",
+    "last_seen": "2026-12-28",
+    "emitted": true,
+    "author_keys": [
+      "gunasekharsajja"
+    ]
+  },
+  "doi:10.63125/mwze5x08": {
+    "fingerprint": "190e3ed97584777ca2fd",
+    "title_norm": "predictiveaiasasupplychainresilienceresourceexaminingdisruptionreadinessanderpuseinusfirmsthroughthetasktechnologyfitmode",
+    "version": "",
+    "doi": "10.63125/mwze5x08",
+    "last_seen": "2026-12-28",
+    "emitted": true,
+    "author_keys": [
+      "mdshahrearamin"
+    ]
+  },
+  "title:predictiveaiasasupplychainresilienceresourceexaminingdisruptionreadinessanderpuseinusfirmsthroughthetasktechnologyfitmode": {
+    "fingerprint": "190e3ed97584777ca2fd",
+    "title_norm": "predictiveaiasasupplychainresilienceresourceexaminingdisruptionreadinessanderpuseinusfirmsthroughthetasktechnologyfitmode",
+    "version": "",
+    "doi": "10.63125/mwze5x08",
+    "last_seen": "2026-12-28",
+    "emitted": true,
+    "author_keys": [
+      "mdshahrearamin"
+    ]
+  },
+  "doi:10.68099/gdvja840": {
+    "fingerprint": "3a373073d4daa02a1130",
+    "title_norm": "theintegrationofdigitaltradefinanceandsustainablesupplychainresilienceasystematicreviewofpostdisruptionstrategies",
+    "version": "",
+    "doi": "10.68099/gdvja840",
+    "last_seen": "2026-12-28",
+    "emitted": true,
+    "author_keys": [
+      "yoavyosipovich"
+    ]
+  },
+  "title:theintegrationofdigitaltradefinanceandsustainablesupplychainresilienceasystematicreviewofpostdisruptionstrategies": {
+    "fingerprint": "3a373073d4daa02a1130",
+    "title_norm": "theintegrationofdigitaltradefinanceandsustainablesupplychainresilienceasystematicreviewofpostdisruptionstrategies",
+    "version": "",
+    "doi": "10.68099/gdvja840",
+    "last_seen": "2026-12-28",
+    "emitted": true,
+    "author_keys": [
+      "yoavyosipovich"
+    ]
   }
 }

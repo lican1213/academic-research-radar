@@ -1,29 +1,27 @@
 {
-  "generated_at": "2026-12-28T02:07:32.476480+00:00",
-  "status": "degraded",
+  "generated_at": "2026-12-28T20:48:46.383910+00:00",
+  "status": "ok",
   "since": "2026-12-25",
   "source_status": {
     "crossref": {
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 473,
+      "records": 475,
       "errors": []
     },
     "arxiv": {
-      "status": "degraded",
-      "queries_ok": 3,
+      "status": "ok",
+      "queries_ok": 4,
       "queries_total": 4,
       "records": 0,
-      "errors": [
-        "all:patent AND (all:embedding OR all:semantic): TimeoutError: The read operation timed out"
-      ]
+      "errors": []
     },
     "chinese_journals": {
-      "status": "degraded",
-      "queries_ok": 8,
+      "status": "ok",
+      "queries_ok": 9,
       "queries_total": 9,
-      "article_level_ok": 8,
+      "article_level_ok": 9,
       "article_level_total": 9,
       "rss_health": "degraded",
       "rss_failed_journals": [
@@ -38,16 +36,14 @@
         "世界经济",
         "数量经济技术经济研究"
       ],
-      "records": 78,
-      "errors": [
-        "管理世界: stale_index (catalog_regressed); RSS=stale"
-      ],
+      "records": 108,
+      "errors": [],
       "journals": {
         "economic_research": {
           "journal": "经济研究",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-          "checked_at": "2026-12-28T02:07:32.476480+00:00",
+          "checked_at": "2026-12-28T20:48:46.383910+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -244,7 +240,7 @@
           "journal": "中国工业经济",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-          "checked_at": "2026-12-28T02:07:32.476480+00:00",
+          "checked_at": "2026-12-28T20:48:46.383910+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -412,33 +408,401 @@
         "management_world": {
           "journal": "管理世界",
           "source_kind": "catalog",
-          "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
-          "checked_at": "2026-12-28T02:07:32.476480+00:00",
-          "status": "stale_index",
-          "issue": "2026-10",
+          "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
+          "checked_at": "2026-12-28T20:48:46.383910+00:00",
+          "status": "ok",
+          "issue": "2026-11",
           "issue_date": null,
-          "article_count": 0,
+          "article_count": 30,
           "last_known_issue": "2026-11",
-          "article_snapshot": [],
+          "article_snapshot": [
+            {
+              "title": "面向国家重大战略需求的有组织科研管理经验探索——以管理科学为例",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "中国式现代化与中国经济管理自主知识体系建构",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "中国省以下增值税分税的模式与成因研究",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "中国制造业企业全要素生产率的估计改进与驱动力分析",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "自愿参保原则与城职保扩面困境：再分配效应对灵活就业人员参保行为的影响",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "服务业深化、通缩风险与货币政策的非对称效应",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "货币政策冲击、央行沟通与企业宏观经济感知",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "适度规模经营：提升粮食全要素生产率的中国方案",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "高标准农田建设、资本深化与粮食增产",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "数智化背景下人与智能体混合劳动力研究——基于角色融合视角",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011010&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "新创高技术企业新产品如何赢得客户信任？——基于天通瑞宏的案例研究",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011011&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "重塑分析式营销的生成式人工智能营销框架",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011012&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "翻译视角下地方非遗赋能区域经济模式研究——评《非物质文化遗产的产业化与多维创新发展路径》",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011013&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "数字化时代红色旅游资源管理与思政育人融合发展——评《数字化赋能红色旅游资源与思政育人融合发展》",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011014&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "数字经济核心产业创新生态系统的结构、共生与效率：基于产业组织理论视角——评《数字经济核心产业创新生态系统研究》",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011015&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "面向国家重大战略需求的有组织科研管理经验探索——以管理科学为例",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011001&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "中国式现代化与中国经济管理自主知识体系建构",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011002&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "中国省以下增值税分税的模式与成因研究",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011003&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "中国制造业企业全要素生产率的估计改进与驱动力分析",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011004&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "自愿参保原则与城职保扩面困境：再分配效应对灵活就业人员参保行为的影响",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011005&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "服务业深化、通缩风险与货币政策的非对称效应",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011006&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "货币政策冲击、央行沟通与企业宏观经济感知",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011007&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "适度规模经营：提升粮食全要素生产率的中国方案",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011008&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "高标准农田建设、资本深化与粮食增产",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011009&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "数智化背景下人与智能体混合劳动力研究——基于角色融合视角",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011010&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "新创高技术企业新产品如何赢得客户信任？——基于天通瑞宏的案例研究",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011011&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "重塑分析式营销的生成式人工智能营销框架",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011012&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "翻译视角下地方非遗赋能区域经济模式研究——评《非物质文化遗产的产业化与多维创新发展路径》",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011013&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "数字化时代红色旅游资源管理与思政育人融合发展——评《数字化赋能红色旅游资源与思政育人融合发展》",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011014&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            },
+            {
+              "title": "数字经济核心产业创新生态系统的结构、共生与效率：基于产业组织理论视角——评《数字经济核心产业创新生态系统研究》",
+              "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011015&type=journalArticle&nav=1&langType=1",
+              "toc_online_at": null,
+              "issue": "2026-11",
+              "url_scope": "article_detail",
+              "doi": null,
+              "published_at": null,
+              "date_verified": false,
+              "link_verified": false,
+              "role": "current_issue"
+            }
+          ],
           "source_attempts": [
             {
               "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
-              "status": "stale_index",
-              "issue": "2026-10"
+              "status": "parsed_rows",
+              "issue": "2026-11",
+              "row_count": 15
             },
             {
               "url": "https://www.cqvip.com/journal/95499X/95499X",
-              "status": "failed",
-              "error": "ValueError: index_current_issue_not_verified"
+              "status": "verified_issue_only",
+              "issue": "2026-11",
+              "row_count": 0
             },
             {
               "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
-              "status": "stale_index",
-              "issue": "2026-10"
+              "status": "parsed_rows",
+              "issue": "2026-11",
+              "row_count": 30
             }
           ],
           "primary_url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
-          "reason": "catalog_regressed",
+          "recovered_via_alternate": true,
+          "article_link_count": 30,
+          "issue_metadata_count": 30,
+          "coverage_kind": "issue_bound_links",
+          "source_quality_note": "alternate_source_used_or_primary_degraded",
           "rss": {
             "source": "wanfang_rss",
             "url": "https://apps.wanfangdata.com.cn/perios/rss/glsj",
@@ -471,7 +835,7 @@
           "journal": "世界经济",
           "source_kind": "publisher",
           "url": "https://sjjj.magtech.com.cn/CN/home",
-          "checked_at": "2026-12-28T02:07:32.476480+00:00",
+          "checked_at": "2026-12-28T20:48:46.383910+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": "2026-12-10",
@@ -598,7 +962,7 @@
           "journal": "数量经济技术经济研究",
           "source_kind": "publisher",
           "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-          "checked_at": "2026-12-28T02:07:32.476480+00:00",
+          "checked_at": "2026-12-28T20:48:46.383910+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": null,
@@ -749,7 +1113,7 @@
           "journal": "财经研究",
           "source_kind": "publisher",
           "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-          "checked_at": "2026-12-28T02:07:32.476480+00:00",
+          "checked_at": "2026-12-28T20:48:46.383910+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -929,7 +1293,7 @@
           "journal": "金融研究",
           "source_kind": "publisher",
           "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-          "checked_at": "2026-12-28T02:07:32.476480+00:00",
+          "checked_at": "2026-12-28T20:48:46.383910+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": "2026-11-25",
@@ -1102,7 +1466,7 @@
           "journal": "国际贸易问题",
           "source_kind": "publisher",
           "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-28T02:07:32.476480+00:00",
+          "checked_at": "2026-12-28T20:48:46.383910+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1254,7 +1618,7 @@
           "journal": "世界经济研究",
           "source_kind": "publisher",
           "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2026-12-28T02:07:32.476480+00:00",
+          "checked_at": "2026-12-28T20:48:46.383910+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": null,
@@ -1412,9 +1776,25 @@
       }
     }
   },
-  "scanned_candidates": 351,
-  "prefilter_pass_count": 7,
+  "scanned_candidates": 365,
+  "prefilter_pass_count": 11,
   "prefilter_diagnostics": [
+    {
+      "title": "Patient Capital and Business Model Innovation: Evidence from Chinese Listed Firms",
+      "project": "P0",
+      "score": 45,
+      "source": "crossref",
+      "event_at": "2026-12-28",
+      "url": "https://doi.org/10.3390/su0004619563"
+    },
+    {
+      "title": "Pro Bono Patent and Trademark Clinics: Bridging the Procedural Justice Gap in Modern Intellectual Property Systems",
+      "project": "P0",
+      "score": 42,
+      "source": "crossref",
+      "event_at": "2026-12-28",
+      "url": "https://doi.org/10.55248/gengpi.07.1226.43031"
+    },
     {
       "title": "Energy Digital Twins, Energy Poverty, and Supply Chain Resilience: Policy Implications for Solar PV Systems toward SDG 7",
       "project": "P1",
@@ -1440,12 +1820,20 @@
       "url": "https://doi.org/10.51903/jmi.v5i3.377"
     },
     {
-      "title": "Predictive Analytics for Drug Shortages: Integrating Pharmaceutical Manufacturing, Hospital Pharmacy Demand, and Supply Chain Resilience",
+      "title": "Machine Learning and Predictive Analytics for Demand Forecasting Inventory Optimization and Supply Chain Resilience",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-25",
-      "url": "https://doi.org/10.64483/2025221401"
+      "event_at": "2026-12-28",
+      "url": "https://doi.org/10.71426/jmt.v3.i2.pp545-553"
+    },
+    {
+      "title": "Predictive AI as A Supply Chain Resilience Resource: Examining Disruption Readiness and ERP Use in U.S. Firms Through the Task-Technology Fit Mode",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-28",
+      "url": "https://doi.org/10.63125/mwze5x08"
     },
     {
       "title": "Smart Inventory Management Analytics for Enhancing Operational Supply Chain Resilience",
@@ -1464,22 +1852,157 @@
       "url": "https://doi.org/10.2139/ssrn.7822418"
     },
     {
-      "title": "Who absorbs the cost of Trumpism? Institutional volatility, network liabilities and supplier resilience in global value chains",
+      "title": "The Integration of Digital Trade Finance and Sustainable Supply Chain Resilience: A Systematic Review of Post-Disruption Strategies",
       "project": "P1",
-      "score": 41,
+      "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-26",
-      "url": "https://doi.org/10.1108/cpoib-07-2026-0197"
+      "event_at": "2026-12-28",
+      "url": "https://doi.org/10.68099/gdvja840"
     }
   ],
-  "new_candidates": [],
+  "new_candidates": [
+    {
+      "id": "doi:10.3390/su0004619563",
+      "title": "Patient Capital and Business Model Innovation: Evidence from Chinese Listed Firms",
+      "authors": [
+        "Jinsong Zhang",
+        "Bitong Wang"
+      ],
+      "url": "https://doi.org/10.3390/su0004619563",
+      "doi": "10.3390/su0004619563",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Sustainability",
+      "type": "journal-article",
+      "published_at": "2026-12-26",
+      "metadata_created_at": "2026-12-28",
+      "event_at": "2026-12-28",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P0",
+      "eligible": true,
+      "prefilter_score": 45,
+      "change": "new"
+    },
+    {
+      "id": "doi:10.55248/gengpi.07.1226.43031",
+      "title": "Pro Bono Patent and Trademark Clinics: Bridging the Procedural Justice Gap in Modern Intellectual Property Systems",
+      "authors": [
+        "Debasis Kumar Padhy",
+        "Chandan Pattanaik"
+      ],
+      "url": "https://doi.org/10.55248/gengpi.07.1226.43031",
+      "doi": "10.55248/gengpi.07.1226.43031",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "International Journal of Research Publication and Reviews",
+      "type": "journal-article",
+      "published_at": "2026-12-23",
+      "metadata_created_at": "2026-12-28",
+      "event_at": "2026-12-28",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P0",
+      "eligible": true,
+      "prefilter_score": 42,
+      "alternate_ids": [
+        "doi:10.55248/gengpi.07.1226.43031"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.71426/jmt.v3.i2.pp545-553",
+      "title": "Machine Learning and Predictive Analytics for Demand Forecasting Inventory Optimization and Supply Chain Resilience",
+      "authors": [
+        "Guna Sekhar Sajja"
+      ],
+      "url": "https://doi.org/10.71426/jmt.v3.i2.pp545-553",
+      "doi": "10.71426/jmt.v3.i2.pp545-553",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Journal of Modern Technology",
+      "type": "journal-article",
+      "published_at": "2026-12-27",
+      "metadata_created_at": "2026-12-28",
+      "event_at": "2026-12-28",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.71426/jmt.v3.i2.pp545-553"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.63125/mwze5x08",
+      "title": "Predictive AI as A Supply Chain Resilience Resource: Examining Disruption Readiness and ERP Use in U.S. Firms Through the Task-Technology Fit Mode",
+      "authors": [
+        "Md Shahrear Amin"
+      ],
+      "url": "https://doi.org/10.63125/mwze5x08",
+      "doi": "10.63125/mwze5x08",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "American Journal of Data Science and Analytics",
+      "type": "journal-article",
+      "published_at": "2025-12-01",
+      "metadata_created_at": "2026-12-28",
+      "event_at": "2026-12-28",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.63125/mwze5x08"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.68099/gdvja840",
+      "title": "The Integration of Digital Trade Finance and Sustainable Supply Chain Resilience: A Systematic Review of Post-Disruption Strategies",
+      "authors": [
+        "Yoav Yosipovich"
+      ],
+      "url": "https://doi.org/10.68099/gdvja840",
+      "doi": "10.68099/gdvja840",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "International Journal of Applied Business and Management Studies",
+      "type": "journal-article",
+      "published_at": "2026-12-21",
+      "metadata_created_at": "2026-12-28",
+      "event_at": "2026-12-28",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.68099/gdvja840"
+      ],
+      "change": "new"
+    }
+  ],
   "note": "Metadata candidates only; verify paper content and bibliographic dates at primary sources. Chinese catalog first_seen is NOT publication date; incomplete catalogs require manual checking.",
   "chinese_journals": {
     "economic_research": {
       "journal": "经济研究",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-      "checked_at": "2026-12-28T02:07:32.476480+00:00",
+      "checked_at": "2026-12-28T20:48:46.383910+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -1676,7 +2199,7 @@
       "journal": "中国工业经济",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-      "checked_at": "2026-12-28T02:07:32.476480+00:00",
+      "checked_at": "2026-12-28T20:48:46.383910+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -1844,33 +2367,401 @@
     "management_world": {
       "journal": "管理世界",
       "source_kind": "catalog",
-      "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
-      "checked_at": "2026-12-28T02:07:32.476480+00:00",
-      "status": "stale_index",
-      "issue": "2026-10",
+      "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
+      "checked_at": "2026-12-28T20:48:46.383910+00:00",
+      "status": "ok",
+      "issue": "2026-11",
       "issue_date": null,
-      "article_count": 0,
+      "article_count": 30,
       "last_known_issue": "2026-11",
-      "article_snapshot": [],
+      "article_snapshot": [
+        {
+          "title": "面向国家重大战略需求的有组织科研管理经验探索——以管理科学为例",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "中国式现代化与中国经济管理自主知识体系建构",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "中国省以下增值税分税的模式与成因研究",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "中国制造业企业全要素生产率的估计改进与驱动力分析",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "自愿参保原则与城职保扩面困境：再分配效应对灵活就业人员参保行为的影响",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "服务业深化、通缩风险与货币政策的非对称效应",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "货币政策冲击、央行沟通与企业宏观经济感知",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "适度规模经营：提升粮食全要素生产率的中国方案",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "高标准农田建设、资本深化与粮食增产",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "数智化背景下人与智能体混合劳动力研究——基于角色融合视角",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011010&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "新创高技术企业新产品如何赢得客户信任？——基于天通瑞宏的案例研究",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011011&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "重塑分析式营销的生成式人工智能营销框架",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011012&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "翻译视角下地方非遗赋能区域经济模式研究——评《非物质文化遗产的产业化与多维创新发展路径》",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011013&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "数字化时代红色旅游资源管理与思政育人融合发展——评《数字化赋能红色旅游资源与思政育人融合发展》",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011014&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "数字经济核心产业创新生态系统的结构、共生与效率：基于产业组织理论视角——评《数字经济核心产业创新生态系统研究》",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011015&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "面向国家重大战略需求的有组织科研管理经验探索——以管理科学为例",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011001&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "中国式现代化与中国经济管理自主知识体系建构",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011002&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "中国省以下增值税分税的模式与成因研究",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011003&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "中国制造业企业全要素生产率的估计改进与驱动力分析",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011004&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "自愿参保原则与城职保扩面困境：再分配效应对灵活就业人员参保行为的影响",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011005&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "服务业深化、通缩风险与货币政策的非对称效应",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011006&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "货币政策冲击、央行沟通与企业宏观经济感知",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011007&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "适度规模经营：提升粮食全要素生产率的中国方案",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011008&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "高标准农田建设、资本深化与粮食增产",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011009&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "数智化背景下人与智能体混合劳动力研究——基于角色融合视角",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011010&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "新创高技术企业新产品如何赢得客户信任？——基于天通瑞宏的案例研究",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011011&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "重塑分析式营销的生成式人工智能营销框架",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011012&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "翻译视角下地方非遗赋能区域经济模式研究——评《非物质文化遗产的产业化与多维创新发展路径》",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011013&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "数字化时代红色旅游资源管理与思政育人融合发展——评《数字化赋能红色旅游资源与思政育人融合发展》",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011014&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        },
+        {
+          "title": "数字经济核心产业创新生态系统的结构、共生与效率：基于产业组织理论视角——评《数字经济核心产业创新生态系统研究》",
+          "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026011015&type=journalArticle&nav=1&langType=1",
+          "toc_online_at": null,
+          "issue": "2026-11",
+          "url_scope": "article_detail",
+          "doi": null,
+          "published_at": null,
+          "date_verified": false,
+          "link_verified": false,
+          "role": "current_issue"
+        }
+      ],
       "source_attempts": [
         {
           "url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
-          "status": "stale_index",
-          "issue": "2026-10"
+          "status": "parsed_rows",
+          "issue": "2026-11",
+          "row_count": 15
         },
         {
           "url": "https://www.cqvip.com/journal/95499X/95499X",
-          "status": "failed",
-          "error": "ValueError: index_current_issue_not_verified"
+          "status": "verified_issue_only",
+          "issue": "2026-11",
+          "row_count": 0
         },
         {
           "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
-          "status": "stale_index",
-          "issue": "2026-10"
+          "status": "parsed_rows",
+          "issue": "2026-11",
+          "row_count": 30
         }
       ],
       "primary_url": "https://ncpssd.org/journal/details?gch=95499X&langType=1",
-      "reason": "catalog_regressed",
+      "recovered_via_alternate": true,
+      "article_link_count": 30,
+      "issue_metadata_count": 30,
+      "coverage_kind": "issue_bound_links",
+      "source_quality_note": "alternate_source_used_or_primary_degraded",
       "rss": {
         "source": "wanfang_rss",
         "url": "https://apps.wanfangdata.com.cn/perios/rss/glsj",
@@ -1903,7 +2794,7 @@
       "journal": "世界经济",
       "source_kind": "publisher",
       "url": "https://sjjj.magtech.com.cn/CN/home",
-      "checked_at": "2026-12-28T02:07:32.476480+00:00",
+      "checked_at": "2026-12-28T20:48:46.383910+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": "2026-12-10",
@@ -2030,7 +2921,7 @@
       "journal": "数量经济技术经济研究",
       "source_kind": "publisher",
       "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-      "checked_at": "2026-12-28T02:07:32.476480+00:00",
+      "checked_at": "2026-12-28T20:48:46.383910+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": null,
@@ -2181,7 +3072,7 @@
       "journal": "财经研究",
       "source_kind": "publisher",
       "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-      "checked_at": "2026-12-28T02:07:32.476480+00:00",
+      "checked_at": "2026-12-28T20:48:46.383910+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -2361,7 +3252,7 @@
       "journal": "金融研究",
       "source_kind": "publisher",
       "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-      "checked_at": "2026-12-28T02:07:32.476480+00:00",
+      "checked_at": "2026-12-28T20:48:46.383910+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": "2026-11-25",
@@ -2534,7 +3425,7 @@
       "journal": "国际贸易问题",
       "source_kind": "publisher",
       "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-28T02:07:32.476480+00:00",
+      "checked_at": "2026-12-28T20:48:46.383910+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2686,7 +3577,7 @@
       "journal": "世界经济研究",
       "source_kind": "publisher",
       "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2026-12-28T02:07:32.476480+00:00",
+      "checked_at": "2026-12-28T20:48:46.383910+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": null,

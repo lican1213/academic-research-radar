@@ -1,21 +1,19 @@
-# Academic Research Radar — 2026-12-28T02:07:32.476480+00:00
+# Academic Research Radar — 2026-12-28T20:48:46.383910+00:00
 
-**Status:** degraded; **New or changed candidates:** 0; **Metadata prefilter passes:** 7
+**Status:** ok; **New or changed candidates:** 5; **Metadata prefilter passes:** 11
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 473 records
-- arxiv: degraded; 3/4 queries; 0 records
-  - Error: all:patent AND (all:embedding OR all:semantic): TimeoutError: The read operation timed out
-- chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 78 metadata rows
-  - Error: 管理世界: stale_index (catalog_regressed); RSS=stale
+- crossref: ok; 16/16 queries; 475 records
+- arxiv: ok; 4/4 queries; 0 records
+- chinese_journals: ok; article-level TOC 9/9 journals; nonempty sources 9/9; optional RSS=degraded; 108 metadata rows
 - NCPSSD topic index: ok; 8/8 queries; 19 records
 
 ## 中文重点期刊逐刊监测（公开目录和RSS，非文章审读）
 
 - [经济研究](https://ncpssd.org/journal/details.aspx?gch=95645X): ok; 来源=catalog; 期次=2026-11; 可解析记录=11; 直接文章链接=11; 期次归属有证据=11; 覆盖类型=issue_bound_links; ; RSS=stale, RSS文章=20, RSS最新事件=2026-09-19
 - [中国工业经济](https://ncpssd.org/journal/details.aspx?gch=93800A): ok; 来源=catalog; 期次=2026-10; 可解析记录=9; 直接文章链接=9; 期次归属有证据=9; 覆盖类型=issue_bound_links; ; RSS=stale, RSS文章=20, RSS最新事件=2026-09-29
-- [管理世界](https://ncpssd.org/journal/details?gch=95499X&langType=1): stale_index; 来源=catalog; 期次=2026-10; 可解析记录=0; 直接文章链接=未核验; 期次归属有证据=未核验; 覆盖类型=未核验; catalog_regressed; RSS=stale, RSS文章=6, RSS最新事件=2026-11-04
+- [管理世界](https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1): ok; 来源=catalog; 期次=2026-11; 可解析记录=30; 直接文章链接=30; 期次归属有证据=30; 覆盖类型=issue_bound_links; ; RSS=stale, RSS文章=6, RSS最新事件=2026-11-04
 - [世界经济](https://sjjj.magtech.com.cn/CN/home): ok; 来源=publisher; 期次=2026-12; 可解析记录=7; 直接文章链接=7; 期次归属有证据=7; 覆盖类型=issue_bound_links; ; RSS=stale, RSS文章=17, RSS最新事件=2025-05-09
 - [数量经济技术经济研究](https://www.jqte.net/sljjjsjjyj/ch/index.aspx): ok; 来源=publisher; 期次=2026-12; 可解析记录=9; 直接文章链接=9; 期次归属有证据=9; 覆盖类型=issue_bound_links; ; RSS=stale, RSS文章=20, RSS最新事件=2026-10-14
 - [财经研究](https://qks.sufe.edu.cn/J/CJYJ.html/CN): ok; 来源=publisher; 期次=2026-10; 可解析记录=11; 直接文章链接=11; 期次归属有证据=11; 覆盖类型=issue_bound_links; ; RSS=ok, RSS文章=50, RSS最新事件=2026-12-02
@@ -29,4 +27,8 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.
+- [Patient Capital and Business Model Innovation: Evidence from Chinese Listed Firms](https://doi.org/10.3390/su0004619563) — P0, prefilter 45, crossref_registration 2026-12-28, new
+- [Pro Bono Patent and Trademark Clinics: Bridging the Procedural Justice Gap in Modern Intellectual Property Systems](https://doi.org/10.55248/gengpi.07.1226.43031) — P0, prefilter 42, crossref_registration 2026-12-28, new
+- [Machine Learning and Predictive Analytics for Demand Forecasting Inventory Optimization and Supply Chain Resilience](https://doi.org/10.71426/jmt.v3.i2.pp545-553) — P1, prefilter 50, crossref_registration 2026-12-28, new
+- [Predictive AI as A Supply Chain Resilience Resource: Examining Disruption Readiness and ERP Use in U.S. Firms Through the Task-Technology Fit Mode](https://doi.org/10.63125/mwze5x08) — P1, prefilter 50, crossref_registration 2026-12-28, new
+- [The Integration of Digital Trade Finance and Sustainable Supply Chain Resilience: A Systematic Review of Post-Disruption Strategies](https://doi.org/10.68099/gdvja840) — P1, prefilter 50, crossref_registration 2026-12-28, new

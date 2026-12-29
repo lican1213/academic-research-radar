@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-29T04:12:52.351549+00:00
+# Academic Research Radar — 2026-12-29T17:57:43.997644+00:00
 
 **Status:** ok; **New or changed candidates:** 2; **Metadata prefilter passes:** 11
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 477 records
-- arxiv: ok; 4/4 queries; 2 records
+- crossref: ok; 16/16 queries; 474 records
+- arxiv: ok; 4/4 queries; 31 records
 - chinese_journals: ok; article-level TOC 9/9 journals; nonempty sources 9/9; optional RSS=degraded; 108 metadata rows
 - NCPSSD topic index: ok; 8/8 queries; 19 records
 
@@ -27,5 +27,5 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Platform logistics enablement and ESG information credibility: a perspective of supply chain resilience](https://doi.org/10.1108/imds-07-2026-1674) — P1, prefilter 50, crossref_registration 2026-12-29, new
-- [Collaborative governance or strategic innovation? Common institutional ownership and green innovation bubbles](https://doi.org/10.1016/j.heliyon.2026.e45944) — P3, prefilter 42, crossref_registration 2026-12-29, new
+- [Geopolitical Risk and Supply Chain Resilience under Energy-Security Policy in China](https://doi.org/10.1016/j.eap.2026.12.093) — P1, prefilter 73, crossref_registration 2026-12-29, new
+- [Artificial Intelligence and the Restructuring of Global Value Chains: Foreign Direct Investment and Trade Shocks](https://doi.org/10.64739/quantrade.2103067) — P1A, prefilter 40, crossref_registration 2026-12-29, new

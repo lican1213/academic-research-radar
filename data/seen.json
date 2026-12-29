@@ -4297,5 +4297,55 @@
       "wenliangpeng",
       "zhenjiangdou"
     ]
+  },
+  "doi:10.1016/j.eap.2026.12.093": {
+    "fingerprint": "d1b330f452c85faadef1",
+    "title_norm": "geopoliticalriskandsupplychainresilienceunderenergysecuritypolicyinchina",
+    "version": "",
+    "doi": "10.1016/j.eap.2026.12.093",
+    "last_seen": "2026-12-29",
+    "emitted": true,
+    "author_keys": [
+      "cuicuigang",
+      "haiqinghu",
+      "liangxingzhang",
+      "weiwei"
+    ]
+  },
+  "title:geopoliticalriskandsupplychainresilienceunderenergysecuritypolicyinchina": {
+    "fingerprint": "d1b330f452c85faadef1",
+    "title_norm": "geopoliticalriskandsupplychainresilienceunderenergysecuritypolicyinchina",
+    "version": "",
+    "doi": "10.1016/j.eap.2026.12.093",
+    "last_seen": "2026-12-29",
+    "emitted": true,
+    "author_keys": [
+      "cuicuigang",
+      "haiqinghu",
+      "liangxingzhang",
+      "weiwei"
+    ]
+  },
+  "doi:10.64739/quantrade.2103067": {
+    "fingerprint": "a32283263a19b2822431",
+    "title_norm": "artificialintelligenceandtherestructuringofglobalvaluechainsforeigndirectinvestmentandtradeshocks",
+    "version": "",
+    "doi": "10.64739/quantrade.2103067",
+    "last_seen": "2026-12-29",
+    "emitted": true,
+    "author_keys": [
+      "onurşimşek"
+    ]
+  },
+  "title:artificialintelligenceandtherestructuringofglobalvaluechainsforeigndirectinvestmentandtradeshocks": {
+    "fingerprint": "a32283263a19b2822431",
+    "title_norm": "artificialintelligenceandtherestructuringofglobalvaluechainsforeigndirectinvestmentandtradeshocks",
+    "version": "",
+    "doi": "10.64739/quantrade.2103067",
+    "last_seen": "2026-12-29",
+    "emitted": true,
+    "author_keys": [
+      "onurşimşek"
+    ]
   }
 }

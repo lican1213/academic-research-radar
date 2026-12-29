@@ -1,151 +1,76 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-28T20:50:50.539563+00:00",
-  "window_start": "2026-12-26T20:50:50.539563+00:00",
-  "run_id": "52382556176",
-  "head_sha": "3a9683ff1df871715fff4bb6b66ec7d3195304c4",
+  "built_at": "2026-12-29T04:16:02.247887+00:00",
+  "window_start": "2026-12-27T04:16:02.247887+00:00",
+  "run_id": "52446927410",
+  "head_sha": "a66d9cf86b686a239a963de9168cd2778b864c8b",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-28T20:48:45Z",
-  "latest_blob_sha": "776e1a1e653963243874c79320f8922afa4fc03f",
+  "scan_started_at": "2026-12-29T04:12:52Z",
+  "latest_blob_sha": "8817c34c4e401ce00088450ea4990bdb4e12e1a8",
   "current": {
-    "generated_at": "2026-12-28T20:48:46.383910+00:00",
+    "generated_at": "2026-12-29T04:12:52.351549+00:00",
     "status": "ok",
-    "since": "2026-12-25",
-    "scanned_candidates": 365,
+    "since": "2026-12-26",
+    "scanned_candidates": 376,
     "prefilter_pass_count": 11,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.3390/su0004619563",
-        "title": "Patient Capital and Business Model Innovation: Evidence from Chinese Listed Firms",
+        "id": "doi:10.1108/imds-07-2026-1674",
+        "title": "Platform logistics enablement and ESG information credibility: a perspective of supply chain resilience",
         "authors": [
-          "Jinsong Zhang",
-          "Bitong Wang"
+          "Su Xiu Xu",
+          "Weihan Yuan",
+          "Juan Li",
+          "Yu Ning"
         ],
-        "url": "https://doi.org/10.3390/su0004619563",
-        "doi": "10.3390/su0004619563",
+        "url": "https://doi.org/10.1108/imds-07-2026-1674",
+        "doi": "10.1108/imds-07-2026-1674",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Sustainability",
+        "venue": "Industrial Management &amp; Data Systems",
         "type": "journal-article",
-        "published_at": "2026-12-26",
-        "metadata_created_at": "2026-12-28",
-        "event_at": "2026-12-28",
+        "published_at": "2026-12-31",
+        "metadata_created_at": "2026-12-29",
+        "event_at": "2026-12-29",
         "event_type": "crossref_registration",
         "version": "",
-        "project": "P0",
-        "prefilter_score": 45,
-        "change": "new"
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.1108/imds-07-2026-1674"
+        ]
       },
       {
-        "id": "doi:10.55248/gengpi.07.1226.43031",
-        "title": "Pro Bono Patent and Trademark Clinics: Bridging the Procedural Justice Gap in Modern Intellectual Property Systems",
+        "id": "doi:10.1016/j.heliyon.2026.e45944",
+        "title": "Collaborative governance or strategic innovation? Common institutional ownership and green innovation bubbles",
         "authors": [
-          "Debasis Kumar Padhy",
-          "Chandan Pattanaik"
+          "Chuyao Deng",
+          "Wenliang Peng",
+          "Zhenjiang Dou"
         ],
-        "url": "https://doi.org/10.55248/gengpi.07.1226.43031",
-        "doi": "10.55248/gengpi.07.1226.43031",
+        "url": "https://doi.org/10.1016/j.heliyon.2026.e45944",
+        "doi": "10.1016/j.heliyon.2026.e45944",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "International Journal of Research Publication and Reviews",
+        "venue": "Heliyon",
         "type": "journal-article",
-        "published_at": "2026-12-23",
-        "metadata_created_at": "2026-12-28",
-        "event_at": "2026-12-28",
+        "published_at": "2027-01-01",
+        "metadata_created_at": "2026-12-29",
+        "event_at": "2026-12-29",
         "event_type": "crossref_registration",
         "version": "",
-        "project": "P0",
+        "project": "P3",
         "prefilter_score": 42,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.55248/gengpi.07.1226.43031"
-        ]
-      },
-      {
-        "id": "doi:10.71426/jmt.v3.i2.pp545-553",
-        "title": "Machine Learning and Predictive Analytics for Demand Forecasting Inventory Optimization and Supply Chain Resilience",
-        "authors": [
-          "Guna Sekhar Sajja"
-        ],
-        "url": "https://doi.org/10.71426/jmt.v3.i2.pp545-553",
-        "doi": "10.71426/jmt.v3.i2.pp545-553",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Journal of Modern Technology",
-        "type": "journal-article",
-        "published_at": "2026-12-27",
-        "metadata_created_at": "2026-12-28",
-        "event_at": "2026-12-28",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.71426/jmt.v3.i2.pp545-553"
-        ]
-      },
-      {
-        "id": "doi:10.63125/mwze5x08",
-        "title": "Predictive AI as A Supply Chain Resilience Resource: Examining Disruption Readiness and ERP Use in U.S. Firms Through the Task-Technology Fit Mode",
-        "authors": [
-          "Md Shahrear Amin"
-        ],
-        "url": "https://doi.org/10.63125/mwze5x08",
-        "doi": "10.63125/mwze5x08",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "American Journal of Data Science and Analytics",
-        "type": "journal-article",
-        "published_at": "2025-12-01",
-        "metadata_created_at": "2026-12-28",
-        "event_at": "2026-12-28",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.63125/mwze5x08"
-        ]
-      },
-      {
-        "id": "doi:10.68099/gdvja840",
-        "title": "The Integration of Digital Trade Finance and Sustainable Supply Chain Resilience: A Systematic Review of Post-Disruption Strategies",
-        "authors": [
-          "Yoav Yosipovich"
-        ],
-        "url": "https://doi.org/10.68099/gdvja840",
-        "doi": "10.68099/gdvja840",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "International Journal of Applied Business and Management Studies",
-        "type": "journal-article",
-        "published_at": "2026-12-21",
-        "metadata_created_at": "2026-12-28",
-        "event_at": "2026-12-28",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 50,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.68099/gdvja840"
-        ]
+        "change": "new"
       }
     ],
     "chinese_new_candidates": [],
@@ -156,14 +81,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 475,
+      "records": 477,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 0,
+      "records": 2,
       "errors": []
     },
     "chinese_journals": {
@@ -606,14 +531,6 @@
       "url": "https://doi.org/10.55248/gengpi.07.1226.43031"
     },
     {
-      "title": "Energy Digital Twins, Energy Poverty, and Supply Chain Resilience: Policy Implications for Solar PV Systems toward SDG 7",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-25",
-      "url": "https://doi.org/10.53941/esrs.2027.100002"
-    },
-    {
       "title": "Geopolitical Risk, Trade Fragmentation and Macroeconomic Stability: Evidence from G20 Economies",
       "project": "P1",
       "score": 50,
@@ -638,6 +555,14 @@
       "url": "https://doi.org/10.71426/jmt.v3.i2.pp545-553"
     },
     {
+      "title": "Platform logistics enablement and ESG information credibility: a perspective of supply chain resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-29",
+      "url": "https://doi.org/10.1108/imds-07-2026-1674"
+    },
+    {
       "title": "Predictive AI as A Supply Chain Resilience Resource: Examining Disruption Readiness and ERP Use in U.S. Firms Through the Task-Technology Fit Mode",
       "project": "P1",
       "score": 50,
@@ -654,25 +579,166 @@
       "url": "https://doi.org/10.51903/jmi.v5i3.378"
     },
     {
-      "title": "Sustainable Corporate Governance and Operational Flow: An Integrated Multi-axis Diagnostic for Supply Chain Resilience and Economic Sustainability",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-25",
-      "url": "https://doi.org/10.2139/ssrn.7822418"
-    },
-    {
       "title": "The Integration of Digital Trade Finance and Sustainable Supply Chain Resilience: A Systematic Review of Post-Disruption Strategies",
       "project": "P1",
       "score": 50,
       "source": "crossref",
       "event_at": "2026-12-28",
       "url": "https://doi.org/10.68099/gdvja840"
+    },
+    {
+      "title": "Who absorbs the cost of Trumpism? Institutional volatility, network liabilities and supplier resilience in global value chains",
+      "project": "P1",
+      "score": 41,
+      "source": "crossref",
+      "event_at": "2026-12-26",
+      "url": "https://doi.org/10.1108/cpoib-07-2026-0197"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-28T20:48:46.383910+00:00",
+      "status": "ok",
+      "since": "2026-12-25",
+      "scanned_candidates": 365,
+      "prefilter_pass_count": 11,
+      "data_commit": "a66d9cf86b686a239a963de9168cd2778b864c8b",
+      "new_candidates": [
+        {
+          "id": "doi:10.3390/su0004619563",
+          "title": "Patient Capital and Business Model Innovation: Evidence from Chinese Listed Firms",
+          "authors": [
+            "Jinsong Zhang",
+            "Bitong Wang"
+          ],
+          "url": "https://doi.org/10.3390/su0004619563",
+          "doi": "10.3390/su0004619563",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Sustainability",
+          "type": "journal-article",
+          "published_at": "2026-12-26",
+          "metadata_created_at": "2026-12-28",
+          "event_at": "2026-12-28",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P0",
+          "prefilter_score": 45,
+          "change": "new"
+        },
+        {
+          "id": "doi:10.55248/gengpi.07.1226.43031",
+          "title": "Pro Bono Patent and Trademark Clinics: Bridging the Procedural Justice Gap in Modern Intellectual Property Systems",
+          "authors": [
+            "Debasis Kumar Padhy",
+            "Chandan Pattanaik"
+          ],
+          "url": "https://doi.org/10.55248/gengpi.07.1226.43031",
+          "doi": "10.55248/gengpi.07.1226.43031",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "International Journal of Research Publication and Reviews",
+          "type": "journal-article",
+          "published_at": "2026-12-23",
+          "metadata_created_at": "2026-12-28",
+          "event_at": "2026-12-28",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P0",
+          "prefilter_score": 42,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.55248/gengpi.07.1226.43031"
+          ]
+        },
+        {
+          "id": "doi:10.71426/jmt.v3.i2.pp545-553",
+          "title": "Machine Learning and Predictive Analytics for Demand Forecasting Inventory Optimization and Supply Chain Resilience",
+          "authors": [
+            "Guna Sekhar Sajja"
+          ],
+          "url": "https://doi.org/10.71426/jmt.v3.i2.pp545-553",
+          "doi": "10.71426/jmt.v3.i2.pp545-553",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Journal of Modern Technology",
+          "type": "journal-article",
+          "published_at": "2026-12-27",
+          "metadata_created_at": "2026-12-28",
+          "event_at": "2026-12-28",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.71426/jmt.v3.i2.pp545-553"
+          ]
+        },
+        {
+          "id": "doi:10.63125/mwze5x08",
+          "title": "Predictive AI as A Supply Chain Resilience Resource: Examining Disruption Readiness and ERP Use in U.S. Firms Through the Task-Technology Fit Mode",
+          "authors": [
+            "Md Shahrear Amin"
+          ],
+          "url": "https://doi.org/10.63125/mwze5x08",
+          "doi": "10.63125/mwze5x08",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "American Journal of Data Science and Analytics",
+          "type": "journal-article",
+          "published_at": "2025-12-01",
+          "metadata_created_at": "2026-12-28",
+          "event_at": "2026-12-28",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.63125/mwze5x08"
+          ]
+        },
+        {
+          "id": "doi:10.68099/gdvja840",
+          "title": "The Integration of Digital Trade Finance and Sustainable Supply Chain Resilience: A Systematic Review of Post-Disruption Strategies",
+          "authors": [
+            "Yoav Yosipovich"
+          ],
+          "url": "https://doi.org/10.68099/gdvja840",
+          "doi": "10.68099/gdvja840",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "International Journal of Applied Business and Management Studies",
+          "type": "journal-article",
+          "published_at": "2026-12-21",
+          "metadata_created_at": "2026-12-28",
+          "event_at": "2026-12-28",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.68099/gdvja840"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-28T02:07:32.476480+00:00",
       "status": "degraded",
@@ -771,17 +837,6 @@
           ]
         }
       ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-27T01:28:59.014275+00:00",
-      "status": "degraded",
-      "since": "2026-12-24",
-      "scanned_candidates": 376,
-      "prefilter_pass_count": 8,
-      "data_commit": "3b90219ca3602a2a3c0e09d791d08d91ab70018d",
-      "new_candidates": [],
       "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }

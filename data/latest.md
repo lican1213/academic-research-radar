@@ -1,11 +1,11 @@
-# Academic Research Radar — 2026-12-28T20:48:46.383910+00:00
+# Academic Research Radar — 2026-12-29T04:12:52.351549+00:00
 
-**Status:** ok; **New or changed candidates:** 5; **Metadata prefilter passes:** 11
+**Status:** ok; **New or changed candidates:** 2; **Metadata prefilter passes:** 11
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 475 records
-- arxiv: ok; 4/4 queries; 0 records
+- crossref: ok; 16/16 queries; 477 records
+- arxiv: ok; 4/4 queries; 2 records
 - chinese_journals: ok; article-level TOC 9/9 journals; nonempty sources 9/9; optional RSS=degraded; 108 metadata rows
 - NCPSSD topic index: ok; 8/8 queries; 19 records
 
@@ -27,8 +27,5 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Patient Capital and Business Model Innovation: Evidence from Chinese Listed Firms](https://doi.org/10.3390/su0004619563) — P0, prefilter 45, crossref_registration 2026-12-28, new
-- [Pro Bono Patent and Trademark Clinics: Bridging the Procedural Justice Gap in Modern Intellectual Property Systems](https://doi.org/10.55248/gengpi.07.1226.43031) — P0, prefilter 42, crossref_registration 2026-12-28, new
-- [Machine Learning and Predictive Analytics for Demand Forecasting Inventory Optimization and Supply Chain Resilience](https://doi.org/10.71426/jmt.v3.i2.pp545-553) — P1, prefilter 50, crossref_registration 2026-12-28, new
-- [Predictive AI as A Supply Chain Resilience Resource: Examining Disruption Readiness and ERP Use in U.S. Firms Through the Task-Technology Fit Mode](https://doi.org/10.63125/mwze5x08) — P1, prefilter 50, crossref_registration 2026-12-28, new
-- [The Integration of Digital Trade Finance and Sustainable Supply Chain Resilience: A Systematic Review of Post-Disruption Strategies](https://doi.org/10.68099/gdvja840) — P1, prefilter 50, crossref_registration 2026-12-28, new
+- [Platform logistics enablement and ESG information credibility: a perspective of supply chain resilience](https://doi.org/10.1108/imds-07-2026-1674) — P1, prefilter 50, crossref_registration 2026-12-29, new
+- [Collaborative governance or strategic innovation? Common institutional ownership and green innovation bubbles](https://doi.org/10.1016/j.heliyon.2026.e45944) — P3, prefilter 42, crossref_registration 2026-12-29, new

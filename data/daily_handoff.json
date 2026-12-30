@@ -1,67 +1,38 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-29T18:00:29.660185+00:00",
-  "window_start": "2026-12-27T18:00:29.660185+00:00",
-  "run_id": "52580280573",
-  "head_sha": "ba56196a0732a88a8a30088ede60d27270fd6b4f",
+  "built_at": "2026-12-30T02:44:59.945980+00:00",
+  "window_start": "2026-12-28T02:44:59.945980+00:00",
+  "run_id": "52664725873",
+  "head_sha": "4593e3d1f3b5d92b843868a11dbda64377a5e68f",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-29T17:57:43Z",
-  "latest_blob_sha": "b00963d277363849c6a0e361ec48c5b16fca9275",
+  "scan_started_at": "2026-12-30T02:40:40Z",
+  "latest_blob_sha": "8b3689d7adf4e9301529f3d97df332b124b6781e",
   "current": {
-    "generated_at": "2026-12-29T17:57:43.997644+00:00",
-    "status": "ok",
-    "since": "2026-12-26",
-    "scanned_candidates": 398,
-    "prefilter_pass_count": 11,
+    "generated_at": "2026-12-30T02:40:40.412781+00:00",
+    "status": "degraded",
+    "since": "2026-12-27",
+    "scanned_candidates": 400,
+    "prefilter_pass_count": 12,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.1016/j.eap.2026.12.093",
-        "title": "Geopolitical Risk and Supply Chain Resilience under Energy-Security Policy in China",
+        "id": "doi:10.55544/ijrah.6.6.33",
+        "title": "Singapore’s Foreign Direct Investment in Vietnam (2020–2026): Current Status and Prospects",
         "authors": [
-          "Wei Wei",
-          "Liangxing Zhang",
-          "Cuicui Gang",
-          "Haiqing Hu"
+          "Nguyen `Quang Vu"
         ],
-        "url": "https://doi.org/10.1016/j.eap.2026.12.093",
-        "doi": "10.1016/j.eap.2026.12.093",
+        "url": "https://doi.org/10.55544/ijrah.6.6.33",
+        "doi": "10.55544/ijrah.6.6.33",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Economic Analysis and Policy",
+        "venue": "Integrated Journal for Research in Arts and Humanities",
         "type": "journal-article",
-        "published_at": "2026-12-01",
-        "metadata_created_at": "2026-12-29",
-        "event_at": "2026-12-29",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
-        "prefilter_score": 73,
-        "change": "new",
-        "alternate_ids": [
-          "doi:10.1016/j.eap.2026.12.093"
-        ]
-      },
-      {
-        "id": "doi:10.64739/quantrade.2103067",
-        "title": "Artificial Intelligence and the Restructuring of Global Value Chains: Foreign Direct Investment and Trade Shocks",
-        "authors": [
-          "Onur Şimşek"
-        ],
-        "url": "https://doi.org/10.64739/quantrade.2103067",
-        "doi": "10.64739/quantrade.2103067",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Quantrade Journal of Complex Systems in Social Sciences",
-        "type": "journal-article",
-        "published_at": "2026-12-29",
+        "published_at": "2026-11-30",
         "metadata_created_at": "2026-12-29",
         "event_at": "2026-12-29",
         "event_type": "crossref_registration",
@@ -79,7 +50,7 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 474,
+      "records": 469,
       "errors": []
     },
     "arxiv": {
@@ -90,20 +61,28 @@
       "errors": []
     },
     "chinese_journals": {
-      "status": "ok",
+      "status": "degraded",
       "queries_ok": 9,
       "queries_total": 9,
       "records": 108,
-      "errors": [],
+      "errors": [
+        "NCPSSD topic index: degraded (3/8)"
+      ],
       "article_level_ok": 9,
       "article_level_total": 9,
       "rss_health": "degraded",
       "ncpssd_topic_index": {
-        "status": "ok",
-        "queries_ok": 8,
+        "status": "degraded",
+        "queries_ok": 3,
         "queries_total": 8,
-        "records": 19,
-        "errors": []
+        "records": 5,
+        "errors": [
+          "供应链韧性: TimeoutError: The read operation timed out",
+          "供应链关系: TimeoutError: The read operation timed out",
+          "对外直接投资: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
+          "专利文本: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
+          "人工智能: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout"
+        ]
       }
     }
   },
@@ -572,6 +551,70 @@
   "history_gaps": [],
   "history": [
     {
+      "generated_at": "2026-12-29T17:57:43.997644+00:00",
+      "status": "ok",
+      "since": "2026-12-26",
+      "scanned_candidates": 398,
+      "prefilter_pass_count": 11,
+      "data_commit": "4593e3d1f3b5d92b843868a11dbda64377a5e68f",
+      "new_candidates": [
+        {
+          "id": "doi:10.1016/j.eap.2026.12.093",
+          "title": "Geopolitical Risk and Supply Chain Resilience under Energy-Security Policy in China",
+          "authors": [
+            "Wei Wei",
+            "Liangxing Zhang",
+            "Cuicui Gang",
+            "Haiqing Hu"
+          ],
+          "url": "https://doi.org/10.1016/j.eap.2026.12.093",
+          "doi": "10.1016/j.eap.2026.12.093",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Economic Analysis and Policy",
+          "type": "journal-article",
+          "published_at": "2026-12-01",
+          "metadata_created_at": "2026-12-29",
+          "event_at": "2026-12-29",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 73,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.1016/j.eap.2026.12.093"
+          ]
+        },
+        {
+          "id": "doi:10.64739/quantrade.2103067",
+          "title": "Artificial Intelligence and the Restructuring of Global Value Chains: Foreign Direct Investment and Trade Shocks",
+          "authors": [
+            "Onur Şimşek"
+          ],
+          "url": "https://doi.org/10.64739/quantrade.2103067",
+          "doi": "10.64739/quantrade.2103067",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Quantrade Journal of Complex Systems in Social Sciences",
+          "type": "journal-article",
+          "published_at": "2026-12-29",
+          "metadata_created_at": "2026-12-29",
+          "event_at": "2026-12-29",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1A",
+          "prefilter_score": 40,
+          "change": "new"
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
+    {
       "generated_at": "2026-12-29T04:12:52.351549+00:00",
       "status": "ok",
       "since": "2026-12-26",
@@ -775,17 +818,6 @@
           ]
         }
       ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-28T02:07:32.476480+00:00",
-      "status": "degraded",
-      "since": "2026-12-25",
-      "scanned_candidates": 351,
-      "prefilter_pass_count": 7,
-      "data_commit": "3a9683ff1df871715fff4bb6b66ec7d3195304c4",
-      "new_candidates": [],
       "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }

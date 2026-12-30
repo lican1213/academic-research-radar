@@ -1,13 +1,19 @@
-# Academic Research Radar — 2026-12-29T17:57:43.997644+00:00
+# Academic Research Radar — 2026-12-30T02:40:40.412781+00:00
 
-**Status:** ok; **New or changed candidates:** 2; **Metadata prefilter passes:** 11
+**Status:** degraded; **New or changed candidates:** 1; **Metadata prefilter passes:** 12
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 474 records
+- crossref: ok; 16/16 queries; 469 records
 - arxiv: ok; 4/4 queries; 31 records
-- chinese_journals: ok; article-level TOC 9/9 journals; nonempty sources 9/9; optional RSS=degraded; 108 metadata rows
-- NCPSSD topic index: ok; 8/8 queries; 19 records
+- chinese_journals: degraded; article-level TOC 9/9 journals; nonempty sources 9/9; optional RSS=degraded; 108 metadata rows
+  - Error: NCPSSD topic index: degraded (3/8)
+- NCPSSD topic index: degraded; 3/8 queries; 5 records
+  - Error: 供应链韧性: TimeoutError: The read operation timed out
+  - Error: 供应链关系: TimeoutError: The read operation timed out
+  - Error: 对外直接投资: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout
+  - Error: 专利文本: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout
+  - Error: 人工智能: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout
 
 ## 中文重点期刊逐刊监测（公开目录和RSS，非文章审读）
 
@@ -27,5 +33,4 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Geopolitical Risk and Supply Chain Resilience under Energy-Security Policy in China](https://doi.org/10.1016/j.eap.2026.12.093) — P1, prefilter 73, crossref_registration 2026-12-29, new
-- [Artificial Intelligence and the Restructuring of Global Value Chains: Foreign Direct Investment and Trade Shocks](https://doi.org/10.64739/quantrade.2103067) — P1A, prefilter 40, crossref_registration 2026-12-29, new
+- [Singapore’s Foreign Direct Investment in Vietnam (2020–2026): Current Status and Prospects](https://doi.org/10.55544/ijrah.6.6.33) — P1A, prefilter 40, crossref_registration 2026-12-29, new

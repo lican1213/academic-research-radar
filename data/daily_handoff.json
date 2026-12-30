@@ -1,40 +1,64 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-30T02:44:59.945980+00:00",
-  "window_start": "2026-12-28T02:44:59.945980+00:00",
-  "run_id": "52664725873",
-  "head_sha": "4593e3d1f3b5d92b843868a11dbda64377a5e68f",
+  "built_at": "2026-12-30T17:42:49.825991+00:00",
+  "window_start": "2026-12-28T17:42:49.825991+00:00",
+  "run_id": "52804629782",
+  "head_sha": "47fd7c4a581a902e6baaebd4cd246aa8af30b80f",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-30T02:40:40Z",
-  "latest_blob_sha": "8b3689d7adf4e9301529f3d97df332b124b6781e",
+  "scan_started_at": "2026-12-30T17:40:07Z",
+  "latest_blob_sha": "063729024685249bc38405fb339214ad001cb108",
   "current": {
-    "generated_at": "2026-12-30T02:40:40.412781+00:00",
-    "status": "degraded",
+    "generated_at": "2026-12-30T17:40:07.263258+00:00",
+    "status": "ok",
     "since": "2026-12-27",
-    "scanned_candidates": 400,
+    "scanned_candidates": 410,
     "prefilter_pass_count": 12,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.55544/ijrah.6.6.33",
-        "title": "Singapore’s Foreign Direct Investment in Vietnam (2020–2026): Current Status and Prospects",
+        "id": "doi:10.54637/vizetek.9786253827960.13",
+        "title": "Financial Deepening, Foreign Direct Investment and Changes in the Fixed Investment Share in Selected Economies: A Panel Data and Machine Learning Analysis",
         "authors": [
-          "Nguyen `Quang Vu"
+          "Batuhan Özkan"
         ],
-        "url": "https://doi.org/10.55544/ijrah.6.6.33",
-        "doi": "10.55544/ijrah.6.6.33",
+        "url": "https://doi.org/10.54637/vizetek.9786253827960.13",
+        "doi": "10.54637/vizetek.9786253827960.13",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Integrated Journal for Research in Arts and Humanities",
+        "venue": "Verinin Analitik Yolculuğu: Nicel Yöntemler, Modelleme ve Karar Verme",
+        "type": "book-chapter",
+        "published_at": "2026-12-30",
+        "metadata_created_at": "2026-12-30",
+        "event_at": "2026-12-30",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 45,
+        "change": "new"
+      },
+      {
+        "id": "doi:10.1142/s0116110526500253",
+        "title": "Beyond Deagriculturalization: Foreign Direct Investment and the Productivity-Weighted Destination of Labor Reallocation in Developing ASEAN Economies",
+        "authors": [
+          "NGUYEN TAN DANH",
+          "NGUYEN QUANG TAN"
+        ],
+        "url": "https://doi.org/10.1142/s0116110526500253",
+        "doi": "10.1142/s0116110526500253",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Asian Development Review",
         "type": "journal-article",
-        "published_at": "2026-11-30",
-        "metadata_created_at": "2026-12-29",
-        "event_at": "2026-12-29",
+        "published_at": "2026-12-31",
+        "metadata_created_at": "2026-12-30",
+        "event_at": "2026-12-30",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1A",
@@ -42,7 +66,248 @@
         "change": "new"
       }
     ],
-    "chinese_new_candidates": [],
+    "chinese_new_candidates": [
+      {
+        "id": "journal:management_world:c65925ef1704cc27",
+        "title": "行政组织规范与社会治理活力何以适配？——数智平台驱动民生治理生态模式重构",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:6051ce8e940eaeec",
+        "title": "迈向零碳园区：开发区、产业链集聚与企业碳效率",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:c247f1c4e3b8af5c",
+        "title": "外需冲击、国内供应链与贸易信贷——来自中国企业供应链大数据的证据",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:048db11d3ce3e456",
+        "title": "地方政府融资平台的集团化与债务风险扩散",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:185a4061fc424ff1",
+        "title": "基于收入分布平衡木的收入分配问题研究——以个人所得税“最优”免征额为例",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:729d12f8e51b8870",
+        "title": "气候适应性投资不足、宏观经济政策创新及其协同机制",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:be682169ffbe27cf",
+        "title": "从“财政输血”到“效率造血”：产粮大县奖励政策的双增效应与分化路径",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:77dc5b000729130a",
+        "title": "流量经济赋能欠发达山区农业高质量发展的演进机理——基于贵州省榕江县的案例研究",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:245554f06948229d",
+        "title": "激励相容视角下职工养老保险缴费基数核定比例调整与灵活就业人员参保选择",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:996176c53652bb20",
+        "title": "从激励机制到保障机制：失业保险金领取期限的政策优化",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012010&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:4a466cf3a1a65289",
+        "title": "从“低小散”迈向高质量集聚发展：来自小微企业园的证据",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012011&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:d670d0615927c50f",
+        "title": "多主体联动如何推动数字平台合法性更新？——基于元组织视角的纵向案例研究",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012012&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:87fd01db1a11497b",
+        "title": "经贸合作下翻译业态升级对涉外语言服务产业链的重构——评《中国—东盟自由贸易区语言产业与经济发展互动研究》",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012013&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:639ec6f270018a0f",
+        "title": "农业经济发展中土地资源的利用与管理——评《农业经济管理与发展研究》",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012014&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:management_world:615b9888ce625054",
+        "title": "创新极点视域下数字经济的增长逻辑与就业重塑——评《数字经济创新极点——平台创新、竞争与就业》",
+        "authors": null,
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012015&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "管理世界",
+        "issue": "2026-12",
+        "first_observed_at": "2026-12-30",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      }
+    ],
     "chinese_historical_backfill_leads": []
   },
   "source_status": {
@@ -50,39 +315,31 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 469,
+      "records": 474,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 31,
+      "records": 32,
       "errors": []
     },
     "chinese_journals": {
-      "status": "degraded",
+      "status": "ok",
       "queries_ok": 9,
       "queries_total": 9,
       "records": 108,
-      "errors": [
-        "NCPSSD topic index: degraded (3/8)"
-      ],
+      "errors": [],
       "article_level_ok": 9,
       "article_level_total": 9,
       "rss_health": "degraded",
       "ncpssd_topic_index": {
-        "status": "degraded",
-        "queries_ok": 3,
+        "status": "ok",
+        "queries_ok": 8,
         "queries_total": 8,
-        "records": 5,
-        "errors": [
-          "供应链韧性: TimeoutError: The read operation timed out",
-          "供应链关系: TimeoutError: The read operation timed out",
-          "对外直接投资: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
-          "专利文本: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout",
-          "人工智能: OSError: host_circuit_open: www.ncpssd.cn: repeated_timeout"
-        ]
+        "records": 20,
+        "errors": []
       }
     }
   },
@@ -179,7 +436,7 @@
     },
     {
       "journal": "管理世界",
-      "issue": "2026-11",
+      "issue": "2026-12",
       "last_known_issue": "2026-11",
       "status": "ok",
       "coverage_kind": "issue_bound_links",
@@ -202,7 +459,7 @@
         {
           "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
           "status": "parsed_rows",
-          "issue": "2026-11",
+          "issue": "2026-12",
           "row_count": 30
         }
       ],
@@ -515,14 +772,6 @@
       "url": "https://doi.org/10.1016/j.eap.2026.12.093"
     },
     {
-      "title": "Geopolitical Risk, Trade Fragmentation and Macroeconomic Stability: Evidence from G20 Economies",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-27",
-      "url": "https://doi.org/10.36923/jcmi.v7i1.691"
-    },
-    {
       "title": "Integrating Algorithmic Inventory Optimization and Supply Chain Resilience in Global Logistics",
       "project": "P1",
       "score": 50,
@@ -537,19 +786,46 @@
       "source": "crossref",
       "event_at": "2026-12-28",
       "url": "https://doi.org/10.71426/jmt.v3.i2.pp545-553"
-    },
-    {
-      "title": "Platform logistics enablement and ESG information credibility: a perspective of supply chain resilience",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-29",
-      "url": "https://doi.org/10.1108/imds-07-2026-1674"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-30T02:40:40.412781+00:00",
+      "status": "degraded",
+      "since": "2026-12-27",
+      "scanned_candidates": 400,
+      "prefilter_pass_count": 12,
+      "data_commit": "47fd7c4a581a902e6baaebd4cd246aa8af30b80f",
+      "new_candidates": [
+        {
+          "id": "doi:10.55544/ijrah.6.6.33",
+          "title": "Singapore’s Foreign Direct Investment in Vietnam (2020–2026): Current Status and Prospects",
+          "authors": [
+            "Nguyen `Quang Vu"
+          ],
+          "url": "https://doi.org/10.55544/ijrah.6.6.33",
+          "doi": "10.55544/ijrah.6.6.33",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Integrated Journal for Research in Arts and Humanities",
+          "type": "journal-article",
+          "published_at": "2026-11-30",
+          "metadata_created_at": "2026-12-29",
+          "event_at": "2026-12-29",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1A",
+          "prefilter_score": 40,
+          "change": "new"
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-29T17:57:43.997644+00:00",
       "status": "ok",

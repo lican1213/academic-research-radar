@@ -4369,5 +4369,51 @@
     "author_keys": [
       "nguyenquangvu"
     ]
+  },
+  "doi:10.54637/vizetek.9786253827960.13": {
+    "fingerprint": "946a704c75914f90a12e",
+    "title_norm": "financialdeepeningforeigndirectinvestmentandchangesinthefixedinvestmentshareinselectedeconomiesapaneldataandmachinelearninganalysis",
+    "version": "",
+    "doi": "10.54637/vizetek.9786253827960.13",
+    "last_seen": "2026-12-30",
+    "emitted": true,
+    "author_keys": [
+      "batuhanözkan"
+    ]
+  },
+  "title:financialdeepeningforeigndirectinvestmentandchangesinthefixedinvestmentshareinselectedeconomiesapaneldataandmachinelearninganalysis": {
+    "fingerprint": "946a704c75914f90a12e",
+    "title_norm": "financialdeepeningforeigndirectinvestmentandchangesinthefixedinvestmentshareinselectedeconomiesapaneldataandmachinelearninganalysis",
+    "version": "",
+    "doi": "10.54637/vizetek.9786253827960.13",
+    "last_seen": "2026-12-30",
+    "emitted": true,
+    "author_keys": [
+      "batuhanözkan"
+    ]
+  },
+  "doi:10.1142/s0116110526500253": {
+    "fingerprint": "b5f4a89918f5d2a48a5b",
+    "title_norm": "beyonddeagriculturalizationforeigndirectinvestmentandtheproductivityweighteddestinationoflaborreallocationindevelopingaseaneconomies",
+    "version": "",
+    "doi": "10.1142/s0116110526500253",
+    "last_seen": "2026-12-30",
+    "emitted": true,
+    "author_keys": [
+      "nguyenquangtan",
+      "nguyentandanh"
+    ]
+  },
+  "title:beyonddeagriculturalizationforeigndirectinvestmentandtheproductivityweighteddestinationoflaborreallocationindevelopingaseaneconomies": {
+    "fingerprint": "b5f4a89918f5d2a48a5b",
+    "title_norm": "beyonddeagriculturalizationforeigndirectinvestmentandtheproductivityweighteddestinationoflaborreallocationindevelopingaseaneconomies",
+    "version": "",
+    "doi": "10.1142/s0116110526500253",
+    "last_seen": "2026-12-30",
+    "emitted": true,
+    "author_keys": [
+      "nguyenquangtan",
+      "nguyentandanh"
+    ]
   }
 }

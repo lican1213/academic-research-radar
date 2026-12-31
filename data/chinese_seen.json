@@ -81,9 +81,9 @@
       "银行高风险承担与货币政策传导基于流动性囤积的视角"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_success_at": "2026-12-31T17:52:36.981099+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_issue_observed_at": "2026-12-31T17:52:36.981099+00:00",
     "last_article_issue": "2026-11"
   },
   "china_industrial": {
@@ -172,9 +172,9 @@
       "隐私监管与数字经济核心企业经营绩效基于个人信息保护法实施的经验证据"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_success_at": "2026-12-31T17:52:36.981099+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_issue_observed_at": "2026-12-31T17:52:36.981099+00:00",
     "last_article_issue": "2026-10"
   },
   "management_world": {
@@ -302,9 +302,9 @@
       "高标准农田建设资本深化与粮食增产"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_success_at": "2026-12-31T17:52:36.981099+00:00",
     "rss_baselined": true,
-    "last_issue_observed_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_issue_observed_at": "2026-12-31T17:52:36.981099+00:00",
     "last_article_issue": "2026-12"
   },
   "world_economy": {
@@ -347,37 +347,50 @@
       "线上流量冲击要素配置与文旅产业福利效应"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_success_at": "2026-12-31T17:52:36.981099+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_issue_observed_at": "2026-12-31T17:52:36.981099+00:00",
     "last_article_issue": "2026-12"
   },
   "finance_economics": {
-    "issue": "2026-10",
+    "issue": "2026-11",
     "articles": [
       "doi:10.16538/j.cnki.jfe.20260611.202",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/cDaidO4H-e192-ht3A-jIsH-yTdgDXkxFsyu",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/dYIS2Lku-7Orz-sduW-ESeN-BOS4SrZ5h7tQ",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/dm09HTeX-ucmi-kSE2-z85r-ppaeco64MVXr",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/f7Vogacg-uXyV-9mmG-Ecol-8La22qsCQvvt",
+      "url:qks.sufe.edu.cn/J/j00001/Article/Details/fXhWN8bs-h0qs-AUmK-ddre-OEn2pAsVRwCY",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/jY3QvCtL-99zs-CBnI-JLsp-QOgz9VBZT0E1",
+      "url:qks.sufe.edu.cn/J/j00001/Article/Details/jzjerVhr-VO3H-REt0-Kjf2-0i4YH6YIWL9Y",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/kDfzb7c2-4ryg-a7xd-qgJz-uev0WCc10WQa",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/mCgZ4ohN-b50n-Ky8O-J1u3-TLUojh72A8Cj",
+      "url:qks.sufe.edu.cn/J/j00001/Article/Details/n61rlud6-W7tK-lyld-Uixj-2uR018oPKi7T",
+      "url:qks.sufe.edu.cn/J/j00001/Article/Details/nMN8BENe-EvZC-8UL3-ngmG-SdLqUMZmKuxd",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/oVjTo2MI-2ftV-doEn-noMA-FC6mIu6ZCKgb",
+      "url:qks.sufe.edu.cn/J/j00001/Article/Details/pVBhSAsW-3HGo-vWwx-nn1Q-6Wn7yTHsHGvF",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/pgbFuTsz-vRzo-GypL-0h9O-AptmzpGperJG",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/poNGon4s-g0eh-DpGQ-7Wsy-VK2NRf4sxGM5",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/qwCf6nsu-h6ZW-G68A-XPx3-bWgK0OBcql88",
+      "url:qks.sufe.edu.cn/J/j00001/Article/Details/rNjLF3kW-sFZf-5dV9-dt5A-vk19iKQOAwEl",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/rZQcie5q-dju5-NQ4O-AUVU-BLVFdvCtfTfY",
+      "url:qks.sufe.edu.cn/J/j00001/Article/Details/sO8TwLoN-oSZE-abWt-TRqd-EaVv4E04CMHw",
+      "url:qks.sufe.edu.cn/J/j00001/Article/Details/sWIRwxXq-Mr5t-mhQe-d8Ev-Svsdewacc2f6",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/ti0qsYVw-RPuF-Kcde-qMdh-kU0FNOXER0pH",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/tttBch5r-e3WJ-g6FU-edsL-3AbNPFjSF5cW",
+      "url:qks.sufe.edu.cn/J/j00001/Article/Details/txsmhoFk-JyTW-QgKd-Vrt3-QP7ObyvJZ7hL",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/uHIZ4sxM-ZVzV-8Py6-MJO4-GaMuOxfluJie",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/uVi49ddu-lDG4-LyHN-88Ov-nEPA7GaqlxRX",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/umQ7ZTUS-1QWj-vRMw-kHlZ-UG8wL0n7HA8V",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/uxXah8S5-3j1S-hLuu-M0eR-y3kCzN9kkGEE",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/wIY0vZCo-1iKN-EqsP-9P1y-smzrjrT1jxbk",
+      "url:qks.sufe.edu.cn/J/j00001/Article/Details/wvg5lIt2-cSZs-Y8VA-pqYa-eFHzHE5O2DDc",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/xcDUa5Gn-r8Kg-8HEI-TEKs-uugdoPdRWgEi",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/xgu60HJ7-eIew-WqXJ-rLVN-fauCv5xKkcD6",
       "url:qks.sufe.edu.cn/J/j00001/Article/Details/xjGyehBl-jEZv-5KIx-iwzJ-d299MOhhnJGg",
+      "url:qks.sufe.edu.cn/J/j00001/Article/Details/y1vmsxfc-c2eX-nJMD-ymiB-lPMc8Wd3Hx9L",
+      "一带一路倡议与共建国家股市韧性基于降低美国货币政策紧缩负面冲击的视角",
+      "专利开放许可制度的创新赋能效应来自企业新产品开发的证据",
       "东数西算工程如何赋能数据要素基于要素化市场化和服务化的分析框架",
       "中国基础设施援助的女性赋权效应",
       "中国基础设施援助的女性赋权效应基于撒哈拉以南非洲的地理空间匹配数据",
@@ -385,6 +398,7 @@
       "产业政策的链上传导效果上下游支持与企业长鞭效应",
       "产业用地弹性出让如何助推企业进入",
       "产业用地弹性出让如何助推企业进入基于交易成本理论的分析与实证",
+      "人口结构转型对教育财政支出的影响机制研究基于dsge模型的分析",
       "人工智能与企业资产结构配置",
       "人工智能任务重构与技术红利的分配",
       "人工智能发展与女性生育意愿促进还是抑制",
@@ -404,10 +418,17 @@
       "城市人才政策对劳动力配置效率的影响",
       "基于金融风险防范视角的股份回购适用性研究",
       "基于金融风险防范视角的股份回购适用性研究来自融资融券市场的证据",
+      "外部制度性供给冲击与中国本土供应链重构基于2018年出口管制改革法案的实证研究",
+      "家庭教养方式与子女职场初期收入基于cfps数据的实证研究",
       "家族企业债务期限错配研究",
+      "寡头竞争情形下跨国企业数据收集策略研究统一化还是差异化",
+      "并购信息操纵资源配置效率与企业全要素生产率",
+      "异地引数能否弥合城市数字鸿沟来自反向飞地的证据",
+      "总需求不足下的财政政策效应比较投资性支出与经常性支出",
       "投资于人对居民消费的提振效应及机制研究",
       "投资者保护债务违约与公债市场基于1932年公债整理的研究",
       "政府官员调研与企业供应链韧性",
+      "政府投资基金与企业长期投资",
       "政府涉企大数据公开供应链外部可视与企业融资约束基于企业信息公示制度的准自然实验",
       "政府环境监管的双重绿色效应抑制漂绿与促进真绿",
       "政府补贴何以影响市场竞争基于混合所有制改革和二元边际的新视角",
@@ -422,6 +443,7 @@
       "柔性环保执法能否促进企业纳税遵从基于生态环境首违不罚的证据",
       "标准化治理是否能稳外资",
       "民族精神的赓续传承与企业风险承担基于相机治理能力的视角",
+      "沪深港通机制在中国基础理论框架的再审视",
       "注册制改革与企业环境信息披露",
       "注册制改革与企业环境信息披露基于同行溢出效应的视角",
       "深耕国内市场如何影响企业跨境资源整合基于企业国内并购的视角",
@@ -438,10 +460,10 @@
       "预期信用损失模型与企业创新来自新金融工具准则实施的证据"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_success_at": "2026-12-31T17:52:36.981099+00:00",
     "rss_baselined": true,
-    "last_issue_observed_at": "2026-12-31T02:39:16.077697+00:00",
-    "last_article_issue": "2026-10"
+    "last_issue_observed_at": "2026-12-31T17:52:36.981099+00:00",
+    "last_article_issue": "2026-11"
   },
   "quant_economics": {
     "issue": "2026-12",
@@ -537,9 +559,9 @@
       "需求结构升级创新动能转换与中国经济增长"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_success_at": "2026-12-31T17:52:36.981099+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_issue_observed_at": "2026-12-31T17:52:36.981099+00:00",
     "last_article_issue": "2026-12"
   },
   "financial_research": {
@@ -591,9 +613,9 @@
       "银行资产负债结构放贷能力与货币政策传导效果基于政府债券增持的视角"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_success_at": "2026-12-31T17:52:36.981099+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_issue_observed_at": "2026-12-31T17:52:36.981099+00:00",
     "last_article_issue": "2026-11"
   },
   "international_trade": {
@@ -666,9 +688,9 @@
       "连接广度与通行深度贸易协定网络中心度对全球价值链参与韧性的影响"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_success_at": "2026-12-31T17:52:36.981099+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_issue_observed_at": "2026-12-31T17:52:36.981099+00:00",
     "last_article_issue": "2026-11"
   },
   "world_economy_studies": {
@@ -755,9 +777,9 @@
       "逆向知识转移与企业出口韧性基于母子公司专利文本语义匹配的经验证据"
     ],
     "baselined": true,
-    "last_success_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_success_at": "2026-12-31T17:52:36.981099+00:00",
     "rss_baselined": false,
-    "last_issue_observed_at": "2026-12-31T02:39:16.077697+00:00",
+    "last_issue_observed_at": "2026-12-31T17:52:36.981099+00:00",
     "last_article_issue": "2026-12"
   }
 }

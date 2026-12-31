@@ -1,24 +1,229 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2026-12-31T02:42:04.923921+00:00",
-  "window_start": "2026-12-29T02:42:04.923921+00:00",
-  "run_id": "52887879771",
-  "head_sha": "aa6dcaa94c5241685b20fd0b3f5629126750d180",
+  "built_at": "2026-12-31T17:54:42.906297+00:00",
+  "window_start": "2026-12-29T17:54:42.906297+00:00",
+  "run_id": "53011935115",
+  "head_sha": "cddc4e2458f2ed9eacf6ca3cf91d418de8209ffe",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2026-12-31T02:39:15Z",
-  "latest_blob_sha": "685548458e466b042290f8bdc95446b35f627de5",
+  "scan_started_at": "2026-12-31T17:52:36Z",
+  "latest_blob_sha": "62fd65384f3c92220b76bf3e7e67f0eb6787aa9b",
   "current": {
-    "generated_at": "2026-12-31T02:39:16.077697+00:00",
+    "generated_at": "2026-12-31T17:52:36.981099+00:00",
     "status": "ok",
     "since": "2026-12-28",
-    "scanned_candidates": 409,
+    "scanned_candidates": 413,
     "prefilter_pass_count": 11,
     "data_commit": null,
-    "new_candidates": [],
-    "chinese_new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "doi:10.65285/qqjjgllt.v2i4.006",
+        "title": "数字化对供应链韧性的影响机制研究现状分析",
+        "authors": [
+          "跃 姜",
+          "娟娟 陈"
+        ],
+        "url": "https://doi.org/10.65285/qqjjgllt.v2i4.006",
+        "doi": "10.65285/qqjjgllt.v2i4.006",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "全球经济管理论坛",
+        "type": "journal-article",
+        "published_at": "2026-01-01",
+        "metadata_created_at": "2026-12-31",
+        "event_at": "2026-12-31",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.65285/qqjjgllt.v2i4.006"
+        ]
+      }
+    ],
+    "chinese_new_candidates": [
+      {
+        "id": "journal:finance_economics:55e3ecd6c9c67119",
+        "title": "家庭教养方式与子女职场初期收入——基于CFPS数据的实证研究",
+        "authors": null,
+        "url": "https://qks.sufe.edu.cn/J/j00001/Article/Details/y1vmsxfc-c2eX-nJMD-ymiB-lPMc8Wd3Hx9L",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "财经研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-31",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:finance_economics:fbe8836a6059d0df",
+        "title": "人口结构转型对教育财政支出的影响机制研究——基于DSGE模型的分析",
+        "authors": null,
+        "url": "https://qks.sufe.edu.cn/J/j00001/Article/Details/rNjLF3kW-sFZf-5dV9-dt5A-vk19iKQOAwEl",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "财经研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-31",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:finance_economics:22010db2e4a38c66",
+        "title": "寡头竞争情形下跨国企业数据收集策略研究：统一化还是差异化？",
+        "authors": null,
+        "url": "https://qks.sufe.edu.cn/J/j00001/Article/Details/wvg5lIt2-cSZs-Y8VA-pqYa-eFHzHE5O2DDc",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "财经研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-31",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:finance_economics:53ed1e9cf0ffc97e",
+        "title": "“异地引数”能否弥合城市数字鸿沟——来自反向飞地的证据",
+        "authors": null,
+        "url": "https://qks.sufe.edu.cn/J/j00001/Article/Details/sO8TwLoN-oSZE-abWt-TRqd-EaVv4E04CMHw",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "财经研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-31",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:finance_economics:691e0f5f0b13dc82",
+        "title": "总需求不足下的财政政策效应比较：投资性支出与经常性支出",
+        "authors": null,
+        "url": "https://qks.sufe.edu.cn/J/j00001/Article/Details/jzjerVhr-VO3H-REt0-Kjf2-0i4YH6YIWL9Y",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "财经研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-31",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:finance_economics:d0cc539eb528f0b3",
+        "title": "外部制度性供给冲击与中国本土供应链重构——基于2018年《出口管制改革法案》的实证研究",
+        "authors": null,
+        "url": "https://qks.sufe.edu.cn/J/j00001/Article/Details/sWIRwxXq-Mr5t-mhQe-d8Ev-Svsdewacc2f6",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "财经研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-31",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:finance_economics:c75cee7ccc14a368",
+        "title": "“一带一路”倡议与共建国家股市韧性——基于降低美国货币政策紧缩负面冲击的视角",
+        "authors": null,
+        "url": "https://qks.sufe.edu.cn/J/j00001/Article/Details/txsmhoFk-JyTW-QgKd-Vrt3-QP7ObyvJZ7hL",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "财经研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-31",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:finance_economics:b4d011aaccd6e85a",
+        "title": "沪深港通机制在中国：基础理论框架的再审视",
+        "authors": null,
+        "url": "https://qks.sufe.edu.cn/J/j00001/Article/Details/pVBhSAsW-3HGo-vWwx-nn1Q-6Wn7yTHsHGvF",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "财经研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-31",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:finance_economics:dd28c065eb64e551",
+        "title": "并购信息操纵、资源配置效率与企业全要素生产率",
+        "authors": null,
+        "url": "https://qks.sufe.edu.cn/J/j00001/Article/Details/nMN8BENe-EvZC-8UL3-ngmG-SdLqUMZmKuxd",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "财经研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-31",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:finance_economics:b5bec3f9ab52523a",
+        "title": "专利开放许可制度的创新赋能效应——来自企业新产品开发的证据",
+        "authors": null,
+        "url": "https://qks.sufe.edu.cn/J/j00001/Article/Details/n61rlud6-W7tK-lyld-Uixj-2uR018oPKi7T",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "财经研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-31",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      },
+      {
+        "id": "journal:finance_economics:3e8eacb71a892673",
+        "title": "政府投资基金与企业长期投资",
+        "authors": null,
+        "url": "https://qks.sufe.edu.cn/J/j00001/Article/Details/fXhWN8bs-h0qs-AUmK-ddre-OEn2pAsVRwCY",
+        "doi": null,
+        "source": "chinese_journal_toc",
+        "published_at": null,
+        "event_type": "first_seen_in_toc",
+        "journal": "财经研究",
+        "issue": "2026-11",
+        "first_observed_at": "2026-12-31",
+        "toc_online_at": null,
+        "date_verified": false,
+        "url_scope": "article_detail"
+      }
+    ],
     "chinese_historical_backfill_leads": []
   },
   "source_status": {
@@ -300,7 +505,7 @@
     },
     {
       "journal": "财经研究",
-      "issue": "2026-10",
+      "issue": "2026-11",
       "last_known_issue": "2026-10",
       "status": "ok",
       "coverage_kind": "issue_bound_links",
@@ -317,7 +522,7 @@
         {
           "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
           "status": "parsed_rows",
-          "issue": "2026-10",
+          "issue": "2026-11",
           "row_count": 11
         }
       ],
@@ -333,14 +538,14 @@
         "article_count": 50,
         "url": "https://qks.sufe.edu.cn/J/CJYJ/rss.xml",
         "source": "publisher_rss",
-        "latest_event": "2026-12-02",
+        "latest_event": "2026-12-31",
         "attempts": [
           {
             "source": "publisher_rss",
             "url": "https://qks.sufe.edu.cn/J/CJYJ/rss.xml",
             "status": "ok",
             "article_count": 50,
-            "latest_event": "2026-12-02"
+            "latest_event": "2026-12-31"
           }
         ]
       }
@@ -490,14 +695,6 @@
       "url": "https://doi.org/10.71426/jmt.v3.i2.pp545-553"
     },
     {
-      "title": "Platform logistics enablement and ESG information credibility: a perspective of supply chain resilience",
-      "project": "P1",
-      "score": 50,
-      "source": "crossref",
-      "event_at": "2026-12-29",
-      "url": "https://doi.org/10.1108/imds-07-2026-1674"
-    },
-    {
       "title": "Predictive AI as A Supply Chain Resilience Resource: Examining Disruption Readiness and ERP Use in U.S. Firms Through the Task-Technology Fit Mode",
       "project": "P1",
       "score": 50,
@@ -509,6 +706,17 @@
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2026-12-31T02:39:16.077697+00:00",
+      "status": "ok",
+      "since": "2026-12-28",
+      "scanned_candidates": 409,
+      "prefilter_pass_count": 11,
+      "data_commit": "cddc4e2458f2ed9eacf6ca3cf91d418de8209ffe",
+      "new_candidates": [],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2026-12-30T17:40:07.263258+00:00",
       "status": "ok",
@@ -902,72 +1110,6 @@
           "version": "",
           "project": "P1A",
           "prefilter_score": 40,
-          "change": "new"
-        }
-      ],
-      "chinese_new_candidates": [],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-29T04:12:52.351549+00:00",
-      "status": "ok",
-      "since": "2026-12-26",
-      "scanned_candidates": 376,
-      "prefilter_pass_count": 11,
-      "data_commit": "ba56196a0732a88a8a30088ede60d27270fd6b4f",
-      "new_candidates": [
-        {
-          "id": "doi:10.1108/imds-07-2026-1674",
-          "title": "Platform logistics enablement and ESG information credibility: a perspective of supply chain resilience",
-          "authors": [
-            "Su Xiu Xu",
-            "Weihan Yuan",
-            "Juan Li",
-            "Yu Ning"
-          ],
-          "url": "https://doi.org/10.1108/imds-07-2026-1674",
-          "doi": "10.1108/imds-07-2026-1674",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Industrial Management &amp; Data Systems",
-          "type": "journal-article",
-          "published_at": "2026-12-31",
-          "metadata_created_at": "2026-12-29",
-          "event_at": "2026-12-29",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P1",
-          "prefilter_score": 50,
-          "change": "new",
-          "alternate_ids": [
-            "doi:10.1108/imds-07-2026-1674"
-          ]
-        },
-        {
-          "id": "doi:10.1016/j.heliyon.2026.e45944",
-          "title": "Collaborative governance or strategic innovation? Common institutional ownership and green innovation bubbles",
-          "authors": [
-            "Chuyao Deng",
-            "Wenliang Peng",
-            "Zhenjiang Dou"
-          ],
-          "url": "https://doi.org/10.1016/j.heliyon.2026.e45944",
-          "doi": "10.1016/j.heliyon.2026.e45944",
-          "source": "crossref",
-          "sources": [
-            "crossref"
-          ],
-          "venue": "Heliyon",
-          "type": "journal-article",
-          "published_at": "2027-01-01",
-          "metadata_created_at": "2026-12-29",
-          "event_at": "2026-12-29",
-          "event_type": "crossref_registration",
-          "version": "",
-          "project": "P3",
-          "prefilter_score": 42,
           "change": "new"
         }
       ],

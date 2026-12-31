@@ -1,6 +1,6 @@
-# Academic Research Radar — 2026-12-30T17:40:07.263258+00:00
+# Academic Research Radar — 2026-12-31T02:39:16.077697+00:00
 
-**Status:** ok; **New or changed candidates:** 2; **Metadata prefilter passes:** 12
+**Status:** ok; **New or changed candidates:** 0; **Metadata prefilter passes:** 11
 
 This is metadata triage, not a verified reading or recommendation.
 
@@ -23,23 +23,8 @@ This is metadata triage, not a verified reading or recommendation.
 
 ### 本次首次观察到的中文文献（不等于今日发表）
 
-- [行政组织规范与社会治理活力何以适配？——数智平台驱动民生治理生态模式重构](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012001&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [迈向零碳园区：开发区、产业链集聚与企业碳效率](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012002&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [外需冲击、国内供应链与贸易信贷——来自中国企业供应链大数据的证据](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012003&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [地方政府融资平台的集团化与债务风险扩散](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012004&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [基于收入分布平衡木的收入分配问题研究——以个人所得税“最优”免征额为例](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012005&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [气候适应性投资不足、宏观经济政策创新及其协同机制](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012006&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [从“财政输血”到“效率造血”：产粮大县奖励政策的双增效应与分化路径](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012007&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [流量经济赋能欠发达山区农业高质量发展的演进机理——基于贵州省榕江县的案例研究](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012008&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [激励相容视角下职工养老保险缴费基数核定比例调整与灵活就业人员参保选择](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012009&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [从激励机制到保障机制：失业保险金领取期限的政策优化](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012010&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [从“低小散”迈向高质量集聚发展：来自小微企业园的证据](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012011&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [多主体联动如何推动数字平台合法性更新？——基于元组织视角的纵向案例研究](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012012&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [经贸合作下翻译业态升级对涉外语言服务产业链的重构——评《中国—东盟自由贸易区语言产业与经济发展互动研究》](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012013&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [农业经济发展中土地资源的利用与管理——评《农业经济管理与发展研究》](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012014&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
-- [创新极点视域下数字经济的增长逻辑与就业重塑——评《数字经济创新极点——平台创新、竞争与就业》](https://m.ncpssd.cn/Literature/articleinfo?id=GLSJ2026012015&type=journalArticle&typename=%E4%B8%AD%E6%96%87%E6%9C%9F%E5%88%8A%E6%96%87%E7%AB%A0&nav=1&langType=1) — 管理世界 2026-12; 首次观察 2026-12-30; 事件=first_seen_in_toc; 链接范围=article_detail; 目录在线标记 无; RSS事件 无（均非论文发表日期）; 单篇论文发表日期待核验
+本次无新增中文候选；不等于无新论文。目录、混合期次、索引倒退或网络失败均需独立补查。
 
 ## New or revised candidates
 
-- [Financial Deepening, Foreign Direct Investment and Changes in the Fixed Investment Share in Selected Economies: A Panel Data and Machine Learning Analysis](https://doi.org/10.54637/vizetek.9786253827960.13) — P1, prefilter 45, crossref_registration 2026-12-30, new
-- [Beyond Deagriculturalization: Foreign Direct Investment and the Productivity-Weighted Destination of Labor Reallocation in Developing ASEAN Economies](https://doi.org/10.1142/s0116110526500253) — P1A, prefilter 40, crossref_registration 2026-12-30, new
+No new or changed candidates selected for delivery. This does not imply zero prefilter passes or no relevant papers.

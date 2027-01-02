@@ -1,20 +1,20 @@
 {
-  "generated_at": "2027-01-01T18:11:30.455148+00:00",
+  "generated_at": "2027-01-02T02:41:29.295637+00:00",
   "status": "degraded",
-  "since": "2026-12-29",
+  "since": "2026-12-30",
   "source_status": {
     "crossref": {
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 474,
+      "records": 478,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 32,
+      "records": 31,
       "errors": []
     },
     "chinese_journals": {
@@ -45,7 +45,7 @@
           "journal": "经济研究",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-          "checked_at": "2027-01-01T18:11:30.455148+00:00",
+          "checked_at": "2027-01-02T02:41:29.295637+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -242,7 +242,7 @@
           "journal": "中国工业经济",
           "source_kind": "catalog",
           "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-          "checked_at": "2027-01-01T18:11:30.455148+00:00",
+          "checked_at": "2027-01-02T02:41:29.295637+00:00",
           "status": "ok",
           "issue": "2026-10",
           "issue_date": null,
@@ -411,7 +411,7 @@
           "journal": "管理世界",
           "source_kind": "catalog",
           "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
-          "checked_at": "2027-01-01T18:11:30.455148+00:00",
+          "checked_at": "2027-01-02T02:41:29.295637+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": null,
@@ -835,7 +835,7 @@
           "journal": "世界经济",
           "source_kind": "publisher",
           "url": "https://sjjj.magtech.com.cn/CN/home",
-          "checked_at": "2027-01-01T18:11:30.455148+00:00",
+          "checked_at": "2027-01-02T02:41:29.295637+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": "2026-12-10",
@@ -962,7 +962,7 @@
           "journal": "数量经济技术经济研究",
           "source_kind": "catalog",
           "url": "https://www.ncpssd.org/journal/details?gch=94503X",
-          "checked_at": "2027-01-01T18:11:30.455148+00:00",
+          "checked_at": "2027-01-02T02:41:29.295637+00:00",
           "status": "stale_index",
           "issue": "2026-11",
           "issue_date": null,
@@ -970,7 +970,7 @@
           "last_known_issue": "2026-12",
           "article_snapshot": [],
           "primary_url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-          "primary_failure": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+          "primary_failure": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.jqte.net'. (",
           "reason": "catalog_regressed",
           "rss": {
             "source": "wanfang_rss",
@@ -1004,7 +1004,7 @@
           "journal": "财经研究",
           "source_kind": "publisher",
           "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-          "checked_at": "2027-01-01T18:11:30.455148+00:00",
+          "checked_at": "2027-01-02T02:41:29.295637+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": null,
@@ -1184,7 +1184,7 @@
           "journal": "金融研究",
           "source_kind": "publisher",
           "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-          "checked_at": "2027-01-01T18:11:30.455148+00:00",
+          "checked_at": "2027-01-02T02:41:29.295637+00:00",
           "status": "ok",
           "issue": "2026-11",
           "issue_date": "2026-11-25",
@@ -1357,7 +1357,7 @@
           "journal": "国际贸易问题",
           "source_kind": "publisher",
           "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2027-01-01T18:11:30.455148+00:00",
+          "checked_at": "2027-01-02T02:41:29.295637+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": null,
@@ -1509,7 +1509,7 @@
           "journal": "世界经济研究",
           "source_kind": "publisher",
           "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-          "checked_at": "2027-01-01T18:11:30.455148+00:00",
+          "checked_at": "2027-01-02T02:41:29.295637+00:00",
           "status": "ok",
           "issue": "2026-12",
           "issue_date": null,
@@ -1667,7 +1667,7 @@
       }
     }
   },
-  "scanned_candidates": 401,
+  "scanned_candidates": 407,
   "prefilter_pass_count": 10,
   "prefilter_diagnostics": [
     {
@@ -1677,6 +1677,22 @@
       "source": "crossref",
       "event_at": "2027-01-01",
       "url": "https://doi.org/10.21608/rijcs.2026.524603.1654"
+    },
+    {
+      "title": "Artificial Intelligence-Based Late-Delivery Risk Prediction Implemented for Adaptive Supply Chain Resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2027-01-01",
+      "url": "https://doi.org/10.31026/j.eng.2027.01.10"
+    },
+    {
+      "title": "Assessing the impact of export restrictions on global food supply chain resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-30",
+      "url": "https://doi.org/10.24263/2304-974x-2026-15-4-15"
     },
     {
       "title": "LOGISTICS IN THE TRANSFORMATION OF GLOBAL TRADE: COMPETITIVENESS, SUSTAINABILITY AND SUPPLY CHAIN RESILIENCE",
@@ -1695,28 +1711,29 @@
       "url": "https://doi.org/10.46783/smart-scm/2026-40-18"
     },
     {
-      "title": "Platform logistics enablement and ESG information credibility: a perspective of supply chain resilience",
+      "title": "Strategic Chokepoints, Technological Surveillance, and Regional Security Architecture: Ensuring Maritime Supply Chain Resilience in the Indian Ocean Region",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-29",
-      "url": "https://doi.org/10.1108/imds-07-2026-1674"
+      "event_at": "2026-12-30",
+      "url": "https://doi.org/10.67317/ijmsrt26sep110"
     }
   ],
   "new_candidates": [
     {
-      "id": "doi:10.21608/rijcs.2026.524603.1654",
-      "title": "Geopolitical Risk and Foreign Direct Investment in Egypt Evidence of Asymmetric and Nonlinear Effects",
+      "id": "doi:10.31026/j.eng.2027.01.10",
+      "title": "Artificial Intelligence-Based Late-Delivery Risk Prediction Implemented for Adaptive Supply Chain Resilience",
       "authors": [
-        "Dr. Islam Mohamed , elbanna"
+        "Iman Q. Al Saffar",
+        "Akram W. Ezzat"
       ],
-      "url": "https://doi.org/10.21608/rijcs.2026.524603.1654",
-      "doi": "10.21608/rijcs.2026.524603.1654",
+      "url": "https://doi.org/10.31026/j.eng.2027.01.10",
+      "doi": "10.31026/j.eng.2027.01.10",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "مجلة راية الدولية للعلوم التجارية",
+      "venue": "Journal of Engineering",
       "type": "journal-article",
       "published_at": "2027-01-01",
       "metadata_created_at": "2027-01-01",
@@ -1725,61 +1742,94 @@
       "version": "",
       "project": "P1",
       "eligible": true,
-      "prefilter_score": 68,
-      "change": "new"
-    },
-    {
-      "id": "doi:10.70269/10.70269/5491659378",
-      "title": "LOGISTICS IN THE TRANSFORMATION OF GLOBAL TRADE: COMPETITIVENESS, SUSTAINABILITY AND SUPPLY CHAIN RESILIENCE",
-      "authors": [
-        "EMRULLAH BARDAKÇI"
-      ],
-      "url": "https://doi.org/10.70269/10.70269/5491659378",
-      "doi": "10.70269/10.70269/5491659378",
-      "source": "crossref",
-      "sources": [
-        "crossref"
-      ],
-      "venue": "Küresel Ticaretin Lojistik Dinamikleri",
-      "type": "book-chapter",
-      "published_at": "2026-12-01",
-      "metadata_created_at": "2027-01-01",
-      "event_at": "2027-01-01",
-      "event_type": "crossref_registration",
-      "version": "",
-      "project": "P1",
-      "eligible": true,
       "prefilter_score": 50,
       "alternate_ids": [
-        "doi:10.70269/10.70269/5491659378"
+        "doi:10.31026/j.eng.2027.01.10"
       ],
       "change": "new"
     },
     {
-      "id": "doi:10.46783/smart-scm/2026-40-18",
-      "title": "Managing Supply Chain Resilience: A Conceptual Framework for Ukrainian Manufacturers’ European Integration",
+      "id": "doi:10.24263/2304-974x-2026-15-4-15",
+      "title": "Assessing the impact of export restrictions on global food supply chain resilience",
       "authors": [
-        "Nataliya Chukhray"
+        "Andrii Dankevych",
+        "Nurul Mohammad Zayed",
+        "Naimur Rahman Nahid",
+        "Farhana Noor",
+        "Vitalii Nitsenko",
+        "Aistė Lastauskaitė",
+        "Vladyslav Sydorenkov"
       ],
-      "url": "https://doi.org/10.46783/smart-scm/2026-40-18",
-      "doi": "10.46783/smart-scm/2026-40-18",
+      "url": "https://doi.org/10.24263/2304-974x-2026-15-4-15",
+      "doi": "10.24263/2304-974x-2026-15-4-15",
       "source": "crossref",
       "sources": [
         "crossref"
       ],
-      "venue": "Intellectualization of logistics and supply chains management",
+      "venue": "Ukrainian Food Journal",
       "type": "journal-article",
       "published_at": "2026-12-01",
-      "metadata_created_at": "2027-01-01",
-      "event_at": "2027-01-01",
+      "metadata_created_at": "2026-12-30",
+      "event_at": "2026-12-30",
       "event_type": "crossref_registration",
       "version": "",
       "project": "P1",
       "eligible": true,
       "prefilter_score": 50,
       "alternate_ids": [
-        "doi:10.46783/smart-scm/2026-40-18"
+        "doi:10.24263/2304-974x-2026-15-4-15"
       ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.67317/ijmsrt26sep110",
+      "title": "Strategic Chokepoints, Technological Surveillance, and Regional Security Architecture: Ensuring Maritime Supply Chain Resilience in the Indian Ocean Region",
+      "authors": [
+        "M Nur-uz- Zaman"
+      ],
+      "url": "https://doi.org/10.67317/ijmsrt26sep110",
+      "doi": "10.67317/ijmsrt26sep110",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "International Journal of Modern Science and Research Technology",
+      "type": "journal-article",
+      "published_at": "2026-12-30",
+      "metadata_created_at": "2026-12-30",
+      "event_at": "2026-12-30",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1",
+      "eligible": true,
+      "prefilter_score": 50,
+      "alternate_ids": [
+        "doi:10.67317/ijmsrt26sep110"
+      ],
+      "change": "new"
+    },
+    {
+      "id": "doi:10.31893/multirev.2027364",
+      "title": "FDI, domestic linkages and global value chain upgrading: A bibliometric review",
+      "authors": [
+        "Thi Mai Thanh Tran"
+      ],
+      "url": "https://doi.org/10.31893/multirev.2027364",
+      "doi": "10.31893/multirev.2027364",
+      "source": "crossref",
+      "sources": [
+        "crossref"
+      ],
+      "venue": "Multidisciplinary Reviews",
+      "type": "journal-article",
+      "published_at": "2026-12-09",
+      "metadata_created_at": "2026-12-31",
+      "event_at": "2026-12-31",
+      "event_type": "crossref_registration",
+      "version": "",
+      "project": "P1A",
+      "eligible": true,
+      "prefilter_score": 40,
       "change": "new"
     }
   ],
@@ -1789,7 +1839,7 @@
       "journal": "经济研究",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=95645X",
-      "checked_at": "2027-01-01T18:11:30.455148+00:00",
+      "checked_at": "2027-01-02T02:41:29.295637+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -1986,7 +2036,7 @@
       "journal": "中国工业经济",
       "source_kind": "catalog",
       "url": "https://ncpssd.org/journal/details.aspx?gch=93800A",
-      "checked_at": "2027-01-01T18:11:30.455148+00:00",
+      "checked_at": "2027-01-02T02:41:29.295637+00:00",
       "status": "ok",
       "issue": "2026-10",
       "issue_date": null,
@@ -2155,7 +2205,7 @@
       "journal": "管理世界",
       "source_kind": "catalog",
       "url": "https://m.ncpssd.cn/journal/details?gch=95499X&langType=1&nav=1",
-      "checked_at": "2027-01-01T18:11:30.455148+00:00",
+      "checked_at": "2027-01-02T02:41:29.295637+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": null,
@@ -2579,7 +2629,7 @@
       "journal": "世界经济",
       "source_kind": "publisher",
       "url": "https://sjjj.magtech.com.cn/CN/home",
-      "checked_at": "2027-01-01T18:11:30.455148+00:00",
+      "checked_at": "2027-01-02T02:41:29.295637+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": "2026-12-10",
@@ -2706,7 +2756,7 @@
       "journal": "数量经济技术经济研究",
       "source_kind": "catalog",
       "url": "https://www.ncpssd.org/journal/details?gch=94503X",
-      "checked_at": "2027-01-01T18:11:30.455148+00:00",
+      "checked_at": "2027-01-02T02:41:29.295637+00:00",
       "status": "stale_index",
       "issue": "2026-11",
       "issue_date": null,
@@ -2714,7 +2764,7 @@
       "last_known_issue": "2026-12",
       "article_snapshot": [],
       "primary_url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-      "primary_failure": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "primary_failure": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.jqte.net'. (",
       "reason": "catalog_regressed",
       "rss": {
         "source": "wanfang_rss",
@@ -2748,7 +2798,7 @@
       "journal": "财经研究",
       "source_kind": "publisher",
       "url": "https://qks.sufe.edu.cn/J/CJYJ.html/CN",
-      "checked_at": "2027-01-01T18:11:30.455148+00:00",
+      "checked_at": "2027-01-02T02:41:29.295637+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": null,
@@ -2928,7 +2978,7 @@
       "journal": "金融研究",
       "source_kind": "publisher",
       "url": "http://www.jryj.org.cn/CN/1002-7246/current.shtml",
-      "checked_at": "2027-01-01T18:11:30.455148+00:00",
+      "checked_at": "2027-01-02T02:41:29.295637+00:00",
       "status": "ok",
       "issue": "2026-11",
       "issue_date": "2026-11-25",
@@ -3101,7 +3151,7 @@
       "journal": "国际贸易问题",
       "source_kind": "publisher",
       "url": "https://gjmw.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2027-01-01T18:11:30.455148+00:00",
+      "checked_at": "2027-01-02T02:41:29.295637+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": null,
@@ -3253,7 +3303,7 @@
       "journal": "世界经济研究",
       "source_kind": "publisher",
       "url": "https://jing.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
-      "checked_at": "2027-01-01T18:11:30.455148+00:00",
+      "checked_at": "2027-01-02T02:41:29.295637+00:00",
       "status": "ok",
       "issue": "2026-12",
       "issue_date": null,

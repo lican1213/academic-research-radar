@@ -1,36 +1,37 @@
 {
   "schema_version": 1,
   "repository": "lican1213/academic-research-radar",
-  "built_at": "2027-01-01T18:13:36.071211+00:00",
-  "window_start": "2026-12-30T18:13:36.071211+00:00",
-  "run_id": "53178521119",
-  "head_sha": "595203bdd9cf17bfb5ad02e29fc998c28c3987ff",
+  "built_at": "2027-01-02T02:43:22.298819+00:00",
+  "window_start": "2026-12-31T02:43:22.298819+00:00",
+  "run_id": "53237221373",
+  "head_sha": "3fc634d2a46ded06b422d7971c6034a9405ea3ef",
   "scan_outcome": "success",
   "current_is_new_output": true,
   "current_usable": true,
-  "scan_started_at": "2027-01-01T18:11:30Z",
-  "latest_blob_sha": "b2f8851ac5b73db2d76c300c01c5e3909d64a0ba",
+  "scan_started_at": "2027-01-02T02:41:28Z",
+  "latest_blob_sha": "1ef19fc88088d8827d7ccfd0934867cffa9d44af",
   "current": {
-    "generated_at": "2027-01-01T18:11:30.455148+00:00",
+    "generated_at": "2027-01-02T02:41:29.295637+00:00",
     "status": "degraded",
-    "since": "2026-12-29",
-    "scanned_candidates": 401,
+    "since": "2026-12-30",
+    "scanned_candidates": 407,
     "prefilter_pass_count": 10,
     "data_commit": null,
     "new_candidates": [
       {
-        "id": "doi:10.21608/rijcs.2026.524603.1654",
-        "title": "Geopolitical Risk and Foreign Direct Investment in Egypt Evidence of Asymmetric and Nonlinear Effects",
+        "id": "doi:10.31026/j.eng.2027.01.10",
+        "title": "Artificial Intelligence-Based Late-Delivery Risk Prediction Implemented for Adaptive Supply Chain Resilience",
         "authors": [
-          "Dr. Islam Mohamed , elbanna"
+          "Iman Q. Al Saffar",
+          "Akram W. Ezzat"
         ],
-        "url": "https://doi.org/10.21608/rijcs.2026.524603.1654",
-        "doi": "10.21608/rijcs.2026.524603.1654",
+        "url": "https://doi.org/10.31026/j.eng.2027.01.10",
+        "doi": "10.31026/j.eng.2027.01.10",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "مجلة راية الدولية للعلوم التجارية",
+        "venue": "Journal of Engineering",
         "type": "journal-article",
         "published_at": "2027-01-01",
         "metadata_created_at": "2027-01-01",
@@ -38,60 +39,92 @@
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
-        "prefilter_score": 68,
-        "change": "new"
-      },
-      {
-        "id": "doi:10.70269/10.70269/5491659378",
-        "title": "LOGISTICS IN THE TRANSFORMATION OF GLOBAL TRADE: COMPETITIVENESS, SUSTAINABILITY AND SUPPLY CHAIN RESILIENCE",
-        "authors": [
-          "EMRULLAH BARDAKÇI"
-        ],
-        "url": "https://doi.org/10.70269/10.70269/5491659378",
-        "doi": "10.70269/10.70269/5491659378",
-        "source": "crossref",
-        "sources": [
-          "crossref"
-        ],
-        "venue": "Küresel Ticaretin Lojistik Dinamikleri",
-        "type": "book-chapter",
-        "published_at": "2026-12-01",
-        "metadata_created_at": "2027-01-01",
-        "event_at": "2027-01-01",
-        "event_type": "crossref_registration",
-        "version": "",
-        "project": "P1",
         "prefilter_score": 50,
         "change": "new",
         "alternate_ids": [
-          "doi:10.70269/10.70269/5491659378"
+          "doi:10.31026/j.eng.2027.01.10"
         ]
       },
       {
-        "id": "doi:10.46783/smart-scm/2026-40-18",
-        "title": "Managing Supply Chain Resilience: A Conceptual Framework for Ukrainian Manufacturers’ European Integration",
+        "id": "doi:10.24263/2304-974x-2026-15-4-15",
+        "title": "Assessing the impact of export restrictions on global food supply chain resilience",
         "authors": [
-          "Nataliya Chukhray"
+          "Andrii Dankevych",
+          "Nurul Mohammad Zayed",
+          "Naimur Rahman Nahid",
+          "Farhana Noor",
+          "Vitalii Nitsenko",
+          "Aistė Lastauskaitė",
+          "Vladyslav Sydorenkov"
         ],
-        "url": "https://doi.org/10.46783/smart-scm/2026-40-18",
-        "doi": "10.46783/smart-scm/2026-40-18",
+        "url": "https://doi.org/10.24263/2304-974x-2026-15-4-15",
+        "doi": "10.24263/2304-974x-2026-15-4-15",
         "source": "crossref",
         "sources": [
           "crossref"
         ],
-        "venue": "Intellectualization of logistics and supply chains management",
+        "venue": "Ukrainian Food Journal",
         "type": "journal-article",
         "published_at": "2026-12-01",
-        "metadata_created_at": "2027-01-01",
-        "event_at": "2027-01-01",
+        "metadata_created_at": "2026-12-30",
+        "event_at": "2026-12-30",
         "event_type": "crossref_registration",
         "version": "",
         "project": "P1",
         "prefilter_score": 50,
         "change": "new",
         "alternate_ids": [
-          "doi:10.46783/smart-scm/2026-40-18"
+          "doi:10.24263/2304-974x-2026-15-4-15"
         ]
+      },
+      {
+        "id": "doi:10.67317/ijmsrt26sep110",
+        "title": "Strategic Chokepoints, Technological Surveillance, and Regional Security Architecture: Ensuring Maritime Supply Chain Resilience in the Indian Ocean Region",
+        "authors": [
+          "M Nur-uz- Zaman"
+        ],
+        "url": "https://doi.org/10.67317/ijmsrt26sep110",
+        "doi": "10.67317/ijmsrt26sep110",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "International Journal of Modern Science and Research Technology",
+        "type": "journal-article",
+        "published_at": "2026-12-30",
+        "metadata_created_at": "2026-12-30",
+        "event_at": "2026-12-30",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1",
+        "prefilter_score": 50,
+        "change": "new",
+        "alternate_ids": [
+          "doi:10.67317/ijmsrt26sep110"
+        ]
+      },
+      {
+        "id": "doi:10.31893/multirev.2027364",
+        "title": "FDI, domestic linkages and global value chain upgrading: A bibliometric review",
+        "authors": [
+          "Thi Mai Thanh Tran"
+        ],
+        "url": "https://doi.org/10.31893/multirev.2027364",
+        "doi": "10.31893/multirev.2027364",
+        "source": "crossref",
+        "sources": [
+          "crossref"
+        ],
+        "venue": "Multidisciplinary Reviews",
+        "type": "journal-article",
+        "published_at": "2026-12-09",
+        "metadata_created_at": "2026-12-31",
+        "event_at": "2026-12-31",
+        "event_type": "crossref_registration",
+        "version": "",
+        "project": "P1A",
+        "prefilter_score": 40,
+        "change": "new"
       }
     ],
     "chinese_new_candidates": [],
@@ -102,14 +135,14 @@
       "status": "ok",
       "queries_ok": 16,
       "queries_total": 16,
-      "records": 474,
+      "records": 478,
       "errors": []
     },
     "arxiv": {
       "status": "ok",
       "queries_ok": 4,
       "queries_total": 4,
-      "records": 32,
+      "records": 31,
       "errors": []
     },
     "chinese_journals": {
@@ -542,6 +575,22 @@
       "url": "https://doi.org/10.21608/rijcs.2026.524603.1654"
     },
     {
+      "title": "Artificial Intelligence-Based Late-Delivery Risk Prediction Implemented for Adaptive Supply Chain Resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2027-01-01",
+      "url": "https://doi.org/10.31026/j.eng.2027.01.10"
+    },
+    {
+      "title": "Assessing the impact of export restrictions on global food supply chain resilience",
+      "project": "P1",
+      "score": 50,
+      "source": "crossref",
+      "event_at": "2026-12-30",
+      "url": "https://doi.org/10.24263/2304-974x-2026-15-4-15"
+    },
+    {
       "title": "LOGISTICS IN THE TRANSFORMATION OF GLOBAL TRADE: COMPETITIVENESS, SUSTAINABILITY AND SUPPLY CHAIN RESILIENCE",
       "project": "P1",
       "score": 50,
@@ -558,17 +607,104 @@
       "url": "https://doi.org/10.46783/smart-scm/2026-40-18"
     },
     {
-      "title": "Platform logistics enablement and ESG information credibility: a perspective of supply chain resilience",
+      "title": "Strategic Chokepoints, Technological Surveillance, and Regional Security Architecture: Ensuring Maritime Supply Chain Resilience in the Indian Ocean Region",
       "project": "P1",
       "score": 50,
       "source": "crossref",
-      "event_at": "2026-12-29",
-      "url": "https://doi.org/10.1108/imds-07-2026-1674"
+      "event_at": "2026-12-30",
+      "url": "https://doi.org/10.67317/ijmsrt26sep110"
     }
   ],
   "history_status": "complete_for_visible_commit_history",
   "history_gaps": [],
   "history": [
+    {
+      "generated_at": "2027-01-01T18:11:30.455148+00:00",
+      "status": "degraded",
+      "since": "2026-12-29",
+      "scanned_candidates": 401,
+      "prefilter_pass_count": 10,
+      "data_commit": "3fc634d2a46ded06b422d7971c6034a9405ea3ef",
+      "new_candidates": [
+        {
+          "id": "doi:10.21608/rijcs.2026.524603.1654",
+          "title": "Geopolitical Risk and Foreign Direct Investment in Egypt Evidence of Asymmetric and Nonlinear Effects",
+          "authors": [
+            "Dr. Islam Mohamed , elbanna"
+          ],
+          "url": "https://doi.org/10.21608/rijcs.2026.524603.1654",
+          "doi": "10.21608/rijcs.2026.524603.1654",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "مجلة راية الدولية للعلوم التجارية",
+          "type": "journal-article",
+          "published_at": "2027-01-01",
+          "metadata_created_at": "2027-01-01",
+          "event_at": "2027-01-01",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 68,
+          "change": "new"
+        },
+        {
+          "id": "doi:10.70269/10.70269/5491659378",
+          "title": "LOGISTICS IN THE TRANSFORMATION OF GLOBAL TRADE: COMPETITIVENESS, SUSTAINABILITY AND SUPPLY CHAIN RESILIENCE",
+          "authors": [
+            "EMRULLAH BARDAKÇI"
+          ],
+          "url": "https://doi.org/10.70269/10.70269/5491659378",
+          "doi": "10.70269/10.70269/5491659378",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Küresel Ticaretin Lojistik Dinamikleri",
+          "type": "book-chapter",
+          "published_at": "2026-12-01",
+          "metadata_created_at": "2027-01-01",
+          "event_at": "2027-01-01",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.70269/10.70269/5491659378"
+          ]
+        },
+        {
+          "id": "doi:10.46783/smart-scm/2026-40-18",
+          "title": "Managing Supply Chain Resilience: A Conceptual Framework for Ukrainian Manufacturers’ European Integration",
+          "authors": [
+            "Nataliya Chukhray"
+          ],
+          "url": "https://doi.org/10.46783/smart-scm/2026-40-18",
+          "doi": "10.46783/smart-scm/2026-40-18",
+          "source": "crossref",
+          "sources": [
+            "crossref"
+          ],
+          "venue": "Intellectualization of logistics and supply chains management",
+          "type": "journal-article",
+          "published_at": "2026-12-01",
+          "metadata_created_at": "2027-01-01",
+          "event_at": "2027-01-01",
+          "event_type": "crossref_registration",
+          "version": "",
+          "project": "P1",
+          "prefilter_score": 50,
+          "change": "new",
+          "alternate_ids": [
+            "doi:10.46783/smart-scm/2026-40-18"
+          ]
+        }
+      ],
+      "chinese_new_candidates": [],
+      "chinese_historical_backfill_leads": []
+    },
     {
       "generated_at": "2027-01-01T02:43:22.619562+00:00",
       "status": "ok",
@@ -955,17 +1091,6 @@
           "url_scope": "article_detail"
         }
       ],
-      "chinese_historical_backfill_leads": []
-    },
-    {
-      "generated_at": "2026-12-31T02:39:16.077697+00:00",
-      "status": "ok",
-      "since": "2026-12-28",
-      "scanned_candidates": 409,
-      "prefilter_pass_count": 11,
-      "data_commit": "cddc4e2458f2ed9eacf6ca3cf91d418de8209ffe",
-      "new_candidates": [],
-      "chinese_new_candidates": [],
       "chinese_historical_backfill_leads": []
     }
   ],

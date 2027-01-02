@@ -1,11 +1,11 @@
-# Academic Research Radar — 2027-01-01T18:11:30.455148+00:00
+# Academic Research Radar — 2027-01-02T02:41:29.295637+00:00
 
-**Status:** degraded; **New or changed candidates:** 3; **Metadata prefilter passes:** 10
+**Status:** degraded; **New or changed candidates:** 4; **Metadata prefilter passes:** 10
 
 This is metadata triage, not a verified reading or recommendation.
 
-- crossref: ok; 16/16 queries; 474 records
-- arxiv: ok; 4/4 queries; 32 records
+- crossref: ok; 16/16 queries; 478 records
+- arxiv: ok; 4/4 queries; 31 records
 - chinese_journals: degraded; article-level TOC 8/9 journals; nonempty sources 8/9; optional RSS=degraded; 99 metadata rows
   - Error: 数量经济技术经济研究: stale_index (catalog_regressed); RSS=stale
 - NCPSSD topic index: ok; 8/8 queries; 20 records
@@ -28,6 +28,7 @@ This is metadata triage, not a verified reading or recommendation.
 
 ## New or revised candidates
 
-- [Geopolitical Risk and Foreign Direct Investment in Egypt Evidence of Asymmetric and Nonlinear Effects](https://doi.org/10.21608/rijcs.2026.524603.1654) — P1, prefilter 68, crossref_registration 2027-01-01, new
-- [LOGISTICS IN THE TRANSFORMATION OF GLOBAL TRADE: COMPETITIVENESS, SUSTAINABILITY AND SUPPLY CHAIN RESILIENCE](https://doi.org/10.70269/10.70269/5491659378) — P1, prefilter 50, crossref_registration 2027-01-01, new
-- [Managing Supply Chain Resilience: A Conceptual Framework for Ukrainian Manufacturers’ European Integration](https://doi.org/10.46783/smart-scm/2026-40-18) — P1, prefilter 50, crossref_registration 2027-01-01, new
+- [Artificial Intelligence-Based Late-Delivery Risk Prediction Implemented for Adaptive Supply Chain Resilience](https://doi.org/10.31026/j.eng.2027.01.10) — P1, prefilter 50, crossref_registration 2027-01-01, new
+- [Assessing the impact of export restrictions on global food supply chain resilience](https://doi.org/10.24263/2304-974x-2026-15-4-15) — P1, prefilter 50, crossref_registration 2026-12-30, new
+- [Strategic Chokepoints, Technological Surveillance, and Regional Security Architecture: Ensuring Maritime Supply Chain Resilience in the Indian Ocean Region](https://doi.org/10.67317/ijmsrt26sep110) — P1, prefilter 50, crossref_registration 2026-12-30, new
+- [FDI, domestic linkages and global value chain upgrading: A bibliometric review](https://doi.org/10.31893/multirev.2027364) — P1A, prefilter 40, crossref_registration 2026-12-31, new
